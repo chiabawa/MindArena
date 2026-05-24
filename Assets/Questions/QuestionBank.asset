@@ -1,0 +1,275 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 790432e3c4fe0a445b82bf7a7c382d0f, type: 3}
+  m_Name: QuestionBank
+  m_EditorClassIdentifier: Assembly-CSharp::QuestionBank
+  questions:
+  - questionText: What does CPU stand for?
+    options:
+    - Central Processing Unit
+    - Central Power Unit
+    - Computer Processing Unit
+    - Core Processing Unit
+    correctIndex: 0
+    majorCategory: Computer Science
+    difficulty: 1
+    damageOnCorrect: 25
+  - questionText: What is the time complexity of binary search?
+    options:
+    - O(n)
+    - O(log n)
+    - O(n^2)
+    - O(1)
+    correctIndex: 1
+    majorCategory: Computer Science
+    difficulty: 2
+    damageOnCorrect: 35
+  - questionText: What does RAM stand for?
+    options:
+    - Random Access Memory
+    - Read Access Memory
+    - Rapid Application Memory
+    - Runtime Allocation Memory
+    correctIndex: 0
+    majorCategory: Computer Science
+    difficulty: 1
+    damageOnCorrect: 25
+  - questionText: Which data structure uses FIFO ordering?
+    options:
+    - Stack
+    - Queue
+    - Tree
+    - Graph
+    correctIndex: 1
+    majorCategory: Computer Science
+    difficulty: 1
+    damageOnCorrect: 25
+  - questionText: What does HTML stand for?
+    options:
+    - Hyper Text Markup Language
+    - High Tech Modern Language
+    - Hyper Transfer Markup Logic
+    - Home Tool Markup Language
+    correctIndex: 0
+    majorCategory: Computer Science
+    difficulty: 1
+    damageOnCorrect: 25
+  - questionText: Which sorting algorithm has the best average time complexity?
+    options:
+    - Bubble Sort
+    - Selection Sort
+    - Merge Sort
+    - Insertion Sort
+    correctIndex: 2
+    majorCategory: Computer Science
+    difficulty: 2
+    damageOnCorrect: 35
+  - questionText: What is the base of the binary number system?
+    options:
+    - 8
+    - 10
+    - 16
+    - 2
+    correctIndex: 3
+    majorCategory: Computer Science
+    difficulty: 1
+    damageOnCorrect: 25
+  - questionText: What does SQL stand for?
+    options:
+    - Structured Query Language
+    - Simple Question Language
+    - System Quality Logic
+    - Sequential Query Listing
+    correctIndex: 0
+    majorCategory: Computer Science
+    difficulty: 1
+    damageOnCorrect: 25
+  - questionText: Which protocol is used for secure web browsing?
+    options:
+    - HTTP
+    - FTP
+    - HTTPS
+    - SMTP
+    correctIndex: 2
+    majorCategory: Computer Science
+    difficulty: 1
+    damageOnCorrect: 25
+  - questionText: What is the worst-case time complexity of Quick Sort?
+    options:
+    - O(n log n)
+    - O(n)
+    - O(n^2)
+    - O(log n)
+    correctIndex: 2
+    majorCategory: Computer Science
+    difficulty: 2
+    damageOnCorrect: 35
+  - questionText: What does OOP stand for?
+    options:
+    - Object Oriented Programming
+    - Open Online Protocol
+    - Ordered Operation Process
+    - Output Oriented Programming
+    correctIndex: 0
+    majorCategory: Computer Science
+    difficulty: 1
+    damageOnCorrect: 25
+  - questionText: Which data structure uses LIFO ordering?
+    options:
+    - Queue
+    - Array
+    - Stack
+    - Linked List
+    correctIndex: 2
+    majorCategory: Computer Science
+    difficulty: 1
+    damageOnCorrect: 25
+  - questionText: What is the maximum value of a byte?
+    options:
+    - 128
+    - 256
+    - 255
+    - 512
+    correctIndex: 2
+    majorCategory: Computer Science
+    difficulty: 1
+    damageOnCorrect: 25
+  - questionText: What does API stand for?
+    options:
+    - Application Programming Interface
+    - Automated Process Integration
+    - Application Protocol Internet
+    - Advanced Programming Instruction
+    correctIndex: 0
+    majorCategory: Computer Science
+    difficulty: 1
+    damageOnCorrect: 25
+  - questionText: Which language is primarily used for iOS development?
+    options:
+    - Java
+    - Python
+    - Swift
+    - C++
+    correctIndex: 2
+    majorCategory: Computer Science
+    difficulty: 1
+    damageOnCorrect: 25
+  - questionText: What is a deadlock in operating systems?
+    options:
+    - A process that runs forever
+    - Two processes waiting for each other indefinitely
+    - A crashed application
+    - A memory overflow error
+    correctIndex: 1
+    majorCategory: Computer Science
+    difficulty: 2
+    damageOnCorrect: 35
+  - questionText: What does DNS stand for?
+    options:
+    - Domain Name System
+    - Digital Network Service
+    - Data Node Structure
+    - Dynamic Name Server
+    correctIndex: 0
+    majorCategory: Computer Science
+    difficulty: 1
+    damageOnCorrect: 25
+  - questionText: Which of these is NOT a programming paradigm?
+    options:
+    - Functional
+    - Procedural
+    - Structural
+    - Object-Oriented
+    correctIndex: 2
+    majorCategory: Computer Science
+    difficulty: 2
+    damageOnCorrect: 35
+  - questionText: What is the space complexity of a hash table?
+    options:
+    - O(1)
+    - O(log n)
+    - O(n)
+    - O(n^2)
+    correctIndex: 2
+    majorCategory: Computer Science
+    difficulty: 2
+    damageOnCorrect: 35
+  - questionText: What does IP stand for in networking?
+    options:
+    - Internet Protocol
+    - Internal Process
+    - Integrated Platform
+    - Information Packet
+    correctIndex: 0
+    majorCategory: Computer Science
+    difficulty: 1
+    damageOnCorrect: 25
+  - questionText: Which organ produces insulin?
+    options:
+    - Liver
+    - Kidney
+    - Pancreas
+    - Heart
+    correctIndex: 2
+    majorCategory: Medicine
+    difficulty: 1
+    damageOnCorrect: 25
+  - questionText: What is the normal resting heart rate for adults?
+    options:
+    - 40-50 bpm
+    - 60-100 bpm
+    - 100-120 bpm
+    - 120-160 bpm
+    correctIndex: 1
+    majorCategory: Medicine
+    difficulty: 1
+    damageOnCorrect: 25
+  - questionText: What is the term for an agreement between two parties?
+    options:
+    - Tort
+    - Contract
+    - Statute
+    - Verdict
+    correctIndex: 1
+    majorCategory: Law
+    difficulty: 1
+    damageOnCorrect: 25
+  - questionText: What does 'habeas corpus' mean?
+    options:
+    - Guilty mind
+    - You shall have the body
+    - Let the decision stand
+    - Beyond reasonable doubt
+    correctIndex: 1
+    majorCategory: Law
+    difficulty: 2
+    damageOnCorrect: 35
+  - questionText: What is Ohm's Law?
+    options:
+    - V = IR
+    - F = ma
+    - E = mc^2
+    - P = mv
+    correctIndex: 0
+    majorCategory: Engineering
+    difficulty: 1
+    damageOnCorrect: 25
+  - questionText: What material has the highest tensile strength?
+    options:
+    - Steel
+    - Titanium
+    - Carbon Fiber
+    - Graphene
+    correctIndex: 3
+    majorCategory: Engineering
+    difficulty: 2
+    damageOnCorrect: 35

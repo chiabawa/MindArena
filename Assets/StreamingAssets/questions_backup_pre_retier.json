@@ -1,0 +1,6028 @@
+{
+  "questions": [
+    {
+      "question": "What does CPU stand for?",
+      "options": [
+        "Core Processing Unit",
+        "Central Processing Unit",
+        "Central Power Unit",
+        "Computer Processing Unit"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does USB stand for?",
+      "options": [
+        "Universal Serial Bus",
+        "Ultra Speed Bus",
+        "Unified System Bridge",
+        "Universal System Backup"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does RAM stand for?",
+      "options": [
+        "Rapid Application Memory",
+        "Runtime Allocation Memory",
+        "Read Access Memory",
+        "Random Access Memory"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does HTML stand for?",
+      "options": [
+        "Hyper Text Markup Language",
+        "High Tech Modern Language",
+        "Home Tool Markup Language",
+        "Hyper Transfer Markup Logic"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does URL stand for?",
+      "options": [
+        "Uniform Resource Locator",
+        "Unified Resource Library",
+        "User Request Locator",
+        "Universal Reference Link"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does PDF stand for?",
+      "options": [
+        "Printed Data File",
+        "Personal Document Finder",
+        "Portable Document Format",
+        "Public Data Format"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does GPS stand for?",
+      "options": [
+        "Global Positioning System",
+        "General Processing System",
+        "Geographic Position Service",
+        "Global Processing Software"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does WiFi stand for?",
+      "options": [
+        "Wired File Interface",
+        "Wireless Fidelity",
+        "Wireless File Integration",
+        "Wide Frequency Internet"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does LAN stand for?",
+      "options": [
+        "Long Area Nexus",
+        "Large Access Node",
+        "Linked Application Network",
+        "Local Area Network"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does SSD stand for?",
+      "options": [
+        "Solid State Drive",
+        "Secure Software Drive",
+        "System Storage Device",
+        "Super Speed Disk"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Which company created the iPhone?",
+      "options": [
+        "Samsung",
+        "Apple",
+        "Microsoft",
+        "Google"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the most popular search engine?",
+      "options": [
+        "DuckDuckGo",
+        "Bing",
+        "Yahoo",
+        "Google"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does the 'www' stand for in a web address?",
+      "options": [
+        "Wide World Wireless",
+        "World Wide Web",
+        "Web Wire Worldwide",
+        "World Web Wired"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Which key is used to capitalize letters?",
+      "options": [
+        "Tab",
+        "Shift",
+        "Alt",
+        "Ctrl"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'Ctrl+C' do on most computers?",
+      "options": [
+        "Cut",
+        "Copy",
+        "Close",
+        "Create"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'Ctrl+V' do on most computers?",
+      "options": [
+        "Volume",
+        "View",
+        "Paste",
+        "Verify"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the brain of a computer?",
+      "options": [
+        "CPU",
+        "Monitor",
+        "Mouse",
+        "Keyboard"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What type of device is a mouse?",
+      "options": [
+        "Storage device",
+        "Output device",
+        "Input device",
+        "Processing device"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What type of device is a printer?",
+      "options": [
+        "Storage device",
+        "Output device",
+        "Processing device",
+        "Input device"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does OS stand for?",
+      "options": [
+        "Operating System",
+        "Output System",
+        "Online Service",
+        "Open Software"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Which of these is an operating system?",
+      "options": [
+        "Python",
+        "Windows",
+        "Photoshop",
+        "Chrome"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Which of these is a web browser?",
+      "options": [
+        "Chrome",
+        "Python",
+        "Excel",
+        "Photoshop"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does GPU stand for?",
+      "options": [
+        "Graphics Power Unit",
+        "Global Processing Utility",
+        "Graphics Processing Unit",
+        "General Purpose Unit"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does IoT stand for?",
+      "options": [
+        "Integration of Technology",
+        "Internet of Things",
+        "Input Output Terminal",
+        "Internal Optical Transfer"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the most common file extension for images?",
+      "options": [
+        ".jpg",
+        ".mp3",
+        ".doc",
+        ".exe"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Which symbol is used in email addresses?",
+      "options": [
+        "#",
+        "&",
+        "$",
+        "@"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does AI stand for?",
+      "options": [
+        "Analog Input",
+        "Automated Interface",
+        "Advanced Integration",
+        "Artificial Intelligence"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "How many bits are in a byte?",
+      "options": [
+        "16",
+        "8",
+        "32",
+        "4"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does VPN stand for?",
+      "options": [
+        "Virtual Public Network",
+        "Virtual Private Network",
+        "Very Private Node",
+        "Verified Private Node"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Which company developed Windows?",
+      "options": [
+        "Apple",
+        "Google",
+        "IBM",
+        "Microsoft"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Which company developed Android?",
+      "options": [
+        "Google",
+        "Samsung",
+        "Apple",
+        "Microsoft"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the shortcut to undo an action?",
+      "options": [
+        "Ctrl+Y",
+        "Ctrl+A",
+        "Ctrl+X",
+        "Ctrl+Z"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does HTTP stand for?",
+      "options": [
+        "Hyper Terminal Transfer Protocol",
+        "HyperText Transfer Protocol",
+        "High Tech Transfer Process",
+        "Home Text Transfer Page"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a firewall used for?",
+      "options": [
+        "Cooling the CPU",
+        "Network security",
+        "Storing files",
+        "Printing documents"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Which language is used to style web pages?",
+      "options": [
+        "CSS",
+        "Python",
+        "Java",
+        "C++"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does CSS stand for?",
+      "options": [
+        "Coded Style Sheets",
+        "Computer Style System",
+        "Cascading Style Sheets",
+        "Creative Style Software"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Which device stores data permanently?",
+      "options": [
+        "Hard Drive",
+        "CPU",
+        "Monitor",
+        "RAM"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is cloud computing?",
+      "options": [
+        "A type of processor in the given",
+        "A programming language as part of the system",
+        "Computing during rainy weather",
+        "Using remote servers over the internet"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does FAQ stand for?",
+      "options": [
+        "Frequently Asked Questions",
+        "Fast Access Query",
+        "First Available Queue",
+        "File And Queue"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Which of these is NOT a programming language?",
+      "options": [
+        "Java",
+        "Python",
+        "Photoshop",
+        "C++"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the binary number system based on?",
+      "options": [
+        "A to F",
+        "0 and 1",
+        "1 to 8",
+        "0 to 9"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does BIOS stand for?",
+      "options": [
+        "Base Integrated Operating Software",
+        "Binary Internal Operating System",
+        "Basic Input Output System",
+        "Boot Initialization Output System"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is phishing?",
+      "options": [
+        "A type of programming",
+        "A cyber attack using fake emails",
+        "A networking protocol",
+        "A hardware component"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Which storage has the largest capacity typically?",
+      "options": [
+        "CD",
+        "Hard Drive",
+        "Floppy Disk",
+        "USB Flash Drive"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does HDMI stand for?",
+      "options": [
+        "Hard Drive Media Input",
+        "High Definition Multimedia Interface",
+        "High Data Memory Interface",
+        "Hybrid Digital Media Input"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does ISP stand for?",
+      "options": [
+        "Internal System Process",
+        "Integrated Software Platform",
+        "Internet Service Provider",
+        "Internet Security Protocol"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the function of a router?",
+      "options": [
+        "Display graphics",
+        "Direct network traffic",
+        "Process calculations",
+        "Store files"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Which of these is a social media platform?",
+      "options": [
+        "MySQL",
+        "Python",
+        "Linux",
+        "Instagram"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does the Delete key do?",
+      "options": [
+        "Prints the document to link related table",
+        "Removes characters after the cursor",
+        "Opens a new window to link related table",
+        "Saves the file within the database schema"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the purpose of antivirus software?",
+      "options": [
+        "Protect against malware",
+        "Connect to WiFi",
+        "Speed up the CPU",
+        "Manage files"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Which cable type is commonly used for internet?",
+      "options": [
+        "USB",
+        "Ethernet",
+        "VGA",
+        "HDMI"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does Bluetooth enable?",
+      "options": [
+        "File compression",
+        "Internet browsing",
+        "Video editing",
+        "Short-range wireless communication"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the main purpose of an email?",
+      "options": [
+        "Browsing websites",
+        "Editing photos in the given",
+        "Sending electronic messages",
+        "Playing games for the specified"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Which file extension is for video files?",
+      "options": [
+        ".mp4",
+        ".exe",
+        ".doc",
+        ".jpg"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'download' mean?",
+      "options": [
+        "Transfer data from internet to device",
+        "Restart the computer for the specified",
+        "Delete files based on the implementation design",
+        "Upload data to cloud during the standard"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a cursor?",
+      "options": [
+        "A type of virus",
+        "A pointer on the screen",
+        "A programming function",
+        "A storage device"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Which key combination selects all text?",
+      "options": [
+        "Ctrl+D",
+        "Ctrl+P",
+        "Ctrl+S",
+        "Ctrl+A"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does ROM stand for?",
+      "options": [
+        "Random Output Memory",
+        "Read Online Module",
+        "Read Only Memory",
+        "Run On Machine"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a megabyte?",
+      "options": [
+        "Approximately 1 million bytes",
+        "1 billion bytes for the specified",
+        "100 bytes during the standard",
+        "1 thousand bytes"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Which company created Java?",
+      "options": [
+        "Sun Microsystems",
+        "Microsoft",
+        "Apple",
+        "Google"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does DNS stand for?",
+      "options": [
+        "Digital Network Service",
+        "Dynamic Name Server",
+        "Domain Name System",
+        "Data Node Structure"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does IP stand for in networking?",
+      "options": [
+        "Internet Protocol",
+        "Internal Process",
+        "Information Packet",
+        "Integrated Platform"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does SQL stand for?",
+      "options": [
+        "Sequential Query Listing",
+        "Simple Question Language",
+        "Structured Query Language",
+        "System Quality Logic"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does API stand for?",
+      "options": [
+        "Advanced Programming Instruction",
+        "Application Protocol Internet",
+        "Automated Process Integration",
+        "Application Programming Interface"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does OOP stand for?",
+      "options": [
+        "Ordered Operation Process",
+        "Object Oriented Programming",
+        "Output Oriented Programming",
+        "Open Online Protocol"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a pixel?",
+      "options": [
+        "Smallest unit of a digital image",
+        "A programming language",
+        "A network protocol",
+        "A type of virus as part of the system"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'open source' mean?",
+      "options": [
+        "Software costs money",
+        "The program is always running",
+        "Hardware is exposed",
+        "Source code is publicly available"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Who is known as the father of computers?",
+      "options": [
+        "Alan Turing",
+        "Charles Babbage",
+        "Bill Gates",
+        "Steve Jobs"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does SMTP stand for?",
+      "options": [
+        "Secure Mail Transfer Process",
+        "Standard Message Transfer Platform",
+        "Simple Mail Transfer Protocol",
+        "System Mail Transport Protocol"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the main function of RAM?",
+      "options": [
+        "Displaying graphics in the source code structure",
+        "Temporary data storage for active processes",
+        "Connecting to the internet for the given",
+        "Permanent file storage during the compilation process"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Which data structure uses FIFO ordering?",
+      "options": [
+        "Queue",
+        "Graph",
+        "Stack",
+        "Tree"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "Which data structure uses LIFO ordering?",
+      "options": [
+        "Linked List",
+        "Queue",
+        "Array",
+        "Stack"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the time complexity of binary search?",
+      "options": [
+        "O(n)",
+        "O(log n)",
+        "O(1)",
+        "O(n^2)"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "Which sorting algorithm has the best average time complexity?",
+      "options": [
+        "Merge Sort",
+        "Insertion Sort",
+        "Selection Sort",
+        "Bubble Sort"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the worst-case time complexity of Quick Sort?",
+      "options": [
+        "O(log n)",
+        "O(n log n)",
+        "O(n^2)",
+        "O(n)"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "Which protocol is used for secure web browsing?",
+      "options": [
+        "HTTP",
+        "FTP",
+        "SMTP",
+        "HTTPS"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "Which language is primarily used for iOS development?",
+      "options": [
+        "C++",
+        "Python",
+        "Java",
+        "Swift"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a primary key in a database?",
+      "options": [
+        "A password for access for structured data",
+        "The first column in a table",
+        "The fastest query method for organizing",
+        "A unique identifier for each record"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the maximum value of a byte?",
+      "options": [
+        "256",
+        "512",
+        "255",
+        "128"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What does HTTPS add over HTTP?",
+      "options": [
+        "Improved visual rendering speed",
+        "Encryption via SSL/TLS",
+        "Higher bandwidth throughput",
+        "Compressed file transfer support"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a foreign key in a database?",
+      "options": [
+        "An encrypted password across the relational database",
+        "The last column in a table for structured data retrieval",
+        "A field that references a primary key in another table",
+        "A backup copy of data during query execution"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is recursion?",
+      "options": [
+        "A sorting algorithm",
+        "A function that calls itself",
+        "A loop that runs forever",
+        "A type of variable"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of a compiler?",
+      "options": [
+        "Execute code sequentially line by line",
+        "Translate source code to machine code",
+        "Identify and report debugging errors",
+        "Allocate and manage program memory"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the difference between == and === in JavaScript?",
+      "options": [
+        "== validates both data type and value",
+        "=== performs variable assignment only",
+        "They function identically in all cases",
+        "=== checks type and value, == only checks value"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What does DRY stand for in programming?",
+      "options": [
+        "Data Ready for Yielding",
+        "Don't Repeat Yourself",
+        "Dynamic Runtime Yield",
+        "A process that debug run yield and coordinates communication between modules"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is an array?",
+      "options": [
+        "A single variable to access stored elements",
+        "A type of loop for efficient data organization",
+        "A collection of elements stored at contiguous memory locations",
+        "A function parameter during insertion and deletion"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a linked list?",
+      "options": [
+        "An array with fixed size when handling large datasets",
+        "A type of database for efficient data organization",
+        "A sorting algorithm when handling large datasets",
+        "A data structure where elements point to the next element"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is encapsulation in OOP?",
+      "options": [
+        "Bundling data and methods that operate on that data",
+        "Inheriting from a parent class during the standard operation cycle",
+        "Replacing methods from the parent class",
+        "Instantiating multiple copies of objects"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is inheritance in OOP?",
+      "options": [
+        "Specifying the interface for an abstraction",
+        "Constructing new objects from base templates",
+        "A class acquiring properties of another class",
+        "Concealing implementation details from external access"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is polymorphism in OOP?",
+      "options": [
+        "Restricting access to internal data",
+        "Allocating and freeing dynamic memory",
+        "Objects taking many forms",
+        "A component that creating classes and coordinates communication between modules"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a constructor?",
+      "options": [
+        "A loop structure for repeated execution",
+        "A method called when an object is created",
+        "A method that deallocates object memory",
+        "A type of variable for constant values"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of an index in a database?",
+      "options": [
+        "Speed up data retrieval",
+        "Remove duplicate record entries",
+        "Encrypt sensitive data at rest",
+        "Create backup copies of tables"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is normalization in databases?",
+      "options": [
+        "Creating full backups of table data",
+        "Applying encryption to stored records",
+        "Expanding data to increase table size",
+        "Organizing data to reduce redundancy"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a Boolean data type?",
+      "options": [
+        "A text string",
+        "A list of items",
+        "A decimal number",
+        "True or False"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a variable in programming?",
+      "options": [
+        "A function name throughout the code",
+        "A type of loop for the given",
+        "A fixed constant for the given",
+        "A named storage location for data"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What does IDE stand for?",
+      "options": [
+        "Intelligent Design Editor",
+        "Integrated Development Environment",
+        "Internal Data Engine",
+        "Internet Development Extension"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is version control?",
+      "options": [
+        "A debugging tool",
+        "Tracking changes to code over time",
+        "A type of encryption",
+        "Controlling software versions on a shelf"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is Git?",
+      "options": [
+        "A web browser throughout the processing",
+        "A compiled programming language for web applications",
+        "A distributed version control system",
+        "A database for the specified system"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a function in programming?",
+      "options": [
+        "A variable type as part of the language syntax",
+        "A data structure throughout the code lifecycle",
+        "A file format in the source code structure",
+        "A reusable block of code that performs a task"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of a loop?",
+      "options": [
+        "Establish a connection to the database",
+        "Define and instantiate a new class",
+        "Repeat a block of code multiple times",
+        "Declare and initialize a new variable"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is an IP address?",
+      "options": [
+        "A type of cable between client and server",
+        "A unique number identifying a device on a network",
+        "A website name between client and server",
+        "A programming language between client and server"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the difference between TCP and UDP?",
+      "options": [
+        "TCP only works over wireless connections during network communication",
+        "TCP is reliable and ordered, UDP is faster but unreliable",
+        "UDP offers stronger security guarantees across the application layer",
+        "Both protocols function exactly the same between client and server"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a hash table?",
+      "options": [
+        "A sorting algorithm to maintain database consistency",
+        "A type of encryption within the database schema",
+        "A database type in the database management system",
+        "A data structure that maps keys to values"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the time complexity of accessing an array element by index?",
+      "options": [
+        "O(log n)",
+        "O(n^2)",
+        "O(1)",
+        "O(n)"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a stack overflow?",
+      "options": [
+        "A protocol that when ram is full and enforces security and access restrictions",
+        "A framework that when a hard drive is full and manages memory allocation and deallocation",
+        "A component that when the cpu overheats and maintains state across multiple sessions",
+        "When the call stack exceeds its limit"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the difference between a class and an object?",
+      "options": [
+        "A class is an instance",
+        "An object is a blueprint",
+        "A protocol that they are the same and enforces security and access restrictions",
+        "A class is a blueprint, an object is an instance"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What does JSON stand for?",
+      "options": [
+        "JavaScript Online Node",
+        "JavaScript Object Notation",
+        "Joint System Online Network",
+        "Java Standard Object Naming"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is an algorithm?",
+      "options": [
+        "A network protocol using the iterative approach",
+        "A type of computer for the given data structure",
+        "A step-by-step procedure to solve a problem",
+        "A programming language relative to the input elements"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a binary tree?",
+      "options": [
+        "A tree where each node has at most two children",
+        "A tree stored in binary format using the standard",
+        "A tree with unlimited children during insertion and deletion",
+        "A tree with only one branch during insertion and deletion"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of a cache?",
+      "options": [
+        "Establish a direct internet connection during the standard",
+        "Permanently save files to the hard drive",
+        "Store frequently accessed data for faster retrieval",
+        "Render and display graphical user interface"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a thread in computing?",
+      "options": [
+        "A type of cable through the kernel interface",
+        "The smallest unit of CPU execution",
+        "A network connection at the hardware",
+        "A file type managed by the operating system"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is an interface in OOP?",
+      "options": [
+        "A contract that defines methods a class must implement",
+        "A graphical user interface in the given computational context",
+        "A database connection based on the implementation design",
+        "A type of variable in the given computational context"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What does CRUD stand for?",
+      "options": [
+        "Create, Read, Update, Delete",
+        "Cache, Render, Update, Deploy",
+        "Copy, Run, Undo, Debug",
+        "Compile, Read, Upload, Download"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of middleware?",
+      "options": [
+        "An approach that hardware between cpu and ram and resolves conflicts in shared data access",
+        "Software that connects different applications",
+        "A database engine",
+        "A type of firewall"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a RESTful API?",
+      "options": [
+        "A sleeping program throughout the processing pipeline",
+        "A type of database throughout the processing pipeline",
+        "An API that follows REST architectural principles",
+        "A file transfer protocol according to the technical"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a NULL value in a database?",
+      "options": [
+        "A boolean value equal to false",
+        "The absence of a value",
+        "A numeric value equal to zero",
+        "An empty string"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a subnet mask?",
+      "options": [
+        "An encryption method according to the technical specification",
+        "A number that separates network and host portions of an IP",
+        "A type of firewall during the standard operation cycle",
+        "A hardware component within the defined system parameters"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the OSI model?",
+      "options": [
+        "A 7-layer networking framework",
+        "A programming paradigm",
+        "An operating system",
+        "A database management model for structured data"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "How many layers does the OSI model have?",
+      "options": [
+        "7",
+        "5",
+        "6",
+        "4"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the difference between GET and POST in HTTP?",
+      "options": [
+        "GET retrieves data, POST sends data",
+        "POST is inherently faster than GET",
+        "GET provides stronger security features",
+        "Both methods are completely identical"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a cookie in web browsing?",
+      "options": [
+        "A server component over the network connection",
+        "A programming function during network communication",
+        "Small data stored by websites on your browser",
+        "A type of virus through the transport layer"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of CSS Flexbox?",
+      "options": [
+        "Creating flexible responsive layouts",
+        "Adding animated transitions to elements",
+        "Writing client-side JavaScript logic",
+        "Connecting front-end to database servers"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a framework in software development?",
+      "options": [
+        "A testing tool in the given computational context",
+        "A network cable within the defined system parameters",
+        "A type of computer in the given computational context",
+        "A pre-built structure that provides common functionality"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is agile development?",
+      "options": [
+        "An iterative approach to software development",
+        "A type of testing as part of the system architecture",
+        "A programming language throughout the processing pipeline",
+        "A database method within the defined system parameters"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the difference between stack and heap memory?",
+      "options": [
+        "Heap memory stores constant values only for sequential data processing",
+        "Stack is for local variables, heap for dynamic allocation",
+        "Both memory types function identically when handling large datasets",
+        "Stack memory is inherently much slower within the allocated memory space"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is Big O notation used for?",
+      "options": [
+        "Organizing and managing database tables",
+        "Describing algorithm performance",
+        "Designing graphical user interface layouts",
+        "Writing large-scale software applications"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a syntax error?",
+      "options": [
+        "A violation of the programming language rules",
+        "A hardware failure throughout the processing pipeline",
+        "A logical mistake in the program for the specified",
+        "A network error within the defined system parameters"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the difference between a compiler and an interpreter?",
+      "options": [
+        "A system that they are the same and organizes and processes data sequentially",
+        "An interpreter is faster",
+        "A compiler translates all at once, interpreter line by line",
+        "A compiler runs code directly"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a virtual machine?",
+      "options": [
+        "A very fast computer in the given computational",
+        "A physical server based on the implementation design",
+        "A type of cloud storage in the given",
+        "Software that emulates a computer system"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a container in software?",
+      "options": [
+        "A physical box for hardware according to the technical specification",
+        "A database table for the specified system requirements",
+        "A type of variable during the standard operation cycle",
+        "A lightweight isolated environment for running applications"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What does MVC stand for?",
+      "options": [
+        "Machine-View-Control",
+        "Multiple-Variable-Code",
+        "Main-Virtual-Computer",
+        "Model-View-Controller"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is responsive design?",
+      "options": [
+        "A programming paradigm during the standard operation cycle",
+        "A fast website in the given computational context",
+        "Web design that adapts to different screen sizes",
+        "A type of database as part of the system architecture"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a relational database?",
+      "options": [
+        "A database that stores data in tables with relationships",
+        "A non-structured database for organizing table records",
+        "A database that uses files to maintain database consistency",
+        "A flat file system for organizing table records"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of a JOIN in SQL?",
+      "options": [
+        "Combine rows from two or more tables",
+        "Remove unwanted records from a table",
+        "Generate a completely new database schema",
+        "Arrange data in ascending or descending order"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is an event listener in programming?",
+      "options": [
+        "Code that waits for and responds to events",
+        "A log file within the program execution flow",
+        "A microphone input for the given programming context",
+        "A network monitor throughout the code lifecycle"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is machine learning?",
+      "options": [
+        "A networking protocol during the standard operation cycle",
+        "Programming a machine manually within the defined",
+        "A subset of AI where systems learn from data",
+        "A type of hardware in the given computational context"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of a CDN?",
+      "options": [
+        "Distribute content to servers closer to users",
+        "Identify and resolve network connectivity errors",
+        "Create new database instances from templates",
+        "Reduce the file size through compression"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What does SaaS stand for?",
+      "options": [
+        "Software as a Service",
+        "Storage as a System",
+        "System and Application Software",
+        "Server and Application Service"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is pair programming?",
+      "options": [
+        "Writing code in pairs of functions throughout the code lifecycle",
+        "Writing source code using binary notation",
+        "A debugging technique in object-oriented design patterns",
+        "Two developers working together at one workstation"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is unit testing?",
+      "options": [
+        "Validating the entire network infrastructure",
+        "Evaluating the complete system end to end",
+        "Testing individual components of software",
+        "Verifying the physical hardware components"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a design pattern?",
+      "options": [
+        "A networking protocol as part of the system architecture",
+        "A reusable solution to a common software problem",
+        "A UI color scheme for the specified system requirements",
+        "A database schema throughout the processing pipeline"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the Waterfall model?",
+      "options": [
+        "A type of database according to the technical specification",
+        "A linear sequential software development approach",
+        "A sorting algorithm for the specified system requirements",
+        "A network topology as part of the system architecture"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a deadlock in operating systems?",
+      "options": [
+        "A process that runs forever through the kernel interface",
+        "A memory overflow error during program execution time",
+        "A crashed application by the process control block",
+        "Two processes waiting for each other indefinitely"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the space complexity of a hash table?",
+      "options": [
+        "O(1)",
+        "O(n^2)",
+        "O(n)",
+        "O(log n)"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "Which of these is NOT a programming paradigm?",
+      "options": [
+        "Object-Oriented",
+        "Structural",
+        "Functional",
+        "Procedural"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the time complexity of inserting into a balanced BST?",
+      "options": [
+        "O(1)",
+        "O(n^2)",
+        "O(log n)",
+        "O(n)"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a mutex?",
+      "options": [
+        "A synchronization primitive for mutual exclusion",
+        "A network device as part of the system architecture",
+        "A sorting algorithm for the specified system requirements",
+        "A type of processor as part of the system architecture"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a semaphore?",
+      "options": [
+        "A data structure throughout the processing pipeline as part of the system",
+        "A web communication protocol for client requests",
+        "A type of memory for the specified system requirements",
+        "A signaling mechanism for controlling access to shared resources"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between process and thread?",
+      "options": [
+        "Threads are slower by the process control block",
+        "Processes share memory managed by the operating system",
+        "They are identical during process scheduling",
+        "A process has its own memory space, threads share memory"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is dynamic programming?",
+      "options": [
+        "Writing code dynamically throughout the code lifecycle",
+        "A type of OOP during the compilation process",
+        "Solving problems by breaking them into overlapping subproblems",
+        "Programming that changes at runtime throughout the code lifecycle"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the time complexity of Dijkstra's algorithm?",
+      "options": [
+        "O((V+E) log V)",
+        "O(V^2)",
+        "O(n)",
+        "O(1)"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a B-tree used for?",
+      "options": [
+        "Network routing for efficient data organization",
+        "Efficient storage and retrieval in databases and file systems",
+        "Sorting arrays when handling large datasets to access stored elements",
+        "Graphics rendering in the underlying data model"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the CAP theorem?",
+      "options": [
+        "A theory about CPU speed as part of the system architecture based on the implementation design",
+        "A sorting theorem during the standard operation cycle according to the technical specification",
+        "A programming paradigm within the defined system parameters as part of the system architecture",
+        "A distributed system can only guarantee 2 of: Consistency, Availability, Partition tolerance"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a race condition?",
+      "options": [
+        "A network speed test based on the implementation design for the specified system requirements",
+        "When two threads access shared data simultaneously causing unexpected results",
+        "A type of sorting for the specified system requirements as part of the system architecture",
+        "A fast algorithm based on the implementation design throughout the processing pipeline"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is referential integrity in databases?",
+      "options": [
+        "Ensuring foreign key values match existing primary keys",
+        "Encrypting references across the relational database",
+        "Backing up data within the database schema",
+        "Making data faster within the database schema"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Singleton design pattern?",
+      "options": [
+        "A sorting pattern during the standard",
+        "Ensures a class has only one instance",
+        "A pattern that creates multiple separate objects",
+        "A database pattern as part of the system"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Observer design pattern?",
+      "options": [
+        "A testing method across the application layer",
+        "A debugging pattern across the application layer",
+        "Objects subscribe to events from another object",
+        "Watching code execute between client and server"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Factory design pattern?",
+      "options": [
+        "Creates objects without specifying the exact class",
+        "A manufacturing simulator based on the implementation design",
+        "A data storage pattern for the specified system requirements",
+        "A networking pattern in the given computational context"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a graph traversal algorithm?",
+      "options": [
+        "An algorithm that visits all nodes in a graph systematically",
+        "A CSS animation across all possible inputs depending on the input size",
+        "A chart drawing tool across all possible inputs",
+        "A database query using the iterative approach"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between BFS and DFS?",
+      "options": [
+        "BFS explores level by level, DFS goes deep first",
+        "DFS is always faster as part of the system architecture",
+        "BFS uses a stack in the given computational context",
+        "They are identical according to the technical specification"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What data structure does BFS use?",
+      "options": [
+        "Queue",
+        "Array",
+        "Stack",
+        "Heap"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What data structure does DFS use?",
+      "options": [
+        "Queue",
+        "Heap",
+        "Stack",
+        "Hash Table"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a heap data structure?",
+      "options": [
+        "A complete binary tree satisfying the heap property",
+        "A pile of data within the allocated memory space",
+        "A linked list variant during insertion and deletion",
+        "A type of stack within the allocated memory space"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the time complexity of heap sort?",
+      "options": [
+        "O(n^2)",
+        "O(n)",
+        "O(n log n)",
+        "O(log n)"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is memoization?",
+      "options": [
+        "A memory allocation technique during the standard",
+        "Caching results of expensive function calls",
+        "A type of encryption in the given computational context",
+        "A database optimization within the defined system"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the halting problem?",
+      "options": [
+        "It is undecidable whether a program will finish or run forever",
+        "A sorting limitation according to the technical specification",
+        "A CPU cooling issue based on the implementation design",
+        "A network timeout as part of the system architecture"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is NP-completeness?",
+      "options": [
+        "Not Possible to compute within the defined system parameters for the specified system requirements",
+        "Problems verifiable in polynomial time but not known to be solvable in polynomial time",
+        "New Programming concept based on the implementation design according to the technical specification",
+        "A network protocol based on the implementation design in the given computational context"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a red-black tree?",
+      "options": [
+        "A self-balancing binary search tree",
+        "A tree with colored nodes for decoration",
+        "A sorting method",
+        "A graph algorithm"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the amortized time complexity of dynamic array insertion?",
+      "options": [
+        "O(log n)",
+        "O(n^2)",
+        "O(n)",
+        "O(1)"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a trie data structure used for?",
+      "options": [
+        "Efficient string searching and prefix matching",
+        "Sorting numbers for sequential data processing",
+        "Network routing in the underlying data model",
+        "Memory management using the standard implementation"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is ACID in databases?",
+      "options": [
+        "Atomicity, Consistency, Isolation, Durability",
+        "Access, Control, Index, Data",
+        "Add, Create, Insert, Delete",
+        "Automated Concurrent Indexed Database"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a lambda function?",
+      "options": [
+        "A type of loop during the compilation process",
+        "A Greek programming language",
+        "An anonymous function defined inline",
+        "A network protocol for the given"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is garbage collection?",
+      "options": [
+        "Automatic memory management by reclaiming unused objects",
+        "Cleaning up code syntax in the given computational context",
+        "Removing network packets in the given computational context",
+        "Deleting files from disk as part of the system architecture"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between strong and weak typing?",
+      "options": [
+        "Strong typing enforces type rules strictly, weak allows implicit conversion",
+        "Strong typing has no types throughout the processing pipeline according to the technical",
+        "They are the same as part of the system architecture",
+        "Weak typing is more strict during the standard operation cycle"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a closure in programming?",
+      "options": [
+        "A type of class in the source code structure",
+        "A function that captures variables from its enclosing scope",
+        "A way to close a program within the program execution flow",
+        "A debugging technique throughout the code lifecycle"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is tail recursion?",
+      "options": [
+        "Recursion at the end of a program in the given computational context",
+        "Recursion with no base case based on the implementation design",
+        "A type of loop for the specified system requirements",
+        "Recursion where the recursive call is the last operation"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the time complexity of counting sort?",
+      "options": [
+        "O(n + k)",
+        "O(log n)",
+        "O(n^2)",
+        "O(n log n)"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a memory leak?",
+      "options": [
+        "A network security vulnerability in the firewall",
+        "When RAM physically breaks for system",
+        "A type of buffer through the kernel interface",
+        "When allocated memory is never freed"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the purpose of a load balancer?",
+      "options": [
+        "Balance RAM usage according to the technical specification",
+        "Distribute incoming traffic across multiple servers",
+        "Encrypt network traffic according to the technical specification",
+        "Compress data within the defined system parameters"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is sharding in databases?",
+      "options": [
+        "Creating indexes in the database management system",
+        "Splitting data across multiple databases",
+        "Encrypting data to maintain database consistency",
+        "Compressing tables during query execution"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a microservices architecture?",
+      "options": [
+        "Building an app as a collection of small independent services",
+        "Using very small code files within the defined system parameters",
+        "A testing framework according to the technical specification",
+        "A type of CPU in the given computational context"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is eventual consistency?",
+      "options": [
+        "A type of error during the standard operation cycle",
+        "Data is always consistent in the given computational context",
+        "All replicas will converge to the same value given enough time",
+        "Immediate synchronization as part of the system architecture"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the purpose of a message queue?",
+      "options": [
+        "A type of email",
+        "A chat application using the standard implementation",
+        "Asynchronous communication between services",
+        "Sorting messages alphabetically when handling"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a bloom filter?",
+      "options": [
+        "A network filter during the standard operation cycle",
+        "An image filter within the defined system parameters",
+        "A type of firewall for the specified system requirements",
+        "A probabilistic data structure for set membership testing"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Master Theorem used for?",
+      "options": [
+        "UI design for the specified system requirements",
+        "Solving divide-and-conquer recurrence relations",
+        "Database management for the specified system requirements",
+        "Network optimization during the standard operation cycle"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a topological sort?",
+      "options": [
+        "A rendering technique using the iterative",
+        "Linear ordering of vertices in a DAG",
+        "Sorting by geographic location",
+        "A spatial data structure in the average"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between concurrency and parallelism?",
+      "options": [
+        "Concurrency requires multiple CPUs for the specified system requirements",
+        "Parallelism is slower according to the technical specification for the specified system requirements",
+        "They are identical based on the implementation design as part of the system architecture",
+        "Concurrency is managing multiple tasks, parallelism is executing them simultaneously"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a context switch?",
+      "options": [
+        "Switching monitors as part of the system architecture",
+        "Saving and loading process state when switching between processes",
+        "A network protocol change based on the implementation design",
+        "Changing programming languages based on the implementation design"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is virtual memory?",
+      "options": [
+        "Encrypted RAM during program execution time",
+        "Using disk space to extend available RAM",
+        "A type of cache within the system memory space",
+        "Memory in the cloud managed by the operating system"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a page fault?",
+      "options": [
+        "A printing error for the specified system requirements for the specified system requirements",
+        "A syntax error throughout the processing pipeline as part of the system architecture",
+        "A web page error based on the implementation design in the given computational context",
+        "When accessed data is not in physical memory and must be loaded from disk"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Traveling Salesman Problem?",
+      "options": [
+        "A logistics company within the defined system parameters",
+        "A networking algorithm throughout the processing pipeline",
+        "Finding the shortest route visiting all cities exactly once",
+        "A database query throughout the processing pipeline"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a spanning tree?",
+      "options": [
+        "A subgraph that connects all vertices with minimum edges",
+        "A file system structure using the standard implementation",
+        "A network topology during insertion and deletion",
+        "A type of binary tree for sequential data processing"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is Kruskal's algorithm used for?",
+      "options": [
+        "Sorting arrays depending on the input size",
+        "Searching graphs using the iterative",
+        "A data compression algorithm for file archiving",
+        "Finding the minimum spanning tree"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between SQL and NoSQL?",
+      "options": [
+        "NoSQL is always faster to link related table entries",
+        "SQL cannot handle large data within the database schema",
+        "They are the same during query execution for organizing table records",
+        "SQL uses structured tables, NoSQL uses flexible document/key-value stores"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a dependency injection?",
+      "options": [
+        "A testing technique within the defined system parameters during the standard operation cycle",
+        "Injecting code into a running program within the defined system parameters",
+        "Providing dependencies to a class from outside rather than creating them internally",
+        "A security vulnerability in the given computational context as part of the system architecture"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the SOLID principle in OOP?",
+      "options": [
+        "A type of hard drive over the network connection",
+        "Five design principles for maintainable software",
+        "A network protocol between client and server",
+        "A database standard across the application layer"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What does the S in SOLID stand for?",
+      "options": [
+        "Secure Software Principle",
+        "Single Responsibility Principle",
+        "System Stability Principle",
+        "Sorted Structure Principle"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a compiler optimization?",
+      "options": [
+        "Adding features as part of the system architecture",
+        "Making the compiler run faster throughout the processing pipeline",
+        "Transforming code to improve performance without changing behavior",
+        "Removing bugs according to the technical specification"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between static and dynamic typing?",
+      "options": [
+        "Static checks types at compile time, dynamic at runtime",
+        "Dynamic is faster to compile based on the implementation design",
+        "They are the same in the given computational context",
+        "Static has no types based on the implementation design"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a promise in JavaScript?",
+      "options": [
+        "A type of variable within the protocol stack through the transport layer",
+        "A security feature using standard port numbers for secure data transmission",
+        "An object representing the eventual completion of an async operation",
+        "A guaranteed execution over the network connection using standard port numbers"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the time complexity of finding an element in an unsorted array?",
+      "options": [
+        "O(n)",
+        "O(log n)",
+        "O(1)",
+        "O(n^2)"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is an AVL tree?",
+      "options": [
+        "A non-binary tree for sequential data processing when handling large datasets",
+        "A graph structure during insertion and deletion for sequential data processing",
+        "A self-balancing BST where height difference between subtrees is at most 1",
+        "A tree named after a person for sequential data processing"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the purpose of a symbol table in a compiler?",
+      "options": [
+        "Create graphical symbols within the database schema",
+        "Manage network symbols for organizing table records",
+        "Store information about identifiers in the source code",
+        "Display special characters in the database management system"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a finite automaton?",
+      "options": [
+        "A sorting algorithm as part of the system architecture",
+        "A robot for the specified system requirements",
+        "A mathematical model of computation with finite states",
+        "A database type during the standard operation cycle"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Church-Turing thesis?",
+      "options": [
+        "A database normalization rule based on the implementation design",
+        "A thesis about church software throughout the processing pipeline",
+        "A networking theory within the defined system parameters",
+        "Any computable function can be computed by a Turing machine"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a convex hull algorithm?",
+      "options": [
+        "A compression algorithm depending on the input size",
+        "Finds the smallest convex polygon enclosing all points",
+        "Sorts points by distance using the iterative approach",
+        "A 3D rendering technique across all possible inputs"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What does LED stand for?",
+      "options": [
+        "Linear Electric Detector",
+        "Liquid Electronic Display",
+        "Light Emitting Diode",
+        "Low Energy Device"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a motherboard?",
+      "options": [
+        "The main circuit board of a computer",
+        "A keyboard type in the given computational",
+        "An external drive in the given",
+        "A power supply during the standard"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does GHz measure in a CPU?",
+      "options": [
+        "Network speed",
+        "Clock speed",
+        "Screen resolution",
+        "Storage capacity"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a screenshot?",
+      "options": [
+        "An image of what is on your screen",
+        "A video recording in the given",
+        "A camera photo during the standard",
+        "A printed page as part of the system"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is spam in email?",
+      "options": [
+        "Unwanted bulk messages",
+        "A virus",
+        "An attachment",
+        "A folder"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does Ctrl+F do?",
+      "options": [
+        "Find text",
+        "Format text",
+        "Open folder",
+        "Save file"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a hashtag used for on social media?",
+      "options": [
+        "Encrypting messages",
+        "Sending files",
+        "Categorizing content",
+        "Video calling"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 4G and 5G refer to?",
+      "options": [
+        "Storage sizes as part of the system architecture",
+        "Graphics quality levels for the specified",
+        "Generations of mobile network technology",
+        "Programming versions for the specified system"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a touchscreen?",
+      "options": [
+        "A speaker system in the given computational",
+        "A display that responds to touch input",
+        "A keyboard replacement for the specified",
+        "A type of mouse according to the technical"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a QR code?",
+      "options": [
+        "A file format as part of the language syntax",
+        "A network protocol as part of the language",
+        "A programming language in object-oriented",
+        "A scannable barcode that stores data"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'backup' mean?",
+      "options": [
+        "Making a copy of data for safety",
+        "Updating software during the standard",
+        "Connecting to WiFi",
+        "Deleting old files for the specified"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is an emoji?",
+      "options": [
+        "A file type throughout the processing pipeline",
+        "A programming error in the given",
+        "A small digital icon used in messaging",
+        "A network signal as part of the system"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is streaming?",
+      "options": [
+        "Playing media in real time over the internet",
+        "Downloading a file throughout the processing pipeline",
+        "Sending an email during the standard operation cycle",
+        "Printing a document for the specified system requirements"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'upload' mean?",
+      "options": [
+        "Restart the computer for the specified",
+        "Delete a file as part of the system architecture",
+        "Transfer data from device to internet",
+        "Download a file according to the technical"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a webcam?",
+      "options": [
+        "A camera built into or connected to a computer",
+        "A web browser across the application layer",
+        "A type of internet using standard port numbers",
+        "A storage device over the network connection"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a GIF?",
+      "options": [
+        "A video file",
+        "A music file",
+        "An animated image format",
+        "A text document"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'reboot' mean?",
+      "options": [
+        "Install new software",
+        "Restart a computer",
+        "Connect to internet",
+        "Delete files"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a tablet computer?",
+      "options": [
+        "A type of monitor",
+        "A desktop computer",
+        "A keyboard across the relational",
+        "A portable touchscreen device"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is two-factor authentication?",
+      "options": [
+        "Logging in twice to protect sensitive data",
+        "Having two passwords",
+        "Using two methods to verify identity",
+        "Using two computers against unauthorized"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a podcast?",
+      "options": [
+        "A programming tool for the specified system requirements",
+        "A type of virus based on the implementation design",
+        "A digital audio program available for download",
+        "A hardware device according to the technical specification"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does NFC stand for?",
+      "options": [
+        "Network Function Call",
+        "New File Creator",
+        "Near Field Communication",
+        "Nano Frequency Channel"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is incognito mode in a browser?",
+      "options": [
+        "An offline mode in the given computational context",
+        "A faster browsing mode during the standard",
+        "Private browsing that does not save history",
+        "A developer mode in the given computational context"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is an app?",
+      "options": [
+        "A software application",
+        "A hardware component",
+        "A type of cable",
+        "A network protocol"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a domain name?",
+      "options": [
+        "A programming language",
+        "A database",
+        "A type of server",
+        "The address of a website"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'lag' mean in computing?",
+      "options": [
+        "A storage issue for the specified",
+        "A delay or slow response time",
+        "A programming error",
+        "A type of connection"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is an avatar?",
+      "options": [
+        "A digital representation of a user",
+        "A type of virus in the given",
+        "A file format throughout the processing",
+        "A hardware device for the specified"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does TB stand for in storage?",
+      "options": [
+        "Terabyte",
+        "Transfer Base",
+        "Temporary Backup",
+        "Total Bytes"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is e-commerce?",
+      "options": [
+        "Electronic communication",
+        "Buying and selling goods online",
+        "A type of database as part",
+        "A programming concept"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does AR stand for?",
+      "options": [
+        "Augmented Reality",
+        "Artificial Recording",
+        "Advanced Rendering",
+        "Automated Response"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does VR stand for?",
+      "options": [
+        "Virtual Reality",
+        "Variable Rate",
+        "Visual Rendering",
+        "Video Recording"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a try-catch block used for?",
+      "options": [
+        "A component that creating loops and tracks changes and revisions in the codebase",
+        "Handling exceptions and errors",
+        "A system that defining variables and enforces security and access restrictions",
+        "A protocol that importing libraries and provides abstraction over hardware details"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of the 'this' keyword in OOP?",
+      "options": [
+        "A protocol that deletes an object and schedules tasks for concurrent execution",
+        "A system that imports a class and enforces security and access restrictions",
+        "Refers to the current object instance",
+        "A component that creates a new object and translates between different data formats"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is abstraction in OOP?",
+      "options": [
+        "A type of variable",
+        "A database concept",
+        "A protocol that creating abstract art and optimizes the use of available resources",
+        "Hiding complex details and showing only essential features"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a static method?",
+      "options": [
+        "A method that belongs to the class, not instances",
+        "A method with slower execution speed in object-oriented",
+        "A private method with restricted access",
+        "A method that remains forever unchanged"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is method overloading?",
+      "options": [
+        "Permanently removing a method from a class throughout the code lifecycle",
+        "Completely replacing a method in the parent for the given programming context",
+        "Executing a single method multiple times in sequence",
+        "Having multiple methods with the same name but different parameters"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is method overriding?",
+      "options": [
+        "Calling a method multiple times for the given programming context",
+        "A subclass providing a specific implementation of a parent method",
+        "Removing the parent method from the hierarchy throughout the code lifecycle",
+        "Defining a brand new method with a unique name in object-oriented design patterns"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a package in programming?",
+      "options": [
+        "A namespace that organizes related classes",
+        "A network packet during the compilation process",
+        "A ZIP file as part of the language syntax",
+        "A hardware box throughout the code lifecycle"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What does FIFO stand for?",
+      "options": [
+        "File In File Out",
+        "Fast Input Fast Output",
+        "Final Iteration For Output",
+        "First In First Out"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What does LIFO stand for?",
+      "options": [
+        "Linear Input For Output",
+        "Last In First Out",
+        "List In File Out",
+        "Last Iteration First Output"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a doubly linked list?",
+      "options": [
+        "A pair of independent separate linked lists in the underlying data model",
+        "A linked list where each node points to both next and previous",
+        "A list containing exactly two stored elements in the underlying data model",
+        "A list that stores double precision float values"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a priority queue?",
+      "options": [
+        "A sorted array in the underlying data model",
+        "A queue with VIP access when handling large datasets",
+        "A queue where elements are served based on priority",
+        "A fast queue using the standard implementation"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of the WHERE clause in SQL?",
+      "options": [
+        "Create a new table in the active database",
+        "Delete an entire database and all its contents",
+        "Filter records based on conditions",
+        "Arrange records in a specified sort order"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of GROUP BY in SQL?",
+      "options": [
+        "Arrange results in alphabetical sort order",
+        "Create separate groups of related tables",
+        "Group rows that share a value",
+        "Remove duplicate groups from query results"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a stored procedure?",
+      "options": [
+        "A network routing rule based on the implementation design",
+        "Pre-compiled SQL statements stored in the database",
+        "A file backup procedure throughout the processing pipeline",
+        "A hardware installation step according to the technical"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of a trigger in databases?",
+      "options": [
+        "Automatically execute code when certain events occur",
+        "Manually start a specific database program",
+        "Launch an unrelated external application",
+        "Dispatch an outgoing email notification"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is polymorphism in simple terms?",
+      "options": [
+        "Multiple interfaces, one implementation",
+        "One interface, multiple implementations",
+        "No implementation",
+        "Copying code"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a DNS server?",
+      "options": [
+        "A data storage server between client and server",
+        "A file server during network communication",
+        "A server that translates domain names to IP addresses",
+        "A print server through the transport layer"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What port does HTTP use by default?",
+      "options": [
+        "80",
+        "21",
+        "443",
+        "25"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What port does HTTPS use by default?",
+      "options": [
+        "8080",
+        "80",
+        "21",
+        "443"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a MAC address?",
+      "options": [
+        "A Macintosh address as part of the system architecture",
+        "A mail access code throughout the processing pipeline",
+        "A unique hardware identifier for network interfaces",
+        "A memory address within the defined system parameters"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of Docker?",
+      "options": [
+        "Containerize applications for consistent deployment",
+        "Build responsive and dynamic web pages",
+        "Generate and render graphical user assets",
+        "Design and model relational database schemas"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a pull request?",
+      "options": [
+        "A request to merge code changes into a repository",
+        "A network request in the given computational context",
+        "A database query within the defined system parameters",
+        "A method for downloading files from a server"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is continuous integration?",
+      "options": [
+        "A system that backing up daily and resolves conflicts in shared data access",
+        "An approach that constantly writing code and coordinates communication between modules",
+        "Automatically building and testing code changes frequently",
+        "A component that running a server 24/7 and manages memory allocation and deallocation"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a scope in programming?",
+      "options": [
+        "A debugging tool in object-oriented design patterns",
+        "A type of lens during the compilation process",
+        "A testing framework throughout the code lifecycle",
+        "The region where a variable is accessible"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is type casting?",
+      "options": [
+        "Permanently deleting a variable and its type",
+        "Converting a variable from one type to another",
+        "Sorting variables by their assigned data type",
+        "Creating a brand new custom data type definition"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a callback function?",
+      "options": [
+        "A recursive function for the given programming context",
+        "A main function in the source code structure",
+        "A function that returns in object-oriented design patterns",
+        "A function passed as an argument to another function"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is an enum?",
+      "options": [
+        "A numeric variable as part of the system architecture",
+        "A type of loop during the standard operation cycle",
+        "A data type consisting of named constants",
+        "A function type within the defined system parameters"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the difference between local and global variables?",
+      "options": [
+        "An approach that they are the same and optimizes the use of available resources",
+        "Local is within a function, global is accessible everywhere",
+        "A system that global is within a function and monitors system performance metrics",
+        "Local is accessible everywhere"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a runtime error?",
+      "options": [
+        "An error that occurs during program execution",
+        "An error in the source code across all possible inputs",
+        "A hardware error for the given data structure",
+        "A compile-time error across all possible inputs"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is debugging?",
+      "options": [
+        "Intentionally adding bugs to the source code",
+        "Permanently deleting sections of the codebase",
+        "Writing user-facing documentation for software",
+        "Finding and fixing errors in code"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a breakpoint?",
+      "options": [
+        "A syntax error throughout the processing pipeline",
+        "A memory limit according to the technical specification",
+        "A marker that pauses program execution for debugging",
+        "A point where code breaks during the standard operation cycle"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the DOM?",
+      "options": [
+        "Document Object Model",
+        "Display Object Model",
+        "Data Output Manager",
+        "Digital Online Memory"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is AJAX?",
+      "options": [
+        "Active Java and Extended Markup Language",
+        "Asynchronous JavaScript and XML",
+        "Advanced JavaScript and XHTML",
+        "Automated JSON and Extensible Markup Language"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a webhook?",
+      "options": [
+        "A fishing tool over the network connection",
+        "A CSS property between client and server",
+        "A type of virus using standard port numbers",
+        "An HTTP callback triggered by an event"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is OAuth?",
+      "options": [
+        "An open standard for authorization",
+        "A programming language for data",
+        "A type of encryption for data",
+        "A database through the security protocol"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of a .gitignore file?",
+      "options": [
+        "A framework that delete git history and controls the flow of program execution",
+        "A component that create a new branch and organizes and processes data sequentially",
+        "Specify files that Git should not track",
+        "An approach that ignore all git commands and translates between different data formats"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the Liskov Substitution Principle?",
+      "options": [
+        "Subtypes must be substitutable for their base types",
+        "Variables should not be substituted through the transport layer",
+        "Classes cannot inherit between client and server",
+        "All lists should be sorted using standard port numbers"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Open/Closed Principle?",
+      "options": [
+        "Code should never change between client and server through the transport layer",
+        "Software entities should be open for extension, closed for modification",
+        "Classes must be public through the transport layer over the network connection",
+        "All files must be open for secure data transmission over the network connection"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Interface Segregation Principle?",
+      "options": [
+        "All interfaces must be separate between client and server",
+        "One interface per class over the network connection",
+        "Interfaces cannot extend through the transport layer",
+        "Clients should not depend on interfaces they do not use"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Dependency Inversion Principle?",
+      "options": [
+        "Depend on abstractions, not concretions",
+        "Remove all dependencies during network",
+        "Always invert dependencies during network",
+        "Use only global variables for shared application state"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a directed acyclic graph (DAG)?",
+      "options": [
+        "A directed graph with no cycles",
+        "A cyclic directed graph",
+        "An undirected graph",
+        "A graph with all edges directed both ways"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the time complexity of matrix multiplication?",
+      "options": [
+        "O(n log n)",
+        "O(n^3)",
+        "O(n^2)",
+        "O(n)"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a segment tree used for?",
+      "options": [
+        "A tree visualization tool for hierarchical display",
+        "Efficient range queries on arrays",
+        "File segmentation for sequential data",
+        "Segmenting network traffic"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Bellman-Ford algorithm used for?",
+      "options": [
+        "Minimum spanning tree when processing sorted input in the average case scenario",
+        "Finding maximum flow using the iterative approach across all possible inputs",
+        "Sorting arrays with the standard implementation when processing sorted input",
+        "Finding shortest paths from a single source including negative weights"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a hash collision?",
+      "options": [
+        "A type of security breach for efficient data organization",
+        "A network error during insertion and deletion",
+        "When two different inputs produce the same hash output",
+        "When a hash table is full when handling large datasets"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is linear probing?",
+      "options": [
+        "A network protocol for the specified system requirements",
+        "A debugging method in the given computational context",
+        "A sorting algorithm according to the technical specification",
+        "A collision resolution technique using sequential search"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between preemptive and non-preemptive scheduling?",
+      "options": [
+        "Non-preemptive is always better in the given computational context",
+        "Preemptive can interrupt running processes, non-preemptive cannot",
+        "They are identical based on the implementation design",
+        "Preemptive uses more memory throughout the processing pipeline"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is thrashing in operating systems?",
+      "options": [
+        "Excessive page faults causing the system to spend more time swapping than executing",
+        "A network flooding attack for system resource management for system resource management",
+        "A CPU overheating by the process control block for system resource management",
+        "A type of virus through the kernel interface during process scheduling"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the time complexity of Prim's algorithm?",
+      "options": [
+        "O(1)",
+        "O(V^2)",
+        "O(E log V)",
+        "O(n)"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a skip list?",
+      "options": [
+        "A queue variant during network communication",
+        "A probabilistic data structure allowing O(log n) search",
+        "A list that skips elements during network communication",
+        "A type of linked list over the network connection"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the purpose of a write-ahead log?",
+      "options": [
+        "Create backups based on the implementation design based on the implementation design",
+        "Log user activity throughout the processing pipeline",
+        "Ensure database durability by logging changes before applying them",
+        "Speed up writes during the standard operation cycle"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a coroutine?",
+      "options": [
+        "A type of thread according to the technical specification",
+        "A co-authored routine as part of the system architecture",
+        "A synchronous function within the defined system parameters",
+        "A function that can suspend and resume execution"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Actor model in concurrency?",
+      "options": [
+        "A design pattern for UI for the specified system requirements",
+        "A database model during the standard operation cycle",
+        "Concurrent computation using actors that communicate via messages",
+        "A testing methodology according to the technical specification"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is CAS (Compare-And-Swap)?",
+      "options": [
+        "A sorting technique according to the technical specification",
+        "An atomic operation for lock-free synchronization",
+        "A type of cache for the specified system requirements",
+        "A content management system for the specified system"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Byzantine Generals Problem?",
+      "options": [
+        "A graph coloring problem based on the implementation design",
+        "Achieving consensus in a distributed system with faulty nodes",
+        "A military strategy game throughout the processing pipeline",
+        "A sorting problem within the defined system parameters"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a Merkle tree?",
+      "options": [
+        "A type of B-tree within the allocated memory space",
+        "A binary search tree in the underlying data model",
+        "A hash tree used to verify data integrity efficiently",
+        "A decision tree for sequential data processing"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between strong and eventual consistency?",
+      "options": [
+        "Eventual is stronger for the specified system requirements as part of the system architecture",
+        "Strong guarantees immediate consistency, eventual guarantees it over time",
+        "They are identical according to the technical specification for the specified system",
+        "Strong is less reliable during the standard operation cycle"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a monadic type in functional programming?",
+      "options": [
+        "A type that wraps a value and provides a way to chain operations",
+        "A single type for the given programming context during the compilation process",
+        "A type with one method when the program is executed",
+        "A primitive type for the given programming context"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the purpose of a Bloom filter?",
+      "options": [
+        "Filtering images during the standard operation cycle",
+        "A network filter as part of the system architecture",
+        "Probabilistic test for set membership with possible false positives",
+        "A spam filter in the given computational context in the given computational context"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is consistent hashing?",
+      "options": [
+        "A hashing scheme where adding/removing nodes minimizes key remapping",
+        "Always producing the same hash within the allocated memory space",
+        "A database index for efficient data organization",
+        "A type of encryption when handling large datasets"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the time complexity of radix sort?",
+      "options": [
+        "O(nk) where k is the number of digits",
+        "O(n log n)",
+        "O(n^2)",
+        "O(log n)"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a copy-on-write optimization?",
+      "options": [
+        "Never copying data within the defined system parameters",
+        "Sharing resources until a write occurs, then copying",
+        "Always copying data according to the technical specification",
+        "Writing to multiple copies simultaneously"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between horizontal and vertical scaling?",
+      "options": [
+        "Horizontal is always cheaper according to the technical specification",
+        "Horizontal adds more machines, vertical adds more power to existing machine",
+        "They are identical throughout the processing pipeline throughout the processing pipeline",
+        "Vertical adds more machines during the standard operation cycle"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a type system's soundness?",
+      "options": [
+        "A sound type system guarantees no type errors at runtime",
+        "How loud the compiler is throughout the processing pipeline",
+        "The quality of error messages in the given computational context",
+        "The speed of type checking throughout the processing pipeline"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is Amdahl's Law?",
+      "options": [
+        "The speedup from parallelism is limited by the sequential portion",
+        "A law about CPU speed as part of the system architecture",
+        "A database normalization rule within the defined system parameters",
+        "A networking bandwidth rule during the standard operation cycle"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a functor in category theory / FP?",
+      "options": [
+        "A constructor as part of the system",
+        "A type of function in the given",
+        "A type that can be mapped over",
+        "A destructor as part of the system"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What does 'www' stand for?",
+      "options": [
+        "Web Wire Worldwide",
+        "World Web Wired",
+        "World Wide Web",
+        "Wide World Wireless"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a search engine?",
+      "options": [
+        "A car engine type across all possible inputs",
+        "A tool that finds information on the internet",
+        "A type of CPU using the iterative approach",
+        "A programming language for the given data structure"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'CC' mean in email?",
+      "options": [
+        "Computer Copy",
+        "Central Communication",
+        "Confidential Content",
+        "Carbon Copy"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'BCC' mean in email?",
+      "options": [
+        "Bulk Content Copy",
+        "Basic Computer Communication",
+        "Blind Carbon Copy",
+        "Binary Code Copy"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a bookmark in a browser?",
+      "options": [
+        "A type of cookie",
+        "A saved link to a webpage",
+        "A search result",
+        "A page marker in code"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a browser extension?",
+      "options": [
+        "A type of cable in the given computational context",
+        "Software that adds features to a browser",
+        "A longer browser window for the specified",
+        "An internet provider within the defined system"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'resolution' refer to in displays?",
+      "options": [
+        "The number of pixels on a screen",
+        "The speed of the display",
+        "The size of the monitor",
+        "The brightness level"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a file extension?",
+      "options": [
+        "Letters after the dot in a filename indicating file type",
+        "Making a file longer as part of the system architecture",
+        "A file security feature based on the implementation design",
+        "A backup copy throughout the processing pipeline"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does .exe stand for?",
+      "options": [
+        "Example",
+        "Extension",
+        "Executable",
+        "External"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a zip file?",
+      "options": [
+        "A fast file using standard port numbers over the network",
+        "A network file across the application layer",
+        "A compressed archive containing one or more files",
+        "A deleted file over the network connection"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is multitasking on a computer?",
+      "options": [
+        "Having multiple monitors during the standard",
+        "Installing multiple operating systems",
+        "Using multiple keyboards within the defined",
+        "Running multiple programs at the same time"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is Ctrl+S used for?",
+      "options": [
+        "Save",
+        "Search",
+        "Select",
+        "Send"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is Ctrl+P used for?",
+      "options": [
+        "Program",
+        "Print",
+        "Process",
+        "Paste"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the Recycle Bin?",
+      "options": [
+        "A place for deleted files before permanent removal",
+        "A recycling app in the given computational context",
+        "A browser feature within the defined system parameters",
+        "A storage drive as part of the system architecture"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the taskbar?",
+      "options": [
+        "A code editor within the defined system parameters",
+        "A type of toolbar in Word throughout the processing pipeline",
+        "A progress bar within the defined system parameters",
+        "The bar at the bottom of the screen showing open programs"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is drag and drop?",
+      "options": [
+        "A type of error within the defined system parameters",
+        "A network operation based on the implementation design",
+        "Moving items by clicking and holding then releasing",
+        "A programming technique based on the implementation design"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a pop-up?",
+      "options": [
+        "A hardware alert within the defined system",
+        "A type of music in the given computational context",
+        "A window that appears suddenly on screen",
+        "A cable type according to the technical"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is bandwidth?",
+      "options": [
+        "The maximum rate of data transfer",
+        "A music frequency in the given",
+        "The width of a cable for the specified",
+        "The size of RAM in the given"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a server?",
+      "options": [
+        "A power supply unit over the network connection",
+        "A computer that provides services to other computers",
+        "A type of keyboard between client and server",
+        "A waiter at a restaurant across the application layer"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the cloud?",
+      "options": [
+        "A wireless router as part of the system architecture according to the technical",
+        "Remote servers accessed over the internet for storage and computing",
+        "A local hard drive within the defined system parameters",
+        "A type of weather during the standard operation cycle for the specified system"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is malware?",
+      "options": [
+        "Male hardware according to the technical specification",
+        "A type of update based on the implementation design",
+        "Malicious software designed to harm computers",
+        "A firewall setting during the standard operation cycle"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is encryption?",
+      "options": [
+        "Compressing data within the security framework",
+        "Converting data into a coded format for security",
+        "Deleting data as a security countermeasure",
+        "Backing up data to protect sensitive data"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a software update?",
+      "options": [
+        "Deleting software within the defined system parameters",
+        "A hardware change for the specified system requirements",
+        "Buying new software based on the implementation design",
+        "A newer version of software that fixes bugs or adds features"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the difference between hardware and software?",
+      "options": [
+        "They are the same within the defined system parameters",
+        "Hardware is physical, software is programs",
+        "Software is physical based on the implementation",
+        "Hardware is programs based on the implementation"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Who created Facebook?",
+      "options": [
+        "Steve Jobs",
+        "Jeff Bezos",
+        "Bill Gates",
+        "Mark Zuckerberg"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Who co-founded Microsoft?",
+      "options": [
+        "Jeff Bezos and Elon Musk",
+        "Bill Gates and Paul Allen",
+        "Larry Page and Sergey Brin",
+        "Steve Jobs and Tim Cook"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What year was the World Wide Web invented?",
+      "options": [
+        "2000",
+        "1975",
+        "1989",
+        "1995"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "Who is considered the father of the World Wide Web?",
+      "options": [
+        "Steve Jobs",
+        "Tim Berners-Lee",
+        "Bill Gates",
+        "Alan Turing"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is Python named after?",
+      "options": [
+        "The snake for the specified",
+        "Monty Python (comedy group)",
+        "A mathematician in the given",
+        "A Greek myth"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'debug' mean?",
+      "options": [
+        "Adding bugs based on the implementation design",
+        "Restarting the computer for the specified",
+        "Deleting code throughout the processing pipeline",
+        "Finding and removing errors from code"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the difference between overloading and overriding?",
+      "options": [
+        "Overloading changes return type only within the defined system parameters",
+        "Both concepts are functionally the same thing within the defined system parameters",
+        "Overriding uses different names during the standard operation cycle",
+        "Overloading: same name different params. Overriding: subclass replaces parent method"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a generic type?",
+      "options": [
+        "A type parameter that allows a class to work with any data type",
+        "A basic type during the standard operation cycle",
+        "An undefined variable in the given computational context",
+        "A type that generates code throughout the processing pipeline"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of the finally block?",
+      "options": [
+        "A cleanup comment as part of the system architecture",
+        "A final variable declaration in the given computational context",
+        "The last function in a program within the defined system parameters",
+        "Code that executes regardless of whether an exception occurred"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a deadlock prevention technique?",
+      "options": [
+        "Completely ignoring the problem and hoping for luck",
+        "Simply adding more hardware resources to the system",
+        "Ordering resource acquisition to avoid circular wait",
+        "Forcefully restarting the system whenever it occurs"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the difference between an inner join and outer join?",
+      "options": [
+        "Inner returns matching rows only, outer includes non-matching rows",
+        "Outer join provides significantly faster performance",
+        "Inner join always includes every row from all tables",
+        "Both join types return the exact same result set"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a LEFT JOIN?",
+      "options": [
+        "Returns all rows from the left table and matching rows from the right",
+        "Deletes all data stored in the left-side table during the standard operation cycle",
+        "Creates an entirely new table on the left side during the standard operation cycle",
+        "Joins from the left side of the query within the defined system parameters"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is Big Theta notation?",
+      "options": [
+        "The worst case only in the given computational context",
+        "Describes the exact growth rate of an algorithm",
+        "A Greek letter with no CS meaning for the specified",
+        "The best case only for the specified system requirements"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the Fibonacci sequence?",
+      "options": [
+        "A sorting order for the specified system requirements",
+        "Each number is the sum of the two preceding ones",
+        "A type of encryption based on the implementation design",
+        "A random sequence in the given computational context"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a circular linked list?",
+      "options": [
+        "A linked list where the last node points to the first",
+        "A doubly linked list to access stored elements",
+        "A list arranged in a circle for sequential data processing",
+        "A sorted linked list in the underlying data model"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the main advantage of NoSQL databases?",
+      "options": [
+        "Significantly smaller overall storage requirements",
+        "Full compatibility with standard SQL language queries",
+        "Flexible schema and horizontal scalability",
+        "Stronger data consistency enforcement and guarantees"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is XSS?",
+      "options": [
+        "XML Script Standard",
+        "Extra Secure Socket",
+        "Cross-Site Scripting",
+        "Extended System Security"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is SQL injection?",
+      "options": [
+        "Adding data to a database normally",
+        "Inserting malicious SQL through user input",
+        "A database backup method to maintain database",
+        "A type of JOIN across the relational database"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is CORS?",
+      "options": [
+        "Cross-Over Routing Service",
+        "Central Operating Resource System",
+        "Cross-Origin Resource Sharing",
+        "Client Origin Response Standard"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is WebSocket?",
+      "options": [
+        "A web hosting service between client and server",
+        "A protocol for full-duplex communication over TCP",
+        "A power socket for servers across the application layer",
+        "A type of cable across the application layer"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is GraphQL?",
+      "options": [
+        "A visualization tool",
+        "A query language for APIs",
+        "A type of chart to access",
+        "A graph-oriented database for connected data storage"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is TypeScript?",
+      "options": [
+        "A font type over the network connection",
+        "A typed superset of JavaScript",
+        "A database language for secure data",
+        "A type of script file"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is Kubernetes?",
+      "options": [
+        "A container orchestration platform",
+        "A compiled programming language for server backends",
+        "A type of database",
+        "A web browser within the defined system"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is CI/CD?",
+      "options": [
+        "Compiled Input and Compiled Data output streams",
+        "Code Inspection followed by Code Delivery phases",
+        "Continuous Integration/Continuous Deployment",
+        "Central Interface/Computer Design"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a token in authentication?",
+      "options": [
+        "A piece of data that proves identity without resending credentials",
+        "A coin for arcade machines as a security countermeasure",
+        "A hardware key during the authentication process",
+        "A type of password to protect sensitive data"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is hashing used for?",
+      "options": [
+        "Compressing large files into smaller archive formats",
+        "Encrypting all network traffic between two endpoints",
+        "A culinary food preparation and cooking technique in the underlying data model",
+        "Converting data to a fixed-size value for fast lookup or verification"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the time complexity of the Floyd-Warshall algorithm?",
+      "options": [
+        "O(E log V)",
+        "O(n)",
+        "O(V^3)",
+        "O(V^2)"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a disjoint set (union-find)?",
+      "options": [
+        "A sorted set according to the technical specification",
+        "An empty set during the standard operation cycle",
+        "A mathematical proof throughout the processing pipeline",
+        "A data structure tracking elements in non-overlapping sets"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Knuth-Morris-Pratt algorithm used for?",
+      "options": [
+        "Compressing text when processing",
+        "Sorting strings using the iterative",
+        "Encrypting messages for the given data",
+        "Efficient string pattern matching"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between P and NP problems?",
+      "options": [
+        "They are the same class during the standard operation cycle as part of the system architecture",
+        "P is harder than NP during the standard operation cycle throughout the processing pipeline",
+        "NP means not possible for the specified system requirements in the given computational context",
+        "P can be solved in polynomial time, NP can be verified in polynomial time"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a Turing machine?",
+      "options": [
+        "A type of high-speed industrial printing device",
+        "A theoretical model of computation",
+        "A sorting device for organizing physical records",
+        "A physical general-purpose desktop computer system"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the pigeonhole principle in CS?",
+      "options": [
+        "A data compression principle during network communication across the application layer",
+        "If n items are in m containers where n > m, at least one container has more than one",
+        "A memory allocation rule between client and server using standard port numbers",
+        "A network routing rule through the transport layer during network communication"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a suffix array?",
+      "options": [
+        "A type of linked list for sequential data processing",
+        "A sorted array of all suffixes of a string",
+        "An array that comes last within the allocated",
+        "A sorted prefix list in the underlying data model"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the stable marriage problem?",
+      "options": [
+        "A network routing problem to link related table entries",
+        "A database normalization issue to link related table entries",
+        "Finding a stable matching between two sets of elements",
+        "A social science problem for structured data retrieval"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the time complexity of Strassen's matrix multiplication?",
+      "options": [
+        "O(n log n)",
+        "O(n^2)",
+        "O(n^2.807)",
+        "O(n^3)"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a persistent data structure?",
+      "options": [
+        "A database table for sequential data processing",
+        "A permanent variable in the underlying data model",
+        "A data structure that preserves previous versions when modified",
+        "A structure stored on disk using the standard implementation"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the purpose of the Raft consensus algorithm?",
+      "options": [
+        "Floating point operations for the given data structure",
+        "Achieving distributed consensus with leader election",
+        "Sorting distributed data when processing sorted input",
+        "Network load balancing for the given data structure"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a Fenwick tree (Binary Indexed Tree)?",
+      "options": [
+        "A data structure for efficient prefix sum queries and updates",
+        "A type of binary tree to access stored elements",
+        "A search tree when handling large datasets for efficient data organization",
+        "A file system tree to access stored elements using the standard implementation"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between eager and lazy evaluation?",
+      "options": [
+        "Lazy is always faster as part of the system architecture",
+        "Eager uses less memory for the specified system requirements",
+        "They are the same during the standard operation cycle",
+        "Eager evaluates immediately, lazy delays until needed"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a quorum in distributed systems?",
+      "options": [
+        "The minimum number of nodes that must agree for an operation to succeed",
+        "A security measure in the given computational context throughout the processing pipeline",
+        "A network protocol during the standard operation cycle",
+        "A type of database as part of the system architecture within the defined system parameters"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is MapReduce?",
+      "options": [
+        "A map visualization tool in the given computational context",
+        "A data reduction technique in the given computational context",
+        "A programming model for processing large datasets in parallel",
+        "A GPS algorithm for the specified system requirements"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the A* search algorithm?",
+      "options": [
+        "The best sorting algorithm depending on the input size",
+        "A pathfinding algorithm using heuristics for efficient graph traversal",
+        "A string matching algorithm using the iterative approach for the given data structure",
+        "A compression algorithm with the standard implementation relative to the input elements"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a Markov chain?",
+      "options": [
+        "A linked list variant according to the technical specification",
+        "A blockchain type based on the implementation design in the given computational context",
+        "A stochastic model where future state depends only on current state",
+        "A sorting chain during the standard operation cycle for the specified system"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between synchronous and asynchronous programming?",
+      "options": [
+        "Asynchronous is always slower throughout the code lifecycle",
+        "Synchronous blocks until complete, asynchronous does not block",
+        "They are identical as part of the language syntax",
+        "Synchronous uses callbacks in object-oriented design patterns"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a monorepo?",
+      "options": [
+        "A single repository containing multiple projects",
+        "A private repository in the given computational context",
+        "A repository with one file as part of the system architecture",
+        "A read-only repository within the defined system parameters"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the two-phase commit protocol?",
+      "options": [
+        "A distributed transaction protocol ensuring atomicity across nodes",
+        "A database backup method using standard port numbers",
+        "Committing code in two steps within the protocol stack",
+        "A version control feature within the protocol stack"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What does CPU cache do?",
+      "options": [
+        "Stores passwords for system resource management",
+        "Caches internet pages through the kernel interface",
+        "Stores frequently used data for faster access by the CPU",
+        "Backs up the hard drive within the system memory space"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a power supply unit?",
+      "options": [
+        "A type of UPS during the standard operation cycle",
+        "A component that converts AC power to DC for the computer",
+        "A monitor cable within the defined system parameters",
+        "A battery charger within the defined system parameters"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a USB flash drive?",
+      "options": [
+        "A type of keyboard",
+        "A graphics card",
+        "A network adapter",
+        "A portable storage device"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a spreadsheet?",
+      "options": [
+        "A document for organizing data in rows and columns",
+        "A type of presentation for the specified system requirements",
+        "A drawing tool as part of the system architecture",
+        "A music player according to the technical specification"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is Microsoft Excel used for?",
+      "options": [
+        "Browsing the internet as part of the system",
+        "Creating spreadsheets and analyzing data",
+        "Editing photos for the specified system requirements",
+        "Writing essays according to the technical"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a database?",
+      "options": [
+        "A type of cable in the database",
+        "A web browser across the relational",
+        "A programming language",
+        "An organized collection of data"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is an SSD faster than?",
+      "options": [
+        "A GPU",
+        "RAM",
+        "A traditional hard drive (HDD)",
+        "The CPU"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the function of a modem?",
+      "options": [
+        "Connect to the internet via an ISP",
+        "Display graphics when the program is",
+        "Store data within the program execution flow",
+        "Process calculations when the program"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a desktop computer?",
+      "options": [
+        "A tablet according to the technical specification according to the technical",
+        "A laptop during the standard operation cycle according to the technical",
+        "A personal computer designed for regular use at a single location",
+        "A phone as part of the system architecture in the given computational context"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is RAM used for?",
+      "options": [
+        "Temporarily storing data for running applications",
+        "Permanent storage according to the technical specification",
+        "Internet connection as part of the system architecture",
+        "Display output according to the technical specification"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a font?",
+      "options": [
+        "A type of image according to the technical specification",
+        "A sound file as part of the system architecture",
+        "A set of characters in a particular style and size",
+        "A programming term according to the technical specification"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'drag' mean on a computer?",
+      "options": [
+        "Opening a program based on the implementation design",
+        "Deleting a file based on the implementation design",
+        "Copying text for the specified system requirements",
+        "Moving an item by holding the mouse button and moving"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is Bluetooth named after?",
+      "options": [
+        "The color blue",
+        "A 10th century Danish king",
+        "A programming language",
+        "A type of tooth sensor"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What year was the first iPhone released?",
+      "options": [
+        "2010",
+        "2003",
+        "2005",
+        "2007"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'gigabyte' mean?",
+      "options": [
+        "1 thousand bytes",
+        "1 million bytes",
+        "Approximately 1 billion bytes",
+        "1 trillion bytes in the given"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is Linux?",
+      "options": [
+        "A web browser for the specified",
+        "A database for the specified system",
+        "A programming language",
+        "An open-source operating system"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'ping' measure?",
+      "options": [
+        "The round-trip time of a network request",
+        "The speed of a printer within the defined",
+        "The CPU temperature within the defined system",
+        "The size of a file in the given computational"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a chatbot?",
+      "options": [
+        "A program that simulates human conversation",
+        "A social media platform as part of the system",
+        "A hardware device during the standard operation cycle",
+        "A type of virus according to the technical"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is cybersecurity?",
+      "options": [
+        "A programming language through the security protocol",
+        "A type of insurance for data protection compliance",
+        "A hardware firewall against unauthorized access attempts",
+        "Protecting systems and networks from digital attacks"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does RGB stand for?",
+      "options": [
+        "Rendered Gradient Bitmap",
+        "Real Graphics Board",
+        "Rapid Graphic Byte",
+        "Red Green Blue"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a closure in JavaScript?",
+      "options": [
+        "A CSS property for positioning page elements between client and server",
+        "A network connection termination handshake through the transport layer",
+        "A method for programmatically closing browser tabs",
+        "A function that retains access to its outer scope variables"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is event-driven programming?",
+      "options": [
+        "Scheduling events on a calendar application",
+        "Flow is determined by events like user actions",
+        "Executing code in strict sequential order only",
+        "Running operations based on fixed time intervals"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the difference between let and var in JavaScript?",
+      "options": [
+        "var is block-scoped while let is global scope",
+        "let has global scope across the whole program",
+        "let is block-scoped, var is function-scoped",
+        "Both keywords behave exactly the same in scope"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a promise chain?",
+      "options": [
+        "A chain of linked events triggered in sequence",
+        "A security protocol as part of the system",
+        "Multiple .then() calls linked together",
+        "A linked list based on the implementation design"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is async/await?",
+      "options": [
+        "Syntax for writing asynchronous code that looks synchronous",
+        "A testing framework throughout the processing pipeline",
+        "A synchronization tool within the defined system parameters",
+        "A database feature as part of the system architecture"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of npm?",
+      "options": [
+        "Package manager for JavaScript/Node.js",
+        "A programming language during the standard",
+        "A browser plugin as part of the system",
+        "A text editor as part of the system architecture"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the difference between PUT and PATCH in HTTP?",
+      "options": [
+        "A component that put is faster and maintains state across multiple sessions",
+        "PUT replaces entire resource, PATCH updates partially",
+        "A protocol that patch deletes data and controls the flow of program execution",
+        "A framework that they are the same and organizes and processes data sequentially"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a foreign key constraint?",
+      "options": [
+        "A security password for structured data retrieval",
+        "A network restriction across the relational database",
+        "A file lock across the relational database",
+        "Ensures values in one table match primary key values in another"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the time complexity of bubble sort?",
+      "options": [
+        "O(n)",
+        "O(n^2)",
+        "O(log n)",
+        "O(n log n)"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the time complexity of insertion sort?",
+      "options": [
+        "O(n^2)",
+        "O(n log n)",
+        "O(n)",
+        "O(1)"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the best case time complexity of bubble sort?",
+      "options": [
+        "O(n)",
+        "O(1)",
+        "O(log n)",
+        "O(n^2)"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a graph in data structures?",
+      "options": [
+        "A bar chart using the standard implementation",
+        "A collection of nodes connected by edges",
+        "A line chart in the underlying data model",
+        "A pie chart to access stored elements"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is an adjacency matrix?",
+      "options": [
+        "A display resolution according to the technical specification",
+        "A matrix multiplication method according to the technical specification",
+        "A 2D array representing edges between vertices in a graph",
+        "A sorting technique according to the technical specification"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the difference between a tree and a graph?",
+      "options": [
+        "A protocol that they are the same and organizes and processes data sequentially",
+        "A tree has no cycles and has a root, a graph can have cycles",
+        "A tree can have cycles",
+        "A graph has no edges"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of a .env file?",
+      "options": [
+        "A file for backing up the entire application",
+        "A log file recording application error events",
+        "A file used to encrypt and protect the source code",
+        "Store environment variables and configuration"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is rate limiting?",
+      "options": [
+        "Controlling and managing overall CPU clock speed as part of the system architecture",
+        "Limiting maximum download speed on the network as part of the system architecture",
+        "Reducing file size through compression algorithms according to the technical",
+        "Restricting the number of requests a user can make in a time period"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a session in web development?",
+      "options": [
+        "A database connection within the protocol stack",
+        "A CSS animation using standard port numbers",
+        "A way to store user data across multiple requests",
+        "A browser tab within the protocol stack"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the difference between authentication and authorization?",
+      "options": [
+        "Authentication verifies identity, authorization determines access rights",
+        "Authentication grants permissions",
+        "A framework that authorization comes first and schedules tasks for concurrent execution",
+        "An approach that they are the same and enforces security and access restrictions"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is CSRF?",
+      "options": [
+        "Central Server Request Function",
+        "Client-Side Resource Framework",
+        "Cascading Style Rendering Format",
+        "Cross-Site Request Forgery"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of indexing in a database?",
+      "options": [
+        "Encrypting data before storing it on disk permanently",
+        "Speed up queries by creating a data structure for faster lookups",
+        "Expanding data to increase overall storage table size",
+        "Sorting records in strictly alphabetical column order"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the Decorator design pattern?",
+      "options": [
+        "A UI styling pattern for the specified system requirements",
+        "Dynamically adds behavior to objects without modifying their class",
+        "A testing method during the standard operation cycle as part of the system",
+        "A database design according to the technical specification for the specified"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Strategy design pattern?",
+      "options": [
+        "A sorting method for ordering elements by priority",
+        "A game theory concept throughout the processing pipeline",
+        "Defines a family of algorithms and makes them interchangeable",
+        "A deployment strategy throughout the processing pipeline"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Command design pattern?",
+      "options": [
+        "A network protocol within the defined",
+        "Encapsulates a request as an object",
+        "A terminal command for system administration tasks",
+        "A keyboard shortcut mapped to an editor function"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the time complexity of finding the median of an unsorted array?",
+      "options": [
+        "O(1)",
+        "O(n log n)",
+        "O(n^2)",
+        "O(n) using median of medians algorithm"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a left-leaning red-black tree?",
+      "options": [
+        "A graph algorithm during insertion and deletion within the allocated memory space",
+        "A tree that leans left visually to access stored elements",
+        "A type of AVL tree during insertion and deletion",
+        "A simplified variant of red-black trees with easier implementation"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between thread safety and reentrancy?",
+      "options": [
+        "They are the same within the system memory space within the system memory space",
+        "Thread safety is about functions within the system memory space managed by the operating system",
+        "Reentrancy is about threads managed by the operating system at the hardware abstraction level",
+        "Thread-safe works with multiple threads, reentrant can be interrupted and re-entered safely"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is lock-free programming?",
+      "options": [
+        "Concurrent programming without mutual exclusion locks",
+        "A type of encryption in the source code structure",
+        "Programming without a keyboard in object-oriented design patterns",
+        "An unlicensed program throughout the code lifecycle"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the happens-before relationship?",
+      "options": [
+        "A scheduling priority within the protocol stack",
+        "A testing order across the application layer",
+        "A version control concept during network communication",
+        "A memory ordering guarantee in concurrent programming"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the purpose of a compiler's lexical analyzer?",
+      "options": [
+        "Checks for logical errors",
+        "Breaks source code into tokens",
+        "Optimizes generated machine code for target platform",
+        "Links compiled object files into an executable binary"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the purpose of a compiler's parser?",
+      "options": [
+        "Handles runtime errors within the execution environment",
+        "Optimizes code through dead code elimination passes",
+        "Generates machine code from intermediate representation",
+        "Builds a syntax tree from tokens"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is SSA form in compilers?",
+      "options": [
+        "Secure Socket Application according to the technical specification",
+        "Static Single Assignment - each variable assigned exactly once",
+        "Server-Side Application as part of the system architecture",
+        "System Software Architecture within the defined system parameters"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the dining philosophers problem?",
+      "options": [
+        "An AI challenge during the standard operation cycle according to the technical specification",
+        "A classic concurrency problem illustrating deadlock and resource contention",
+        "A networking issue based on the implementation design based on the implementation design",
+        "A database design problem within the defined system parameters"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the producer-consumer problem?",
+      "options": [
+        "A database operation based on the implementation design",
+        "An economic model within the defined system parameters as part of the system architecture",
+        "A synchronization problem of coordinating data production and consumption",
+        "A manufacturing simulation during the standard operation cycle"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the readers-writers problem?",
+      "options": [
+        "A text editor challenge as part of the system architecture",
+        "Managing concurrent read and write access to shared data",
+        "A library management system as part of the system architecture",
+        "A book recommendation system as part of the system architecture"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the time complexity of the Sieve of Eratosthenes?",
+      "options": [
+        "O(n log n)",
+        "O(n log log n)",
+        "O(n)",
+        "O(n^2)"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between greedy and dynamic programming?",
+      "options": [
+        "Greedy is always better as part of the language syntax",
+        "Greedy makes locally optimal choices, DP considers all subproblems",
+        "They are identical within the program execution flow within the program",
+        "DP is always faster in object-oriented design patterns during the compilation process"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is cache coherence?",
+      "options": [
+        "Ensuring all caches in a multiprocessor system have consistent data",
+        "Cleaning the cache in the given computational context",
+        "A web caching strategy during the standard operation cycle",
+        "A database optimization according to the technical specification"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is speculative execution?",
+      "options": [
+        "Guessing program output in the given computational context",
+        "A deployment strategy throughout the processing pipeline",
+        "CPU executes instructions before knowing if they are needed",
+        "A testing technique within the defined system parameters"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between RISC and CISC architectures?",
+      "options": [
+        "CISC is simpler throughout the processing pipeline within the defined system parameters",
+        "RISC is slower as part of the system architecture",
+        "They are the same for the specified system requirements",
+        "RISC uses simple instructions, CISC uses complex multi-step instructions"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the purpose of TLB in memory management?",
+      "options": [
+        "Translation Lookaside Buffer caches virtual-to-physical address mappings",
+        "A type of RAM at the hardware abstraction level",
+        "A file cache by the process control block",
+        "A network buffer at the hardware abstraction level"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a macro in computing?",
+      "options": [
+        "A sequence of instructions automated to save time",
+        "A display setting for the specified system requirements",
+        "A type of virus throughout the processing pipeline",
+        "A large file according to the technical specification"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the difference between a laptop and a desktop?",
+      "options": [
+        "A laptop is portable, a desktop stays in one place",
+        "A desktop is portable according to the technical specification",
+        "A laptop is always faster as part of the system architecture",
+        "They are identical according to the technical specification"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a USB port?",
+      "options": [
+        "A power outlet during the standard operation cycle",
+        "A programming function for the specified",
+        "A type of website throughout the processing",
+        "A connector for plugging in USB devices"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does JPEG stand for?",
+      "options": [
+        "Joint Photographic Experts Group",
+        "Joint Program for Electronic Graphics",
+        "Java Photo Enhanced Graphic",
+        "Just Picture Extension Graph"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a playlist?",
+      "options": [
+        "A database query within the allocated memory space",
+        "A to-do list app within the allocated memory space",
+        "A programming list within the allocated memory space",
+        "A list of media files to be played in sequence"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is copy-paste?",
+      "options": [
+        "A programming function for the specified system requirements",
+        "Duplicating content from one location to another",
+        "A type of error based on the implementation design",
+        "A file format according to the technical specification"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a notification?",
+      "options": [
+        "An alert or message from an app or system",
+        "A type of file throughout the processing pipeline",
+        "A network protocol as part of the system architecture",
+        "A programming keyword within the defined system"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the Start Menu in Windows?",
+      "options": [
+        "A menu to access programs and settings",
+        "A boot option within the defined system",
+        "A website homepage",
+        "A game menu during the standard operation cycle"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a screenshot shortcut on Windows?",
+      "options": [
+        "Windows + Print Screen",
+        "Ctrl + S",
+        "Ctrl + P",
+        "Alt + F4"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is Alt+F4 used for?",
+      "options": [
+        "Take a screenshot",
+        "Close the current window",
+        "Save a file as part",
+        "Open settings"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a PDF reader?",
+      "options": [
+        "Software that opens and displays PDF files",
+        "An email client within the defined system parameters",
+        "A type of printer as part of the system architecture",
+        "A web browser in the given computational context"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'buffering' mean when watching a video?",
+      "options": [
+        "The video is broken",
+        "The file is corrupted",
+        "The internet is off",
+        "Loading data before playback"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a hyperlink?",
+      "options": [
+        "A type of cable during the standard operation cycle",
+        "A computer speed measurement as part of the system architecture",
+        "A programming error during the standard operation cycle",
+        "A clickable link that takes you to another page or resource"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a folder on a computer?",
+      "options": [
+        "A type of file during the standard",
+        "A hardware component",
+        "A program during the standard",
+        "A container for organizing files"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'save as' allow you to do?",
+      "options": [
+        "Print a file during the standard operation cycle",
+        "Delete a file within the defined system parameters",
+        "Email a file as part of the system architecture",
+        "Save a file with a new name or location"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a touchpad?",
+      "options": [
+        "A type of keyboard",
+        "A built-in pointing device on laptops",
+        "A drawing tool based on the implementation",
+        "A tablet computer during the standard"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'log out' mean?",
+      "options": [
+        "Close a program as part of the system architecture",
+        "Turn off the computer for the specified system",
+        "End your session on a computer or website",
+        "Delete your account throughout the processing"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a captcha?",
+      "options": [
+        "An image format during the standard",
+        "A test to distinguish humans from bots",
+        "A programming language for the specified",
+        "A type of password"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'compatible' mean in technology?",
+      "options": [
+        "Open source as part of the system architecture",
+        "Wireless",
+        "Able to work together without issues",
+        "Very expensive as part of the system"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a digital signature?",
+      "options": [
+        "A type of font for the specified system requirements",
+        "An email attachment during the standard operation cycle",
+        "An electronic method to verify document authenticity",
+        "A handwritten signature scanned based on the implementation design"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the Adapter design pattern?",
+      "options": [
+        "Converts one interface to another that a client expects",
+        "A hardware component according to the technical specification",
+        "A power adapter within the defined system parameters",
+        "A network adapter as part of the system architecture"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Proxy design pattern?",
+      "options": [
+        "A network proxy during the standard operation cycle",
+        "A VPN service within the defined system parameters",
+        "Provides a surrogate or placeholder for another object",
+        "A firewall rule during the standard operation cycle"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Builder design pattern?",
+      "options": [
+        "A CI/CD tool during the standard operation cycle",
+        "A testing framework according to the technical specification",
+        "Separates construction of a complex object from its representation",
+        "A project management method during the standard operation cycle"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the time complexity of counting inversions in an array?",
+      "options": [
+        "O(n log n) using modified merge sort",
+        "O(n)",
+        "O(n^2)",
+        "O(log n)"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a memory-mapped file?",
+      "options": [
+        "A file stored in RAM at the hardware abstraction level",
+        "An encrypted file through the kernel interface during program execution time",
+        "A file mapped into process virtual address space for direct access",
+        "A compressed file by the process control block during program execution time"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the purpose of a write barrier in garbage collection?",
+      "options": [
+        "Block network writes according to the technical specification",
+        "A firewall rule according to the technical specification",
+        "Track pointer updates to maintain GC correctness",
+        "Prevent writes to disk based on the implementation design"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the epoch in Unix time?",
+      "options": [
+        "December 31, 1999 when",
+        "January 1, 2000 at midnight in coordinated time",
+        "January 1, 1970 00:00:00 UTC",
+        "January 1, 1900 at midnight in coordinated time"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a zero-copy operation?",
+      "options": [
+        "Copying zero bytes within the defined system parameters during the standard operation cycle",
+        "Transferring data without copying between kernel and user space buffers",
+        "An empty file transfer based on the implementation design as part of the system architecture",
+        "A lossless compression as part of the system architecture during the standard"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the CAP theorem's partition tolerance?",
+      "options": [
+        "System continues operating despite network partitions between nodes",
+        "CPU partitioning in the given computational context",
+        "File system partitions according to the technical specification",
+        "Disk partitioning according to the technical specification"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is an event loop?",
+      "options": [
+        "A type of for loop in the given computational context",
+        "A loop that runs forever according to the technical specification",
+        "A programming construct that waits for and dispatches events",
+        "A UI animation within the defined system parameters"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is backpressure in systems design?",
+      "options": [
+        "A compression technique throughout the processing pipeline within the defined",
+        "Resistance to data flow when a component cannot process fast enough",
+        "A networking error caused by packet loss on the link",
+        "A database constraint based on the implementation design for the specified"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between optimistic and pessimistic locking?",
+      "options": [
+        "They are identical during the standard operation cycle based on the implementation design",
+        "Optimistic always locks throughout the processing pipeline during the standard operation cycle",
+        "Optimistic assumes no conflicts and checks at commit; pessimistic locks immediately",
+        "Pessimistic never locks based on the implementation design according to the technical specification"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a connection pool?",
+      "options": [
+        "A shared network resource pool for load distribution",
+        "A firewall feature within the defined system",
+        "A cache of reusable database connections",
+        "A type of load balancer in the given"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is idempotency?",
+      "options": [
+        "A type of key based on the implementation design for the specified system requirements",
+        "A mathematical identity within the defined system parameters based on the implementation design",
+        "A security feature based on the implementation design in the given computational context",
+        "An operation that produces the same result regardless of how many times it is performed"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between compilation and transpilation?",
+      "options": [
+        "Compilation converts to machine code, transpilation converts to another high-level language",
+        "Transpilation creates machine code for the specified system requirements",
+        "They are the same in the given computational context in the given computational context",
+        "Compilation creates source code within the defined system parameters as part of the system architecture"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a JIT compiler?",
+      "options": [
+        "Just-In-Time compiler that compiles code during execution",
+        "A database compiler as part of the system architecture",
+        "A testing tool based on the implementation design",
+        "A fast text editor throughout the processing pipeline"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is instruction pipelining?",
+      "options": [
+        "A data compression method within the protocol stack",
+        "Connecting pipes in plumbing for secure data transmission",
+        "Overlapping execution of multiple instructions in a CPU",
+        "A network routing technique during network communication"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is branch prediction?",
+      "options": [
+        "A decision-making algorithm for path optimization",
+        "A tree data structure as part of the system architecture",
+        "Predicting git branches within the defined system parameters during the standard",
+        "CPU predicting the outcome of conditional branches to improve performance"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is SIMD?",
+      "options": [
+        "Single Instruction Multiple Data - parallel processing of data",
+        "System Integration Management Device during the standard operation cycle",
+        "Simple Input Multiple Display throughout the processing pipeline",
+        "Secure Internet Module Driver within the defined system parameters"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the halting problem's significance?",
+      "options": [
+        "A program crash for the specified system requirements",
+        "Proves there are problems that no algorithm can solve",
+        "A CPU stopping issue as part of the system architecture",
+        "A network timeout throughout the processing pipeline"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a cookie consent banner?",
+      "options": [
+        "A notice asking permission to store cookies",
+        "A download prompt in the given computational context",
+        "A bakery advertisement based on the implementation",
+        "A browser feature according to the technical"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'offline' mean?",
+      "options": [
+        "Not connected to the internet",
+        "A slow connection",
+        "A type of backup",
+        "A broken computer"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a selfie?",
+      "options": [
+        "A social media app",
+        "A video call",
+        "A photo taken of yourself",
+        "A type of camera"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is an online account?",
+      "options": [
+        "A type of email for the specified system requirements",
+        "A bank account as part of the system architecture",
+        "A physical ID card for the specified system",
+        "A personal profile on a website or service"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the purpose of a password?",
+      "options": [
+        "To connect to WiFi within the security framework",
+        "To speed up the computer through the security",
+        "To download files to protect sensitive data",
+        "To secure access to an account or device"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is dark mode?",
+      "options": [
+        "A power-saving mode based on the implementation design",
+        "A display setting using darker colors to reduce eye strain",
+        "A privacy mode according to the technical specification",
+        "A hacking tool during the standard operation cycle"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a meme?",
+      "options": [
+        "A type of virus during the standard operation",
+        "A computer part throughout the processing pipeline",
+        "A file format in the given computational context",
+        "A humorous image or video spread online"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'trending' mean online?",
+      "options": [
+        "A type of search for the specified system requirements",
+        "A file transfer method as part of the system",
+        "Popular and widely discussed at the moment",
+        "A coding technique throughout the processing pipeline"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is a profile picture?",
+      "options": [
+        "A type of screenshot in the given computational",
+        "A camera setting for the specified system requirements",
+        "An image representing a user on a platform",
+        "A file icon throughout the processing pipeline"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What does 'viral' mean in internet terms?",
+      "options": [
+        "A type of malware through the transport layer",
+        "A computer virus over the network connection",
+        "A medical term across the application layer",
+        "Content that spreads rapidly across the internet"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 1
+    },
+    {
+      "question": "What is the difference between a process scheduler and a thread scheduler?",
+      "options": [
+        "Thread scheduler is OS-level only by the process control block",
+        "Process scheduler works within applications during process scheduling",
+        "Both schedulers perform the exact same role in the system through the kernel interface",
+        "Process scheduler manages processes, thread scheduler manages threads within a process"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a heap in memory management?",
+      "options": [
+        "A data structure for sorting at the hardware",
+        "A cache level through the kernel interface",
+        "A region of memory for dynamic allocation",
+        "A stack overflow area at the hardware"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the purpose of a reverse proxy?",
+      "options": [
+        "A VPN alternative according to the technical specification",
+        "A server that sits in front of web servers and forwards client requests",
+        "A proxy that works backwards during the standard operation cycle",
+        "A firewall type throughout the processing pipeline"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is horizontal scaling?",
+      "options": [
+        "Increasing the display screen width for better visuals",
+        "Upgrading the CPU speed on the primary server hardware",
+        "Adding more machines to handle load",
+        "Adding more RAM to one machine"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is vertical scaling?",
+      "options": [
+        "Adding more resources to a single machine",
+        "Deploying additional servers across the data center network",
+        "Distributing load across machines",
+        "Increasing the display screen height for more content space"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a monolithic architecture?",
+      "options": [
+        "A monument-based system in the given computational context",
+        "A database pattern throughout the processing pipeline",
+        "A microservices approach within the defined system parameters",
+        "A single unified application where all components are interconnected"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is technical debt?",
+      "options": [
+        "The cost of reworking code due to choosing quick solutions over proper ones",
+        "The depreciation of physical hardware assets over time based on the implementation design",
+        "A recurring licensing fee for using commercial software tools",
+        "The total monetary amount owed for purchasing software licenses"
+      ],
+      "correct": 0,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is code review?",
+      "options": [
+        "An automated test for the given programming context",
+        "A deployment step throughout the code lifecycle",
+        "Examining code by peers to find issues and improve quality",
+        "A performance benchmark within the program execution flow"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is refactoring?",
+      "options": [
+        "Completely rewriting the codebase from the ground up",
+        "Permanently deleting outdated and unused code sections",
+        "Restructuring code without changing its behavior",
+        "Adding new functional features to the existing application"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is a sprint in Agile?",
+      "options": [
+        "A deployment phase for releasing code to production",
+        "A type of automated test for performance benchmarking",
+        "A rapid code execution optimization technique for speed",
+        "A fixed time period for completing a set of work items"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 2
+    },
+    {
+      "question": "What is the Visitor design pattern?",
+      "options": [
+        "A network monitoring pattern throughout the processing pipeline",
+        "Separates an algorithm from the object structure it operates on",
+        "A user tracking system in the given computational context",
+        "A website analytics tool during the standard operation cycle"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Flyweight design pattern?",
+      "options": [
+        "A fast sorting method according to the technical specification",
+        "Shares common state between objects to reduce memory usage",
+        "A compression algorithm as part of the system architecture",
+        "A lightweight framework during the standard operation cycle"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the Chain of Responsibility pattern?",
+      "options": [
+        "A linked list operation for the specified system",
+        "Passes a request along a chain of handlers",
+        "A management hierarchy according to the technical",
+        "A blockchain implementation for distributed consensus"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is software entropy?",
+      "options": [
+        "A performance metric for the specified system requirements throughout the processing pipeline",
+        "A type of encryption as part of the system architecture as part of the system architecture",
+        "The tendency of software to become disordered and harder to maintain over time",
+        "A testing concept within the defined system parameters during the standard operation cycle"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between latency and throughput?",
+      "options": [
+        "Latency measures bandwidth in the given computational context",
+        "They are the same throughout the processing pipeline during the standard operation cycle",
+        "Throughput is always better within the defined system parameters",
+        "Latency is delay time, throughput is amount of data processed per unit time"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a kernel in operating systems?",
+      "options": [
+        "A programming language during process scheduling",
+        "A type of seed within the system memory space",
+        "The core component that manages system resources",
+        "A network router managed by the operating system"
+      ],
+      "correct": 2,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between user space and kernel space?",
+      "options": [
+        "Kernel space is for users using the iterative approach",
+        "They are the same across all possible inputs depending on the input size",
+        "User space is more privileged in the average case scenario",
+        "Kernel space has privileged access to hardware, user space does not"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is an interrupt in CPU architecture?",
+      "options": [
+        "A power outage within the system memory space through the kernel interface",
+        "A signal that causes the CPU to temporarily stop and handle an event",
+        "A program crash during program execution time managed by the operating system",
+        "A network disconnect during process scheduling during program execution time"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is the difference between hard and soft real-time systems?",
+      "options": [
+        "Hard allows delays in the average case scenario for the given data structure",
+        "They are identical using the iterative approach depending on the input size",
+        "Soft is stricter for the given data structure across all possible inputs",
+        "Hard has strict deadlines with consequences, soft allows occasional misses"
+      ],
+      "correct": 3,
+      "major": "Computer Science",
+      "difficulty": 3
+    },
+    {
+      "question": "What is a system call?",
+      "options": [
+        "A network request during the standard operation cycle in the given computational context",
+        "An interface for user programs to request services from the OS kernel",
+        "A function call in code according to the technical specification",
+        "A phone call to tech support throughout the processing pipeline"
+      ],
+      "correct": 1,
+      "major": "Computer Science",
+      "difficulty": 3
+    }
+  ]
+}

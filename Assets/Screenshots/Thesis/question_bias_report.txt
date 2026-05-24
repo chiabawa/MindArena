@@ -1,0 +1,528 @@
+QUESTION BIAS AUDIT REPORT
+================================================================================
+
+DIFFICULTY 1 (221 questions)
+--------------------------------------------------------------------------------
+  ID | Diff | CorrectLen | AvgWrongLen | Ratio | LongestIsCorrect | Question
+--------------------------------------------------------------------------------
+   0 |    1 |         23 |        20.7 |  1.11 |               no | What does CPU stand for?
+   1 |    1 |         20 |        19.7 |  1.02 |               no | What does USB stand for?
+   2 |    1 |         20 |        22.3 |  0.90 |               no | What does RAM stand for?
+   4 |    1 |         24 |        22.7 |  1.06 |              YES | What does URL stand for?
+   5 |    1 |         24 |        19.7 |  1.22 |               no | What does PDF stand for?
+   6 |    1 |         25 |        26.0 |  0.96 |               no | What does GPS stand for?
+   7 |    1 |         17 |        22.7 |  0.75 |               no | What does WiFi stand for?
+   9 |    1 |         17 |        19.3 |  0.88 |               no | What does SSD stand for?
+  10 |    1 |          5 |         7.3 |  0.68 |               no | Which company created the iPhone?
+  11 |    1 |          6 |         6.3 |  0.95 |               no | What is the most popular search engine?
+  12 |    1 |         14 |        17.3 |  0.81 |               no | What does the 'www' stand for in a web address?
+  13 |    1 |          5 |         3.3 |  1.50 |              YES | Which key is used to capitalize letters?
+  14 |    1 |          4 |         4.7 |  0.86 |               no | What does 'Ctrl+C' do on most computers?
+  15 |    1 |          5 |         5.3 |  0.94 |               no | What does 'Ctrl+V' do on most computers?
+  16 |    1 |          3 |         6.7 |  0.45 |               no | What is the brain of a computer?
+  17 |    1 |         12 |        14.7 |  0.82 |               no | What type of device is a mouse?
+  18 |    1 |         13 |        14.3 |  0.91 |               no | What type of device is a printer?
+  21 |    1 |          6 |         6.7 |  0.90 |               no | Which of these is a web browser?
+  22 |    1 |         24 |        21.3 |  1.12 |               no | What does GPU stand for?
+  23 |    1 |         18 |        23.7 |  0.76 |               no | What does IoT stand for?
+  24 |    1 |          4 |         4.0 |  1.00 |              YES | What is the most common file extension for images?
+  25 |    1 |          1 |         1.0 |  1.00 |               no | Which symbol is used in email addresses?
+  26 |    1 |         23 |        17.0 |  1.35 |              YES | What does AI stand for?
+  27 |    1 |          1 |         1.7 |  0.60 |               no | How many bits are in a byte?
+  31 |    1 |          6 |         6.0 |  1.00 |               no | What is the shortcut to undo an action?
+  36 |    1 |         10 |         4.3 |  2.31 |              YES | Which device stores data permanently?
+  37 |    1 |         38 |        35.3 |  1.08 |               no | What is cloud computing?
+  38 |    1 |         26 |        17.3 |  1.50 |              YES | What does FAQ stand for?
+  42 |    1 |         32 |        31.7 |  1.01 |               no | What is phishing?
+  43 |    1 |         10 |         9.3 |  1.07 |               no | Which storage has the largest capacity typically?
+  44 |    1 |         36 |        24.7 |  1.46 |              YES | What does HDMI stand for?
+  45 |    1 |         25 |        25.7 |  0.97 |               no | What does ISP stand for?
+  47 |    1 |          9 |         5.3 |  1.69 |              YES | Which of these is a social media platform?
+  48 |    1 |         35 |        31.7 |  1.11 |               no | What does the Delete key do?
+  50 |    1 |          8 |         3.3 |  2.40 |              YES | Which cable type is commonly used for internet?
+  51 |    1 |         34 |        15.3 |  2.22 |              YES | What does Bluetooth enable?
+  52 |    1 |         27 |        25.0 |  1.08 |               no | What is the main purpose of an email?
+  53 |    1 |          4 |         4.0 |  1.00 |              YES | Which file extension is for video files?
+  54 |    1 |         37 |        30.0 |  1.23 |               no | What does 'download' mean?
+  55 |    1 |         23 |        17.7 |  1.30 |              YES | What is a cursor?
+  56 |    1 |          6 |         6.0 |  1.00 |               no | Which key combination selects all text?
+  57 |    1 |         16 |        17.3 |  0.92 |               no | What does ROM stand for?
+  58 |    1 |         29 |        26.0 |  1.12 |               no | What is a megabyte?
+  65 |    1 |         32 |        25.7 |  1.25 |               no | What is a pixel?
+  67 |    1 |         15 |        10.3 |  1.45 |              YES | Who is known as the father of computers?
+  78 |    1 |          3 |         3.0 |  1.00 |               no | What is the maximum value of a byte?
+  84 |    1 |         21 |        40.0 |  0.53 |               no | What does DRY stand for in programming?
+ 112 |    1 |         28 |        27.3 |  1.02 |               no | What does CRUD stand for?
+ 113 |    1 |         45 |        41.7 |  1.08 |               no | What is the purpose of middleware?
+ 128 |    1 |         40 |        33.3 |  1.20 |               no | What is a virtual machine?
+ 129 |    1 |         59 |        52.3 |  1.13 |               no | What is a container in software?
+ 135 |    1 |         44 |        29.3 |  1.50 |               no | What is machine learning?
+ 136 |    1 |         45 |        44.0 |  1.02 |               no | What is the purpose of a CDN?
+ 138 |    1 |         50 |        51.7 |  0.97 |               no | What is pair programming?
+ 139 |    1 |         41 |        42.3 |  0.97 |               no | What is unit testing?
+ 141 |    1 |         49 |        51.0 |  0.96 |               no | What is the Waterfall model?
+ 152 |    1 |         92 |        90.7 |  1.01 |               no | What is the CAP theorem?
+ 166 |    1 |         86 |        65.3 |  1.32 |               no | What is NP-completeness?
+ 172 |    1 |         56 |        57.0 |  0.98 |               no | What is garbage collection?
+ 173 |    1 |         75 |        43.7 |  1.72 |               no | What is the difference between strong and weak typ
+ 178 |    1 |         51 |        51.7 |  0.99 |               no | What is the purpose of a load balancer?
+ 180 |    1 |         61 |        52.3 |  1.17 |              YES | What is a microservices architecture?
+ 181 |    1 |         62 |        57.3 |  1.08 |              YES | What is eventual consistency?
+ 183 |    1 |         57 |        50.7 |  1.12 |              YES | What is a bloom filter?
+ 184 |    1 |         47 |        49.3 |  0.95 |               no | What is the Master Theorem used for?
+ 185 |    1 |         36 |        36.7 |  0.98 |               no | What is a topological sort?
+ 186 |    1 |         84 |        92.0 |  0.91 |               no | What is the difference between concurrency and par
+ 190 |    1 |         59 |        51.7 |  1.14 |              YES | What is the Traveling Salesman Problem?
+ 191 |    1 |         56 |        32.0 |  1.75 |               no | What is a spanning tree?
+ 203 |    1 |         54 |        48.3 |  1.12 |              YES | What is a finite automaton?
+ 206 |    1 |         20 |        22.0 |  0.91 |               no | What does LED stand for?
+ 207 |    1 |         36 |        35.3 |  1.02 |               no | What is a motherboard?
+ 208 |    1 |         11 |        15.3 |  0.72 |               no | What does GHz measure in a CPU?
+ 209 |    1 |         34 |        33.3 |  1.02 |               no | What is a screenshot?
+ 210 |    1 |         22 |         9.3 |  2.36 |              YES | What is spam in email?
+ 211 |    1 |          9 |        10.3 |  0.87 |               no | What does Ctrl+F do?
+ 212 |    1 |         20 |        15.0 |  1.33 |              YES | What is a hashtag used for on social media?
+ 213 |    1 |         40 |        33.0 |  1.21 |               no | What does 4G and 5G refer to?
+ 214 |    1 |         38 |        41.7 |  0.91 |               no | What is a touchscreen?
+ 216 |    1 |         32 |        30.3 |  1.05 |               no | What does 'backup' mean?
+ 217 |    1 |         38 |        27.0 |  1.41 |              YES | What is an emoji?
+ 218 |    1 |         44 |        51.3 |  0.86 |               no | What is streaming?
+ 219 |    1 |         37 |        31.0 |  1.19 |               no | What does 'upload' mean?
+ 220 |    1 |         46 |        42.7 |  1.08 |               no | What is a webcam?
+ 221 |    1 |         24 |        22.0 |  1.09 |               no | What is a GIF?
+ 222 |    1 |         18 |        17.0 |  1.06 |               no | What does 'reboot' mean?
+ 223 |    1 |         29 |        22.3 |  1.30 |               no | What is a tablet computer?
+ 224 |    1 |         36 |        25.3 |  1.42 |               no | What is two-factor authentication?
+ 225 |    1 |         46 |        50.3 |  0.91 |               no | What is a podcast?
+ 226 |    1 |         24 |        19.7 |  1.22 |              YES | What does NFC stand for?
+ 227 |    1 |         43 |        24.3 |  1.77 |              YES | What is incognito mode in a browser?
+ 228 |    1 |         22 |        17.7 |  1.25 |              YES | What is an app?
+ 230 |    1 |         29 |        24.0 |  1.21 |               no | What does 'lag' mean in computing?
+ 231 |    1 |         34 |        34.0 |  1.00 |               no | What is an avatar?
+ 232 |    1 |          8 |        13.3 |  0.60 |               no | What does TB stand for in storage?
+ 233 |    1 |         31 |        28.0 |  1.11 |               no | What is e-commerce?
+ 234 |    1 |         17 |        18.7 |  0.91 |               no | What does AR stand for?
+ 235 |    1 |         15 |        14.7 |  1.02 |               no | What does VR stand for?
+ 236 |    1 |         30 |        80.0 |  0.38 |               no | What is a try-catch block used for?
+ 243 |    1 |         18 |        21.3 |  0.84 |               no | What does FIFO stand for?
+ 244 |    1 |         17 |        22.0 |  0.77 |               no | What does LIFO stand for?
+ 255 |    1 |         51 |        50.0 |  1.02 |               no | What is a MAC address?
+ 270 |    1 |         34 |        23.3 |  1.46 |              YES | What is OAuth?
+ 273 |    1 |         71 |        58.0 |  1.22 |               no | What is the Open/Closed Principle?
+ 274 |    1 |         55 |        54.3 |  1.01 |               no | What is the Interface Segregation Principle?
+ 275 |    1 |         39 |        44.3 |  0.88 |               no | What is the Dependency Inversion Principle?
+ 276 |    1 |         31 |        27.7 |  1.12 |               no | What is a directed acyclic graph (DAG)?
+ 281 |    1 |         56 |        50.7 |  1.11 |              YES | What is linear probing?
+ 282 |    1 |         65 |        61.0 |  1.07 |               no | What is the difference between preemptive and non-
+ 283 |    1 |         83 |        60.3 |  1.38 |               no | What is thrashing in operating systems?
+ 288 |    1 |         65 |        69.7 |  0.93 |               no | What is the Actor model in concurrency?
+ 289 |    1 |         49 |        28.7 |  1.71 |               no | What is CAS (Compare-And-Swap)?
+ 290 |    1 |         61 |        59.0 |  1.03 |               no | What is the Byzantine Generals Problem?
+ 292 |    1 |         73 |        55.0 |  1.33 |               no | What is the difference between strong and eventual
+ 293 |    1 |         64 |        80.0 |  0.80 |               no | What is a monadic type in functional programming?
+ 294 |    1 |         67 |        60.3 |  1.11 |               no | What is the purpose of a Bloom filter?
+ 295 |    1 |         68 |        62.3 |  1.09 |               no | What is consistent hashing?
+ 297 |    1 |         52 |        52.3 |  0.99 |               no | What is a copy-on-write optimization?
+ 299 |    1 |         56 |        58.3 |  0.96 |               no | What is a type system's soundness?
+ 300 |    1 |         65 |        58.3 |  1.11 |              YES | What is Amdahl's Law?
+ 301 |    1 |         30 |        33.3 |  0.90 |               no | What is a functor in category theory / FP?
+ 302 |    1 |         14 |        17.3 |  0.81 |               no | What does 'www' stand for?
+ 303 |    1 |         45 |        47.0 |  0.96 |               no | What is a search engine?
+ 304 |    1 |         11 |        18.0 |  0.61 |               no | What does 'CC' mean in email?
+ 305 |    1 |         17 |        20.3 |  0.84 |               no | What does 'BCC' mean in email?
+ 306 |    1 |         25 |        17.3 |  1.44 |              YES | What is a bookmark in a browser?
+ 307 |    1 |         40 |        34.0 |  1.18 |               no | What is a browser extension?
+ 308 |    1 |         32 |        22.3 |  1.43 |              YES | What does 'resolution' refer to in displays?
+ 309 |    1 |         56 |        52.3 |  1.07 |              YES | What is a file extension?
+ 310 |    1 |         10 |         8.0 |  1.25 |              YES | What does .exe stand for?
+ 311 |    1 |         49 |        28.0 |  1.75 |               no | What is a zip file?
+ 312 |    1 |         42 |        41.3 |  1.02 |               no | What is multitasking on a computer?
+ 313 |    1 |          4 |         5.3 |  0.75 |               no | What is Ctrl+S used for?
+ 314 |    1 |          5 |         6.3 |  0.79 |               no | What is Ctrl+P used for?
+ 315 |    1 |         50 |        50.3 |  0.99 |               no | What is the Recycle Bin?
+ 316 |    1 |         57 |        50.0 |  1.14 |               no | What is the taskbar?
+ 317 |    1 |         51 |        51.7 |  0.99 |               no | What is drag and drop?
+ 318 |    1 |         40 |        32.0 |  1.25 |               no | What is a pop-up?
+ 319 |    1 |         33 |        32.0 |  1.03 |               no | What is bandwidth?
+ 323 |    1 |         48 |        48.7 |  0.99 |               no | What is encryption?
+ 324 |    1 |         60 |        62.3 |  0.96 |               no | What is a software update?
+ 325 |    1 |         42 |        37.7 |  1.12 |               no | What is the difference between hardware and softwa
+ 326 |    1 |         15 |        10.0 |  1.50 |              YES | Who created Facebook?
+ 327 |    1 |         25 |        24.3 |  1.03 |               no | Who co-founded Microsoft?
+ 328 |    1 |          4 |         4.0 |  1.00 |               no | What year was the World Wide Web invented?
+ 329 |    1 |         15 |        10.3 |  1.45 |              YES | Who is considered the father of the World Wide Web
+ 339 |    1 |         48 |        51.7 |  0.93 |               no | What is the Fibonacci sequence?
+ 344 |    1 |         29 |        30.0 |  0.97 |               no | What is CORS?
+ 350 |    1 |         66 |        76.3 |  0.86 |               no | What is a token in authentication?
+ 351 |    1 |         69 |        81.0 |  0.85 |               no | What is hashing used for?
+ 353 |    1 |         58 |        62.3 |  0.93 |               no | What is a disjoint set (union-find)?
+ 355 |    1 |         73 |        77.3 |  0.94 |               no | What is the difference between P and NP problems?
+ 357 |    1 |         84 |        80.3 |  1.05 |               no | What is the pigeonhole principle in CS?
+ 359 |    1 |         54 |        54.7 |  0.99 |               no | What is the stable marriage problem?
+ 361 |    1 |         63 |        32.0 |  1.97 |              YES | What is a persistent data structure?
+ 364 |    1 |         53 |        51.7 |  1.03 |               no | What is the difference between eager and lazy eval
+ 365 |    1 |         71 |        62.7 |  1.13 |               no | What is a quorum in distributed systems?
+ 366 |    1 |         61 |        57.0 |  1.07 |               no | What is MapReduce?
+ 368 |    1 |         67 |        38.0 |  1.76 |               no | What is a Markov chain?
+ 369 |    1 |         62 |        56.7 |  1.09 |               no | What is the difference between synchronous and asy
+ 373 |    1 |         57 |        62.0 |  0.92 |               no | What is a power supply unit?
+ 374 |    1 |         25 |        21.3 |  1.17 |              YES | What is a USB flash drive?
+ 375 |    1 |         50 |        48.3 |  1.03 |               no | What is a spreadsheet?
+ 376 |    1 |         40 |        32.7 |  1.22 |               no | What is Microsoft Excel used for?
+ 378 |    1 |         30 |         5.0 |  6.00 |              YES | What is an SSD faster than?
+ 380 |    1 |         65 |        51.3 |  1.27 |               no | What is a desktop computer?
+ 381 |    1 |         49 |        50.3 |  0.97 |               no | What is RAM used for?
+ 382 |    1 |         50 |        51.0 |  0.98 |               no | What is a font?
+ 383 |    1 |         53 |        14.7 |  3.61 |              YES | What does 'drag' mean on a computer?
+ 384 |    1 |         26 |        19.3 |  1.34 |              YES | What is Bluetooth named after?
+ 385 |    1 |          4 |         4.0 |  1.00 |               no | What year was the first iPhone released?
+ 386 |    1 |         29 |        20.0 |  1.45 |              YES | What does 'gigabyte' mean?
+ 388 |    1 |         40 |        43.7 |  0.92 |               no | What does 'ping' measure?
+ 390 |    1 |         52 |        52.7 |  0.99 |               no | What is cybersecurity?
+ 391 |    1 |         14 |        20.3 |  0.69 |               no | What does RGB stand for?
+ 398 |    1 |         53 |        77.3 |  0.69 |               no | What is the difference between PUT and PATCH in HT
+ 403 |    1 |         40 |        22.7 |  1.76 |               no | What is a graph in data structures?
+ 405 |    1 |         60 |        40.3 |  1.49 |               no | What is the difference between a tree and a graph?
+ 406 |    1 |         45 |        46.3 |  0.97 |               no | What is the purpose of a .env file?
+ 407 |    1 |         67 |        56.7 |  1.18 |               no | What is rate limiting?
+ 409 |    1 |         72 |        66.7 |  1.08 |               no | What is the difference between authentication and 
+ 410 |    1 |         26 |        31.0 |  0.84 |               no | What is CSRF?
+ 418 |    1 |         53 |        55.7 |  0.95 |               no | What is lock-free programming?
+ 419 |    1 |         53 |        49.0 |  1.08 |               no | What is the happens-before relationship?
+ 424 |    1 |         73 |        67.0 |  1.09 |               no | What is the producer-consumer problem?
+ 425 |    1 |         56 |        61.0 |  0.92 |               no | What is the readers-writers problem?
+ 429 |    1 |         59 |        54.7 |  1.08 |               no | What is speculative execution?
+ 430 |    1 |         72 |        82.3 |  0.87 |               no | What is the difference between RISC and CISC archi
+ 431 |    1 |         72 |        50.3 |  1.43 |              YES | What is the purpose of TLB in memory management?
+ 432 |    1 |         49 |        48.0 |  1.02 |               no | What is a macro in computing?
+ 433 |    1 |         50 |        54.7 |  0.91 |               no | What is the difference between a laptop and a desk
+ 434 |    1 |         39 |        32.3 |  1.21 |               no | What is a USB port?
+ 435 |    1 |         32 |        30.7 |  1.04 |               no | What does JPEG stand for?
+ 436 |    1 |         46 |        49.7 |  0.93 |               no | What is a playlist?
+ 437 |    1 |         48 |        50.7 |  0.95 |               no | What is copy-paste?
+ 438 |    1 |         41 |        26.3 |  1.56 |               no | What is a notification?
+ 441 |    1 |         24 |        23.0 |  1.04 |               no | What is Alt+F4 used for?
+ 442 |    1 |         42 |        47.0 |  0.89 |               no | What is a PDF reader?
+ 443 |    1 |         28 |        19.7 |  1.42 |              YES | What does 'buffering' mean when watching a video?
+ 444 |    1 |         59 |        56.0 |  1.05 |               no | What is a hyperlink?
+ 445 |    1 |         32 |        27.7 |  1.16 |               no | What is a folder on a computer?
+ 446 |    1 |         39 |        12.3 |  3.16 |              YES | What does 'save as' allow you to do?
+ 447 |    1 |         37 |        32.3 |  1.14 |               no | What is a touchpad?
+ 449 |    1 |         38 |        31.0 |  1.23 |               no | What is a captcha?
+ 450 |    1 |         36 |        18.3 |  1.96 |              YES | What does 'compatible' mean in technology?
+ 460 |    1 |         67 |        75.7 |  0.89 |               no | What is the CAP theorem's partition tolerance?
+ 465 |    1 |         87 |        64.7 |  1.35 |               no | What is idempotency?
+ 468 |    1 |         55 |        54.0 |  1.02 |              YES | What is instruction pipelining?
+ 470 |    1 |         62 |        65.0 |  0.95 |               no | What is SIMD?
+ 473 |    1 |         29 |        16.7 |  1.74 |              YES | What does 'offline' mean?
+ 474 |    1 |         25 |        19.7 |  1.27 |               no | What is a selfie?
+ 475 |    1 |         42 |        24.0 |  1.75 |               no | What is an online account?
+ 477 |    1 |         58 |        63.7 |  0.91 |               no | What is dark mode?
+ 478 |    1 |         39 |        24.3 |  1.60 |               no | What is a meme?
+ 479 |    1 |         42 |        26.0 |  1.62 |               no | What does 'trending' mean online?
+ 480 |    1 |         42 |        24.7 |  1.70 |               no | What is a profile picture?
+ 481 |    1 |         48 |        43.3 |  1.11 |              YES | What does 'viral' mean in internet terms?
+ 487 |    1 |         68 |        78.7 |  0.86 |               no | What is a monolithic architecture?
+ 495 |    1 |         78 |        74.3 |  1.05 |               no | What is software entropy?
+ 499 |    1 |         68 |        64.0 |  1.06 |               no | What is an interrupt in CPU architecture?
+ 500 |    1 |         74 |        56.7 |  1.31 |               no | What is the difference between hard and soft real-
+
+SUMMARY D1: Longest is correct = 46/221 (20.8%) | >1.4x ratio = 39/221
+
+
+DIFFICULTY 2 (158 questions)
+--------------------------------------------------------------------------------
+  ID | Diff | CorrectLen | AvgWrongLen | Ratio | LongestIsCorrect | Question
+--------------------------------------------------------------------------------
+   3 |    2 |         26 |        25.7 |  1.01 |               no | What does HTML stand for?
+   8 |    2 |         18 |        19.3 |  0.93 |               no | What does LAN stand for?
+  19 |    2 |         16 |        13.3 |  1.20 |              YES | What does OS stand for?
+  20 |    2 |          7 |         7.0 |  1.00 |               no | Which of these is an operating system?
+  28 |    2 |         23 |        20.0 |  1.15 |              YES | What does VPN stand for?
+  29 |    2 |          9 |         4.7 |  1.93 |              YES | Which company developed Windows?
+  30 |    2 |          6 |         7.0 |  0.86 |               no | Which company developed Android?
+  32 |    2 |         27 |        27.0 |  1.00 |               no | What does HTTP stand for?
+  33 |    2 |         16 |        15.3 |  1.04 |               no | What is a firewall used for?
+  34 |    2 |          3 |         4.3 |  0.69 |               no | Which language is used to style web pages?
+  35 |    2 |         22 |        20.7 |  1.06 |               no | What does CSS stand for?
+  39 |    2 |          9 |         4.3 |  2.08 |              YES | Which of these is NOT a programming language?
+  40 |    2 |          7 |         6.0 |  1.17 |              YES | What is the binary number system based on?
+  41 |    2 |         25 |        33.0 |  0.76 |               no | What does BIOS stand for?
+  46 |    2 |         22 |        15.7 |  1.40 |              YES | What is the function of a router?
+  49 |    2 |         23 |        14.3 |  1.60 |              YES | What is the purpose of antivirus software?
+  59 |    2 |         16 |         6.7 |  2.40 |              YES | Which company created Java?
+  60 |    2 |         18 |        20.3 |  0.89 |               no | What does DNS stand for?
+  61 |    2 |         17 |        17.7 |  0.96 |               no | What does IP stand for in networking?
+  62 |    2 |         25 |        22.7 |  1.10 |              YES | What does SQL stand for?
+  63 |    2 |         33 |        30.0 |  1.10 |              YES | What does API stand for?
+  64 |    2 |         27 |        24.0 |  1.12 |              YES | What does OOP stand for?
+  66 |    2 |         33 |        22.7 |  1.46 |              YES | What does 'open source' mean?
+  68 |    2 |         29 |        30.7 |  0.95 |               no | What does SMTP stand for?
+  69 |    2 |         43 |        27.0 |  1.59 |              YES | What is the main function of RAM?
+  72 |    2 |          8 |         4.7 |  1.71 |              YES | What is the time complexity of binary search?
+  75 |    2 |          5 |         3.7 |  1.36 |              YES | Which protocol is used for secure web browsing?
+  76 |    2 |          5 |         4.3 |  1.15 |               no | Which language is primarily used for iOS developme
+  77 |    2 |         35 |        35.7 |  0.98 |               no | What is a primary key in a database?
+  79 |    2 |         22 |        30.0 |  0.73 |               no | What does HTTPS add over HTTP?
+  80 |    2 |         54 |        52.7 |  1.03 |               no | What is a foreign key in a database?
+  82 |    2 |         37 |        36.0 |  1.03 |               no | What is the purpose of a compiler?
+  83 |    2 |         47 |        52.7 |  0.89 |               no | What is the difference between == and === in JavaS
+  85 |    2 |         62 |        77.0 |  0.81 |               no | What is an array?
+  87 |    2 |         51 |        57.3 |  0.89 |               no | What is encapsulation in OOP?
+  88 |    2 |         45 |        47.0 |  0.96 |               no | What is inheritance in OOP?
+  89 |    2 |         25 |        50.3 |  0.50 |               no | What is polymorphism in OOP?
+  90 |    2 |         41 |        38.7 |  1.06 |              YES | What is a constructor?
+  93 |    2 |         13 |        14.7 |  0.89 |               no | What is a Boolean data type?
+  94 |    2 |         33 |        31.0 |  1.06 |               no | What is a variable in programming?
+  95 |    2 |         34 |        25.0 |  1.36 |              YES | What does IDE stand for?
+  96 |    2 |         34 |        25.3 |  1.34 |               no | What is version control?
+  97 |    2 |         36 |        42.0 |  0.86 |               no | What is Git?
+  98 |    2 |         45 |        46.0 |  0.98 |               no | What is a function in programming?
+  99 |    2 |         37 |        36.3 |  1.02 |               no | What is the purpose of a loop?
+ 100 |    2 |         49 |        45.3 |  1.08 |               no | What is an IP address?
+ 105 |    2 |         48 |        41.7 |  1.15 |               no | What is the difference between a class and an obje
+ 106 |    2 |         26 |        25.3 |  1.03 |               no | What does JSON stand for?
+ 107 |    2 |         43 |        47.0 |  0.91 |               no | What is an algorithm?
+ 108 |    2 |         47 |        35.3 |  1.33 |               no | What is a binary tree?
+ 109 |    2 |         51 |        47.0 |  1.09 |               no | What is the purpose of a cache?
+ 111 |    2 |         54 |        57.0 |  0.95 |               no | What is an interface in OOP?
+ 114 |    2 |         49 |        29.0 |  1.69 |               no | What is a RESTful API?
+ 115 |    2 |         22 |        24.7 |  0.89 |               no | What is a NULL value in a database?
+ 116 |    2 |         58 |        53.0 |  1.09 |              YES | What is a subnet mask?
+ 119 |    2 |         35 |        36.7 |  0.95 |               no | What is the difference between GET and POST in HTT
+ 120 |    2 |         45 |        47.0 |  0.96 |               no | What is a cookie in web browsing?
+ 121 |    2 |         36 |        38.3 |  0.94 |               no | What is the purpose of CSS Flexbox?
+ 122 |    2 |         56 |        49.0 |  1.14 |              YES | What is a framework in software development?
+ 123 |    2 |         45 |        49.7 |  0.91 |               no | What is agile development?
+ 126 |    2 |         45 |        27.7 |  1.63 |               no | What is a syntax error?
+ 127 |    2 |         59 |        43.3 |  1.36 |               no | What is the difference between a compiler and an i
+ 131 |    2 |         48 |        50.3 |  0.95 |               no | What is responsive design?
+ 132 |    2 |         56 |        52.0 |  1.08 |              YES | What is a relational database?
+ 134 |    2 |         42 |        45.7 |  0.92 |               no | What is an event listener in programming?
+ 137 |    2 |         21 |        26.7 |  0.79 |               no | What does SaaS stand for?
+ 144 |    2 |         10 |        11.7 |  0.86 |               no | Which of these is NOT a programming paradigm?
+ 154 |    2 |         55 |        49.3 |  1.11 |              YES | What is referential integrity in databases?
+ 158 |    2 |         60 |        72.0 |  0.83 |               no | What is a graph traversal algorithm?
+ 162 |    2 |         51 |        48.0 |  1.06 |              YES | What is a heap data structure?
+ 167 |    2 |         35 |        24.3 |  1.44 |               no | What is a red-black tree?
+ 169 |    2 |         46 |        27.0 |  1.70 |               no | What is a trie data structure used for?
+ 187 |    2 |         65 |        55.7 |  1.17 |              YES | What is a context switch?
+ 194 |    2 |         83 |        70.0 |  1.19 |               no | What is a dependency injection?
+ 195 |    2 |         48 |        47.7 |  1.01 |               no | What is the SOLID principle in OOP?
+ 197 |    2 |         66 |        54.0 |  1.22 |               no | What is a compiler optimization?
+ 198 |    2 |         55 |        55.0 |  1.00 |               no | What is the difference between static and dynamic 
+ 202 |    2 |         54 |        52.0 |  1.04 |               no | What is the purpose of a symbol table in a compile
+ 205 |    2 |         54 |        51.0 |  1.06 |              YES | What is a convex hull algorithm?
+ 215 |    2 |         36 |        32.0 |  1.12 |               no | What is a QR code?
+ 229 |    2 |         24 |        16.0 |  1.50 |              YES | What is a domain name?
+ 237 |    2 |         37 |        78.7 |  0.47 |               no | What is the purpose of the 'this' keyword in OOP?
+ 238 |    2 |         58 |        39.3 |  1.47 |               no | What is abstraction in OOP?
+ 239 |    2 |         49 |        44.3 |  1.11 |               no | What is a static method?
+ 241 |    2 |         65 |        73.7 |  0.88 |               no | What is method overriding?
+ 242 |    2 |         42 |        46.3 |  0.91 |               no | What is a package in programming?
+ 247 |    2 |         34 |        42.7 |  0.80 |               no | What is the purpose of the WHERE clause in SQL?
+ 251 |    2 |         39 |        22.7 |  1.72 |               no | What is polymorphism in simple terms?
+ 252 |    2 |         53 |        44.7 |  1.19 |              YES | What is a DNS server?
+ 253 |    2 |          2 |         2.3 |  0.86 |               no | What port does HTTP use by default?
+ 254 |    2 |          3 |         2.7 |  1.12 |               no | What port does HTTPS use by default?
+ 257 |    2 |         49 |        49.3 |  0.99 |               no | What is a pull request?
+ 258 |    2 |         58 |        82.0 |  0.71 |               no | What is continuous integration?
+ 259 |    2 |         41 |        47.0 |  0.87 |               no | What is a scope in programming?
+ 262 |    2 |         41 |        48.0 |  0.85 |               no | What is an enum?
+ 263 |    2 |         59 |        63.3 |  0.93 |               no | What is the difference between local and global va
+ 264 |    2 |         45 |        49.0 |  0.92 |               no | What is a runtime error?
+ 265 |    2 |         33 |        45.0 |  0.73 |               no | What is debugging?
+ 266 |    2 |         52 |        49.7 |  1.05 |               no | What is a breakpoint?
+ 267 |    2 |         21 |        20.0 |  1.05 |              YES | What is the DOM?
+ 271 |    2 |         39 |        82.0 |  0.48 |               no | What is the purpose of a .gitignore file?
+ 280 |    2 |         54 |        51.7 |  1.05 |               no | What is a hash collision?
+ 286 |    2 |         66 |        60.7 |  1.09 |               no | What is the purpose of a write-ahead log?
+ 287 |    2 |         48 |        54.7 |  0.88 |               no | What is a coroutine?
+ 291 |    2 |         53 |        49.3 |  1.07 |               no | What is a Merkle tree?
+ 298 |    2 |         75 |        70.3 |  1.07 |               no | What is the difference between horizontal and vert
+ 320 |    2 |         52 |        48.7 |  1.07 |              YES | What is a server?
+ 321 |    2 |         67 |        58.3 |  1.15 |               no | What is the cloud?
+ 322 |    2 |         45 |        47.7 |  0.94 |               no | What is malware?
+ 330 |    2 |         27 |        22.3 |  1.21 |               no | What is Python named after?
+ 331 |    2 |         37 |        21.7 |  1.71 |               no | What does 'debug' mean?
+ 332 |    2 |         84 |        91.0 |  0.92 |               no | What is the difference between overloading and ove
+ 333 |    2 |         63 |        54.7 |  1.15 |              YES | What is a generic type?
+ 334 |    2 |         62 |        58.7 |  1.06 |               no | What is the purpose of the finally block?
+ 338 |    2 |         47 |        29.3 |  1.60 |               no | What is Big Theta notation?
+ 342 |    2 |         20 |        20.7 |  0.97 |               no | What is XSS?
+ 343 |    2 |         42 |        31.0 |  1.35 |               no | What is SQL injection?
+ 347 |    2 |         30 |        22.3 |  1.34 |               no | What is TypeScript?
+ 354 |    2 |         33 |        35.0 |  0.94 |               no | What is the Knuth-Morris-Pratt algorithm used for?
+ 358 |    2 |         42 |        28.7 |  1.47 |               no | What is a suffix array?
+ 362 |    2 |         52 |        53.0 |  0.98 |               no | What is the purpose of the Raft consensus algorith
+ 363 |    2 |         61 |        37.3 |  1.63 |               no | What is a Fenwick tree (Binary Indexed Tree)?
+ 367 |    2 |         70 |        65.0 |  1.08 |               no | What is the A* search algorithm?
+ 370 |    2 |         48 |        55.3 |  0.87 |               no | What is a monorepo?
+ 371 |    2 |         66 |        72.7 |  0.91 |               no | What is the two-phase commit protocol?
+ 372 |    2 |         56 |        49.3 |  1.14 |              YES | What does CPU cache do?
+ 377 |    2 |         31 |        29.3 |  1.06 |               no | What is a database?
+ 379 |    2 |         34 |        27.7 |  1.23 |               no | What is the function of a modem?
+ 387 |    2 |         31 |        29.3 |  1.06 |               no | What is Linux?
+ 389 |    2 |         43 |        34.7 |  1.24 |               no | What is a chatbot?
+ 393 |    2 |         46 |        45.7 |  1.01 |               no | What is event-driven programming?
+ 394 |    2 |         43 |        45.3 |  0.95 |               no | What is the difference between let and var in Java
+ 397 |    2 |         38 |        31.0 |  1.23 |               no | What is the purpose of npm?
+ 399 |    2 |         63 |        74.3 |  0.85 |               no | What is a foreign key constraint?
+ 408 |    2 |         49 |        44.0 |  1.11 |               no | What is a session in web development?
+ 411 |    2 |         64 |        75.0 |  0.85 |               no | What is the purpose of indexing in a database?
+ 422 |    2 |         62 |        59.0 |  1.05 |              YES | What is SSA form in compilers?
+ 428 |    2 |         67 |        76.7 |  0.87 |               no | What is cache coherence?
+ 439 |    2 |         38 |        22.7 |  1.68 |               no | What is the Start Menu in Windows?
+ 440 |    2 |         22 |         8.0 |  2.75 |              YES | What is a screenshot shortcut on Windows?
+ 448 |    2 |         41 |        35.3 |  1.16 |               no | What does 'log out' mean?
+ 451 |    2 |         52 |        55.3 |  0.94 |               no | What is a digital signature?
+ 453 |    2 |         54 |        57.3 |  0.94 |               no | What is the Proxy design pattern?
+ 456 |    2 |         66 |        55.7 |  1.19 |               no | What is a memory-mapped file?
+ 461 |    2 |         60 |        52.7 |  1.14 |              YES | What is an event loop?
+ 463 |    2 |         83 |        76.7 |  1.08 |               no | What is the difference between optimistic and pess
+ 464 |    2 |         40 |        44.0 |  0.91 |               no | What is a connection pool?
+ 466 |    2 |         91 |        86.0 |  1.06 |               no | What is the difference between compilation and tra
+ 467 |    2 |         57 |        50.0 |  1.14 |              YES | What is a JIT compiler?
+ 472 |    2 |         43 |        37.0 |  1.16 |               no | What is a cookie consent banner?
+ 476 |    2 |         40 |        26.7 |  1.50 |               no | What is the purpose of a password?
+ 484 |    2 |         71 |        84.0 |  0.85 |               no | What is the purpose of a reverse proxy?
+ 485 |    2 |         35 |        46.0 |  0.76 |               no | What is horizontal scaling?
+ 486 |    2 |         41 |        50.3 |  0.81 |               no | What is vertical scaling?
+ 488 |    2 |         75 |        94.0 |  0.80 |               no | What is technical debt?
+ 489 |    2 |         58 |        52.0 |  1.12 |              YES | What is code review?
+ 490 |    2 |         48 |        54.7 |  0.88 |               no | What is refactoring?
+ 491 |    2 |         54 |        53.0 |  1.02 |               no | What is a sprint in Agile?
+
+SUMMARY D2: Longest is correct = 35/158 (22.2%) | >1.4x ratio = 22/158
+
+
+DIFFICULTY 3 (123 questions)
+--------------------------------------------------------------------------------
+  ID | Diff | CorrectLen | AvgWrongLen | Ratio | LongestIsCorrect | Question
+--------------------------------------------------------------------------------
+  70 |    3 |          5 |         4.7 |  1.07 |              YES | Which data structure uses FIFO ordering?
+  71 |    3 |          5 |         7.0 |  0.71 |               no | Which data structure uses LIFO ordering?
+  73 |    3 |         10 |        11.7 |  0.86 |               no | Which of these sorting algorithms has O(n log n) a
+  74 |    3 |          6 |         7.3 |  0.82 |               no | What is the worst-case time complexity of Quick So
+  81 |    3 |         28 |        20.3 |  1.38 |              YES | What is recursion?
+  86 |    3 |         57 |        50.7 |  1.12 |              YES | What is a linked list?
+  91 |    3 |         23 |        30.3 |  0.76 |               no | What is the purpose of an index in a database?
+  92 |    3 |         36 |        36.3 |  0.99 |               no | What is normalization in databases?
+ 101 |    3 |         57 |        67.7 |  0.84 |               no | What is the difference between TCP and UDP?
+ 102 |    3 |         41 |        48.0 |  0.85 |               no | What is a hash table?
+ 103 |    3 |          4 |         6.0 |  0.67 |               no | What is the time complexity of accessing an array 
+ 104 |    3 |         37 |        35.3 |  1.05 |               no | What is a stack overflow?
+ 110 |    3 |         34 |        20.7 |  1.65 |               no | What is a thread in computing?
+ 117 |    3 |         30 |        29.3 |  1.02 |               no | What is the OSI model?
+ 118 |    3 |          1 |         1.0 |  1.00 |              YES | How many layers does the OSI model have?
+ 124 |    3 |         57 |        70.0 |  0.81 |               no | What is the difference between stack and heap memo
+ 125 |    3 |         32 |        40.7 |  0.79 |               no | What is Big O notation used for?
+ 130 |    3 |         21 |        21.0 |  1.00 |               no | What does MVC stand for?
+ 133 |    3 |         36 |        40.7 |  0.89 |               no | What is the purpose of a JOIN in SQL?
+ 140 |    3 |         48 |        50.0 |  0.96 |               no | What is a design pattern?
+ 142 |    3 |         49 |        51.7 |  0.95 |               no | What is a deadlock in operating systems?
+ 143 |    3 |          4 |         6.0 |  0.67 |               no | What is the space complexity of a hash table?
+ 145 |    3 |          8 |         4.7 |  1.71 |              YES | What is the time complexity of inserting into a ba
+ 146 |    3 |         48 |        49.7 |  0.97 |               no | What is a mutex?
+ 147 |    3 |         64 |        34.7 |  1.85 |              YES | What is a semaphore?
+ 148 |    3 |         56 |        45.3 |  1.24 |              YES | What is the difference between process and thread?
+ 149 |    3 |         62 |        53.3 |  1.16 |               no | What is dynamic programming?
+ 150 |    3 |         14 |         4.7 |  3.00 |              YES | What is the time complexity of Dijkstra's algorith
+ 151 |    3 |         61 |        47.7 |  1.28 |              YES | What is a B-tree used for?
+ 153 |    3 |         77 |        62.7 |  1.23 |               no | What is a race condition?
+ 155 |    3 |         37 |        45.0 |  0.82 |               no | What is the Singleton design pattern?
+ 156 |    3 |         47 |        46.7 |  1.01 |               no | What is the Observer design pattern?
+ 157 |    3 |         50 |        55.0 |  0.91 |               no | What is the Factory design pattern?
+ 159 |    3 |         48 |        49.7 |  0.97 |               no | What is the difference between BFS and DFS?
+ 160 |    3 |          5 |         4.7 |  1.07 |              YES | What data structure does BFS use?
+ 161 |    3 |          5 |         6.3 |  0.79 |               no | What data structure does DFS use?
+ 163 |    3 |         10 |         6.0 |  1.67 |              YES | What is the time complexity of heap sort?
+ 164 |    3 |         43 |        38.3 |  1.12 |               no | What is memoization?
+ 165 |    3 |         62 |        71.0 |  0.87 |               no | What is the halting problem?
+ 168 |    3 |          4 |         6.0 |  0.67 |               no | What is the amortized time complexity of dynamic a
+ 170 |    3 |         45 |        30.7 |  1.47 |              YES | What is ACID in databases?
+ 171 |    3 |         36 |        30.7 |  1.17 |               no | What is a lambda function?
+ 174 |    3 |         59 |        50.0 |  1.18 |              YES | What is a closure in programming?
+ 175 |    3 |         56 |        59.7 |  0.94 |               no | What is tail recursion?
+ 176 |    3 |          8 |         8.0 |  1.00 |               no | What is the time complexity of counting sort?
+ 177 |    3 |         36 |        33.7 |  1.07 |               no | What is a memory leak?
+ 179 |    3 |         40 |        48.7 |  0.82 |               no | What is sharding in databases?
+ 182 |    3 |         43 |        37.3 |  1.15 |               no | What is the purpose of a message queue?
+ 188 |    3 |         40 |        45.0 |  0.89 |               no | What is virtual memory?
+ 189 |    3 |         73 |        62.0 |  1.18 |               no | What is a page fault?
+ 192 |    3 |         33 |        32.3 |  1.02 |               no | What is Kruskal's algorithm used for?
+ 193 |    3 |         73 |        66.0 |  1.11 |               no | What is the difference between SQL and NoSQL?
+ 196 |    3 |         31 |        25.7 |  1.21 |              YES | What does the S in SOLID stand for?
+ 199 |    3 |         68 |        56.3 |  1.21 |               no | What is a promise in JavaScript?
+ 200 |    3 |          4 |         6.0 |  0.67 |               no | What is the time complexity of finding an element 
+ 201 |    3 |         74 |        55.0 |  1.35 |              YES | What is an AVL tree?
+ 204 |    3 |         59 |        60.3 |  0.98 |               no | What is the Church-Turing thesis?
+ 240 |    3 |         67 |        76.3 |  0.88 |               no | What is method overloading?
+ 245 |    3 |         62 |        75.7 |  0.82 |               no | What is a doubly linked list?
+ 246 |    3 |         51 |        48.0 |  1.06 |               no | What is a priority queue?
+ 248 |    3 |         29 |        41.3 |  0.70 |               no | What is the purpose of GROUP BY in SQL?
+ 249 |    3 |         50 |        31.0 |  1.61 |              YES | What is a stored procedure?
+ 250 |    3 |         52 |        59.3 |  0.88 |               no | What is the purpose of a trigger in databases?
+ 256 |    3 |         51 |        41.0 |  1.24 |              YES | What is the purpose of Docker?
+ 260 |    3 |         46 |        45.7 |  1.01 |               no | What is type casting?
+ 261 |    3 |         52 |        52.7 |  0.99 |               no | What is a callback function?
+ 268 |    3 |         31 |        38.0 |  0.82 |               no | What is AJAX?
+ 269 |    3 |         38 |        42.7 |  0.89 |               no | What is a webhook?
+ 272 |    3 |         51 |        56.3 |  0.91 |               no | What is the Liskov Substitution Principle?
+ 277 |    3 |          6 |         6.7 |  0.90 |               no | What is the time complexity of matrix multiplicati
+ 278 |    3 |         33 |        37.7 |  0.88 |               no | What is a segment tree used for?
+ 279 |    3 |         70 |        58.0 |  1.21 |               no | What is the Bellman-Ford algorithm used for?
+ 284 |    3 |         10 |         4.7 |  2.14 |              YES | What is the time complexity of Prim's algorithm us
+ 285 |    3 |         55 |        48.0 |  1.15 |              YES | What is a skip list?
+ 296 |    3 |         37 |         8.0 |  4.62 |              YES | What is the time complexity of radix sort?
+ 335 |    3 |         52 |        51.0 |  1.02 |              YES | What is a deadlock prevention technique?
+ 336 |    3 |         66 |        61.7 |  1.07 |               no | What is the difference between an inner join and o
+ 337 |    3 |         69 |        76.7 |  0.90 |               no | What is a LEFT JOIN?
+ 340 |    3 |         53 |        53.0 |  1.00 |               no | What is a circular linked list?
+ 341 |    3 |         42 |        51.7 |  0.81 |               no | What is the main advantage of NoSQL databases?
+ 345 |    3 |         49 |        47.7 |  1.03 |               no | What is WebSocket?
+ 346 |    3 |         25 |        32.3 |  0.77 |               no | What is GraphQL?
+ 348 |    3 |         34 |        36.0 |  0.94 |               no | What is Kubernetes?
+ 349 |    3 |         44 |        42.7 |  1.03 |               no | What is CI/CD?
+ 352 |    3 |          6 |         6.7 |  0.90 |               no | What is the time complexity of the Floyd-Warshall 
+ 356 |    3 |         34 |        48.3 |  0.70 |               no | What is a Turing machine?
+ 360 |    3 |         10 |         7.3 |  1.36 |               no | What is the time complexity of Strassen's matrix m
+ 392 |    3 |         59 |        70.0 |  0.84 |               no | What is a closure in JavaScript?
+ 395 |    3 |         38 |        33.3 |  1.14 |               no | What is a promise chain?
+ 396 |    3 |         59 |        47.7 |  1.24 |              YES | What is async/await?
+ 400 |    3 |          6 |         7.3 |  0.82 |               no | What is the time complexity of bubble sort?
+ 401 |    3 |          6 |         6.0 |  1.00 |               no | What is the time complexity of insertion sort?
+ 402 |    3 |          4 |         6.0 |  0.67 |               no | What is the best case time complexity of bubble so
+ 404 |    3 |         57 |        55.7 |  1.02 |               no | What is an adjacency matrix?
+ 412 |    3 |         66 |        36.3 |  1.82 |              YES | What is the Decorator design pattern?
+ 413 |    3 |         61 |        58.7 |  1.04 |               no | What is the Strategy design pattern?
+ 414 |    3 |         35 |        45.0 |  0.78 |               no | What is the Command design pattern?
+ 415 |    3 |         38 |         6.7 |  5.70 |              YES | What is the time complexity of finding the median 
+ 416 |    3 |         66 |        53.0 |  1.25 |              YES | What is a left-leaning red-black tree?
+ 417 |    3 |         91 |        48.0 |  1.90 |              YES | What is the difference between thread safety and r
+ 420 |    3 |         30 |        43.3 |  0.69 |               no | What is the purpose of a compiler's lexical analyz
+ 421 |    3 |         32 |        53.7 |  0.60 |               no | What is the purpose of a compiler's parser?
+ 423 |    3 |         75 |        76.3 |  0.98 |               no | What is the dining philosophers problem?
+ 426 |    3 |         14 |         6.7 |  2.10 |              YES | What is the time complexity of the Sieve of Eratos
+ 427 |    3 |         66 |        30.0 |  2.20 |              YES | What is the difference between greedy and dynamic 
+ 452 |    3 |         55 |        50.3 |  1.09 |              YES | What is the Adapter design pattern?
+ 454 |    3 |         66 |        77.0 |  0.86 |               no | What is the Builder design pattern?
+ 455 |    3 |         36 |         6.0 |  6.00 |              YES | What is the time complexity of counting inversions
+ 457 |    3 |         48 |        54.0 |  0.89 |               no | What is the purpose of a write barrier in garbage 
+ 458 |    3 |         28 |        45.7 |  0.61 |               no | What is the epoch in Unix time?
+ 459 |    3 |         71 |        39.0 |  1.82 |               no | What is a zero-copy operation?
+ 462 |    3 |         67 |        67.7 |  0.99 |               no | What is backpressure in systems design?
+ 469 |    3 |         73 |        50.0 |  1.46 |               no | What is branch prediction?
+ 471 |    3 |         53 |        51.3 |  1.03 |               no | What is the halting problem's significance?
+ 482 |    3 |         86 |        54.3 |  1.58 |              YES | What is the difference between a process scheduler
+ 483 |    3 |         41 |        31.3 |  1.31 |               no | What is a heap in memory management?
+ 492 |    3 |         63 |        57.0 |  1.11 |              YES | What is the Visitor design pattern?
+ 493 |    3 |         58 |        56.0 |  1.04 |               no | What is the Flyweight design pattern?
+ 494 |    3 |         42 |        50.0 |  0.84 |               no | What is the Chain of Responsibility pattern?
+ 496 |    3 |         75 |        52.3 |  1.43 |              YES | What is the difference between latency and through
+ 497 |    3 |         48 |        46.0 |  1.04 |               no | What is a kernel in operating systems?
+ 498 |    3 |         67 |        52.7 |  1.27 |              YES | What is the difference between user space and kern
+ 501 |    3 |         69 |        79.7 |  0.87 |               no | What is a system call?
+
+SUMMARY D3: Longest is correct = 34/123 (27.6%) | >1.4x ratio = 19/123
+

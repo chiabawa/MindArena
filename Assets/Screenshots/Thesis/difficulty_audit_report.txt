@@ -1,0 +1,1524 @@
+QUESTION DIFFICULTY AUDIT REPORT
+================================================================================
+
+Q  0 | D1->D1 | general literacy          | What does CPU stand for?
+      Correct: Central Processing Unit
+
+Q  1 | D1->D1 | general literacy          | What does USB stand for?
+      Correct: Universal Serial Bus
+
+Q  2 | D1->D1 | general literacy          | What does RAM stand for?
+      Correct: Random Access Memory
+
+Q  3 | D1->D2 | intro CS                  | What does HTML stand for?
+      Correct: Hyper Text Markup Language
+
+Q  4 | D1->D1 | general literacy          | What does URL stand for?
+      Correct: Uniform Resource Locator
+
+Q  5 | D1->D1 | general literacy          | What does PDF stand for?
+      Correct: Portable Document Format
+
+Q  6 | D1->D1 | general literacy          | What does GPS stand for?
+      Correct: Global Positioning System
+
+Q  7 | D1->D1 | general literacy          | What does WiFi stand for?
+      Correct: Wireless Fidelity
+
+Q  8 | D1->D2 | intro CS (tech acronyms)  | What does LAN stand for?
+      Correct: Local Area Network
+
+Q  9 | D1->D1 | general literacy          | What does SSD stand for?
+      Correct: Solid State Drive
+
+Q 10 | D1->D1 | general literacy          | Which company created the iPhone?
+      Correct: Apple
+
+Q 11 | D1->D1 | general literacy          | What is the most popular search engine?
+      Correct: Google
+
+Q 12 | D1->D1 | general literacy (default) | What does the 'www' stand for in a web address?
+      Correct: World Wide Web
+
+Q 13 | D1->D1 | general literacy (default) | Which key is used to capitalize letters?
+      Correct: Shift
+
+Q 14 | D1->D1 | general literacy          | What does 'Ctrl+C' do on most computers?
+      Correct: Copy
+
+Q 15 | D1->D1 | general literacy          | What does 'Ctrl+V' do on most computers?
+      Correct: Paste
+
+Q 16 | D1->D1 | general literacy          | What is the brain of a computer?
+      Correct: CPU
+
+Q 17 | D1->D1 | general literacy (default) | What type of device is a mouse?
+      Correct: Input device
+
+Q 18 | D1->D1 | general literacy (default) | What type of device is a printer?
+      Correct: Output device
+
+Q 19 | D1->D2 | intro CS (OS basics)      | What does OS stand for?
+      Correct: Operating System
+
+Q 20 | D1->D2 | intro CS (OS basics)      | Which of these is an operating system?
+      Correct: Windows
+
+Q 21 | D1->D1 | general literacy          | Which of these is a web browser?
+      Correct: Chrome
+
+Q 22 | D1->D1 | general literacy          | What does GPU stand for?
+      Correct: Graphics Processing Unit
+
+Q 23 | D1->D1 | general literacy          | What does IoT stand for?
+      Correct: Internet of Things
+
+Q 24 | D1->D1 | general literacy (default) | What is the most common file extension for images?
+      Correct: .jpg
+
+Q 25 | D1->D1 | general literacy (default) | Which symbol is used in email addresses?
+      Correct: @
+
+Q 26 | D1->D1 | general literacy          | What does AI stand for?
+      Correct: Artificial Intelligence
+
+Q 27 | D1->D1 | general literacy (default) | How many bits are in a byte?
+      Correct: 8
+
+Q 28 | D1->D2 | intro CS (security tools) | What does VPN stand for?
+      Correct: Virtual Private Network
+
+Q 29 | D1->D2 | intro CS (OS basics)      | Which company developed Windows?
+      Correct: Microsoft
+
+Q 30 | D1->D2 | intro CS (tech history)   | Which company developed Android?
+      Correct: Google
+
+Q 31 | D1->D1 | general literacy          | What is the shortcut to undo an action?
+      Correct: Ctrl+Z
+
+Q 32 | D1->D2 | intro CS                  | What does HTTP stand for?
+      Correct: HyperText Transfer Protocol
+
+Q 33 | D1->D2 | intro CS (security tools) | What is a firewall used for?
+      Correct: Network security
+
+Q 34 | D1->D2 | intro CS                  | Which language is used to style web pages?
+      Correct: CSS
+
+Q 35 | D1->D2 | intro CS                  | What does CSS stand for?
+      Correct: Cascading Style Sheets
+
+Q 36 | D1->D1 | general literacy (default) | Which device stores data permanently?
+      Correct: Hard Drive
+
+Q 37 | D1->D1 | general literacy          | What is cloud computing?
+      Correct: Using remote servers over the internet
+
+Q 38 | D1->D1 | general literacy          | What does FAQ stand for?
+      Correct: Frequently Asked Questions
+
+Q 39 | D1->D2 | intro CS (programming languages) | Which of these is NOT a programming language?
+      Correct: Photoshop
+
+Q 40 | D1->D2 | intro CS (number systems) | What is the binary number system based on?
+      Correct: 0 and 1
+
+Q 41 | D1->D2 | intro CS (tech acronyms)  | What does BIOS stand for?
+      Correct: Basic Input Output System
+
+Q 42 | D1->D1 | general literacy          | What is phishing?
+      Correct: A cyber attack using fake emails
+
+Q 43 | D1->D1 | general literacy (default) | Which storage has the largest capacity typically?
+      Correct: Hard Drive
+
+Q 44 | D1->D1 | general literacy          | What does HDMI stand for?
+      Correct: High Definition Multimedia Interface
+
+Q 45 | D1->D1 | general literacy          | What does ISP stand for?
+      Correct: Internet Service Provider
+
+Q 46 | D1->D2 | intro CS (networking basics) | What is the function of a router?
+      Correct: Direct network traffic
+
+Q 47 | D1->D1 | general literacy          | Which of these is a social media platform?
+      Correct: Instagram
+
+Q 48 | D1->D1 | general literacy (default) | What does the Delete key do?
+      Correct: Removes characters after the cursor
+
+Q 49 | D1->D2 | intro CS (security threats) | What is the purpose of antivirus software?
+      Correct: Protect against malware
+
+Q 50 | D1->D1 | general literacy (default) | Which cable type is commonly used for internet?
+      Correct: Ethernet
+
+Q 51 | D1->D1 | general literacy          | What does Bluetooth enable?
+      Correct: Short-range wireless communication
+
+Q 52 | D1->D1 | general literacy (default) | What is the main purpose of an email?
+      Correct: Sending electronic messages
+
+Q 53 | D1->D1 | general literacy (default) | Which file extension is for video files?
+      Correct: .mp4
+
+Q 54 | D1->D1 | general literacy          | What does 'download' mean?
+      Correct: Transfer data from internet to device
+
+Q 55 | D1->D3 | advanced CS               | What is a cursor?
+      Correct: A pointer on the screen
+
+Q 56 | D1->D1 | general literacy          | Which key combination selects all text?
+      Correct: Ctrl+A
+
+Q 57 | D1->D1 | general literacy          | What does ROM stand for?
+      Correct: Read Only Memory
+
+Q 58 | D1->D1 | general literacy          | What is a megabyte?
+      Correct: Approximately 1 million bytes
+
+Q 59 | D1->D2 | intro CS (tech history)   | Which company created Java?
+      Correct: Sun Microsystems
+
+Q 60 | D1->D2 | intro CS (networking basics) | What does DNS stand for?
+      Correct: Domain Name System
+
+Q 61 | D1->D2 | intro CS (networking basics) | What does IP stand for in networking?
+      Correct: Internet Protocol
+
+Q 62 | D1->D2 | intro CS (basic database) | What does SQL stand for?
+      Correct: Structured Query Language
+
+Q 63 | D1->D2 | intro CS (tech acronyms)  | What does API stand for?
+      Correct: Application Programming Interface
+
+Q 64 | D1->D2 | intro CS (tech acronyms)  | What does OOP stand for?
+      Correct: Object Oriented Programming
+
+Q 65 | D1->D1 | general literacy          | What is a pixel?
+      Correct: Smallest unit of a digital image
+
+Q 66 | D1->D2 | intro CS (software licensing) | What does 'open source' mean?
+      Correct: Source code is publicly available
+
+Q 67 | D1->D1 | general literacy (default) | Who is known as the father of computers?
+      Correct: Charles Babbage
+
+Q 68 | D1->D2 | intro CS                  | What does SMTP stand for?
+      Correct: Simple Mail Transfer Protocol
+
+Q 69 | D1->D2 | intro CS (hardware concepts) | What is the main function of RAM?
+      Correct: Temporary data storage for active processes
+
+Q 70 | D2->D3 | advanced CS               | Which data structure uses FIFO ordering?
+      Correct: Queue
+
+Q 71 | D2->D3 | advanced CS               | Which data structure uses LIFO ordering?
+      Correct: Stack
+
+Q 72 | D2->D2 | intro CS (number systems) | What is the time complexity of binary search?
+      Correct: O(log n)
+
+Q 73 | D2->D3 | advanced CS               | Which sorting algorithm has the best average time compl
+      Correct: Merge Sort
+
+Q 74 | D2->D3 | advanced CS               | What is the worst-case time complexity of Quick Sort?
+      Correct: O(n^2)
+
+Q 75 | D2->D2 | intro CS (basic security) | Which protocol is used for secure web browsing?
+      Correct: HTTPS
+
+Q 76 | D2->D2 | intro CS                  | Which language is primarily used for iOS development?
+      Correct: Swift
+
+Q 77 | D2->D2 | intro CS (basic database) | What is a primary key in a database?
+      Correct: A unique identifier for each record
+
+Q 78 | D2->D1 | general literacy (default) | What is the maximum value of a byte?
+      Correct: 255
+
+Q 79 | D2->D2 | intro CS (basic security) | What does HTTPS add over HTTP?
+      Correct: Encryption via SSL/TLS
+
+Q 80 | D2->D2 | intro CS (basic database) | What is a foreign key in a database?
+      Correct: A field that references a primary key in another table
+
+Q 81 | D2->D3 | advanced CS               | What is recursion?
+      Correct: A function that calls itself
+
+Q 82 | D2->D2 | intro CS (dev tools)      | What is the purpose of a compiler?
+      Correct: Translate source code to machine code
+
+Q 83 | D2->D2 | intro CS                  | What is the difference between == and === in JavaScript
+      Correct: === checks type and value, == only checks value
+
+Q 84 | D2->D1 | general literacy          | What does DRY stand for in programming?
+      Correct: Don't Repeat Yourself
+
+Q 85 | D2->D2 | intro CS                  | What is an array?
+      Correct: A collection of elements stored at contiguous memory locations
+
+Q 86 | D2->D3 | advanced CS               | What is a linked list?
+      Correct: A data structure where elements point to the next element
+
+Q 87 | D2->D2 | intro CS (tech acronyms)  | What is encapsulation in OOP?
+      Correct: Bundling data and methods that operate on that data
+
+Q 88 | D2->D2 | intro CS (basic OOP)      | What is inheritance in OOP?
+      Correct: A class acquiring properties of another class
+
+Q 89 | D2->D2 | intro CS (basic OOP)      | What is polymorphism in OOP?
+      Correct: Objects taking many forms
+
+Q 90 | D2->D2 | intro CS (basic OOP)      | What is a constructor?
+      Correct: A method called when an object is created
+
+Q 91 | D2->D3 | advanced CS               | What is the purpose of an index in a database?
+      Correct: Speed up data retrieval
+
+Q 92 | D2->D3 | advanced CS               | What is normalization in databases?
+      Correct: Organizing data to reduce redundancy
+
+Q 93 | D2->D2 | intro CS (data types)     | What is a Boolean data type?
+      Correct: True or False
+
+Q 94 | D2->D2 | intro CS                  | What is a variable in programming?
+      Correct: A named storage location for data
+
+Q 95 | D2->D2 | intro CS (dev tools)      | What does IDE stand for?
+      Correct: Integrated Development Environment
+
+Q 96 | D2->D2 | intro CS (version control) | What is version control?
+      Correct: Tracking changes to code over time
+
+Q 97 | D2->D2 | intro CS (version control) | What is Git?
+      Correct: A distributed version control system
+
+Q 98 | D2->D2 | intro CS                  | What is a function in programming?
+      Correct: A reusable block of code that performs a task
+
+Q 99 | D2->D2 | intro CS                  | What is the purpose of a loop?
+      Correct: Repeat a block of code multiple times
+
+Q100 | D2->D2 | intro CS (networking basics) | What is an IP address?
+      Correct: A unique number identifying a device on a network
+
+Q101 | D2->D3 | advanced CS               | What is the difference between TCP and UDP?
+      Correct: TCP is reliable and ordered, UDP is faster but unreliable
+
+Q102 | D2->D3 | advanced CS               | What is a hash table?
+      Correct: A data structure that maps keys to values
+
+Q103 | D2->D3 | advanced CS               | What is the time complexity of accessing an array eleme
+      Correct: O(1)
+
+Q104 | D2->D3 | advanced CS               | What is a stack overflow?
+      Correct: When the call stack exceeds its limit
+
+Q105 | D2->D2 | intro CS                  | What is the difference between a class and an object?
+      Correct: A class is a blueprint, an object is an instance
+
+Q106 | D2->D2 | intro CS                  | What does JSON stand for?
+      Correct: JavaScript Object Notation
+
+Q107 | D2->D2 | intro CS                  | What is an algorithm?
+      Correct: A step-by-step procedure to solve a problem
+
+Q108 | D2->D2 | intro CS (number systems) | What is a binary tree?
+      Correct: A tree where each node has at most two children
+
+Q109 | D2->D2 | intro CS (web storage)    | What is the purpose of a cache?
+      Correct: Store frequently accessed data for faster retrieval
+
+Q110 | D2->D3 | advanced CS               | What is a thread in computing?
+      Correct: The smallest unit of CPU execution
+
+Q111 | D2->D2 | intro CS (tech acronyms)  | What is an interface in OOP?
+      Correct: A contract that defines methods a class must implement
+
+Q112 | D2->D1 | general literacy          | What does CRUD stand for?
+      Correct: Create, Read, Update, Delete
+
+Q113 | D2->D1 | general literacy (default) | What is the purpose of middleware?
+      Correct: Software that connects different applications
+
+Q114 | D2->D2 | intro CS (tech acronyms)  | What is a RESTful API?
+      Correct: An API that follows REST architectural principles
+
+Q115 | D2->D2 | intro CS (basic database) | What is a NULL value in a database?
+      Correct: The absence of a value
+
+Q116 | D2->D2 | intro CS (networking basics) | What is a subnet mask?
+      Correct: A number that separates network and host portions of an IP
+
+Q117 | D2->D3 | advanced CS               | What is the OSI model?
+      Correct: A 7-layer networking framework
+
+Q118 | D2->D3 | advanced CS               | How many layers does the OSI model have?
+      Correct: 7
+
+Q119 | D2->D2 | intro CS (web development) | What is the difference between GET and POST in HTTP?
+      Correct: GET retrieves data, POST sends data
+
+Q120 | D2->D2 | intro CS (web storage)    | What is a cookie in web browsing?
+      Correct: Small data stored by websites on your browser
+
+Q121 | D2->D2 | intro CS (web development) | What is the purpose of CSS Flexbox?
+      Correct: Creating flexible responsive layouts
+
+Q122 | D2->D2 | intro CS                  | What is a framework in software development?
+      Correct: A pre-built structure that provides common functionality
+
+Q123 | D2->D2 | intro CS (software engineering) | What is agile development?
+      Correct: An iterative approach to software development
+
+Q124 | D2->D3 | advanced CS               | What is the difference between stack and heap memory?
+      Correct: Stack is for local variables, heap for dynamic allocation
+
+Q125 | D2->D3 | advanced CS               | What is Big O notation used for?
+      Correct: Describing algorithm performance
+
+Q126 | D2->D2 | intro CS (programming languages) | What is a syntax error?
+      Correct: A violation of the programming language rules
+
+Q127 | D2->D2 | intro CS (dev tools)      | What is the difference between a compiler and an interp
+      Correct: A compiler translates all at once, interpreter line by line
+
+Q128 | D2->D1 | general literacy (default) | What is a virtual machine?
+      Correct: Software that emulates a computer system
+
+Q129 | D2->D1 | general literacy (default) | What is a container in software?
+      Correct: A lightweight isolated environment for running applications
+
+Q130 | D2->D3 | advanced CS               | What does MVC stand for?
+      Correct: Model-View-Controller
+
+Q131 | D2->D2 | intro CS (web development) | What is responsive design?
+      Correct: Web design that adapts to different screen sizes
+
+Q132 | D2->D2 | intro CS (basic database) | What is a relational database?
+      Correct: A database that stores data in tables with relationships
+
+Q133 | D2->D3 | advanced CS               | What is the purpose of a JOIN in SQL?
+      Correct: Combine rows from two or more tables
+
+Q134 | D2->D2 | intro CS (default)        | What is an event listener in programming?
+      Correct: Code that waits for and responds to events
+
+Q135 | D2->D1 | general literacy (default) | What is machine learning?
+      Correct: A subset of AI where systems learn from data
+
+Q136 | D2->D1 | general literacy (default) | What is the purpose of a CDN?
+      Correct: Distribute content to servers closer to users
+
+Q137 | D2->D2 | intro CS (cloud concepts) | What does SaaS stand for?
+      Correct: Software as a Service
+
+Q138 | D2->D1 | general literacy (default) | What is pair programming?
+      Correct: Two developers working together at one workstation
+
+Q139 | D2->D1 | general literacy (default) | What is unit testing?
+      Correct: Testing individual components of software
+
+Q140 | D2->D3 | advanced CS               | What is a design pattern?
+      Correct: A reusable solution to a common software problem
+
+Q141 | D2->D1 | general literacy (default) | What is the Waterfall model?
+      Correct: A linear sequential software development approach
+
+Q142 | D3->D3 | advanced CS               | What is a deadlock in operating systems?
+      Correct: Two processes waiting for each other indefinitely
+
+Q143 | D3->D3 | advanced CS               | What is the space complexity of a hash table?
+      Correct: O(n)
+
+Q144 | D3->D2 | intro CS (programming languages) | Which of these is NOT a programming paradigm?
+      Correct: Structural
+
+Q145 | D3->D3 | advanced CS               | What is the time complexity of inserting into a balance
+      Correct: O(log n)
+
+Q146 | D3->D3 | advanced CS               | What is a mutex?
+      Correct: A synchronization primitive for mutual exclusion
+
+Q147 | D3->D3 | advanced CS               | What is a semaphore?
+      Correct: A signaling mechanism for controlling access to shared resources
+
+Q148 | D3->D3 | advanced CS               | What is the difference between process and thread?
+      Correct: A process has its own memory space, threads share memory
+
+Q149 | D3->D3 | advanced CS               | What is dynamic programming?
+      Correct: Solving problems by breaking them into overlapping subproblems
+
+Q150 | D3->D3 | advanced CS               | What is the time complexity of Dijkstra's algorithm?
+      Correct: O((V+E) log V)
+
+Q151 | D3->D3 | advanced CS               | What is a B-tree used for?
+      Correct: Efficient storage and retrieval in databases and file systems
+
+Q152 | D3->D1 | general literacy (default) | What is the CAP theorem?
+      Correct: A distributed system can only guarantee 2 of: Consistency, Availa
+
+Q153 | D3->D3 | advanced CS               | What is a race condition?
+      Correct: When two threads access shared data simultaneously causing unexpe
+
+Q154 | D3->D2 | intro CS (basic database) | What is referential integrity in databases?
+      Correct: Ensuring foreign key values match existing primary keys
+
+Q155 | D3->D3 | advanced CS               | What is the Singleton design pattern?
+      Correct: Ensures a class has only one instance
+
+Q156 | D3->D3 | advanced CS               | What is the Observer design pattern?
+      Correct: Objects subscribe to events from another object
+
+Q157 | D3->D3 | advanced CS               | What is the Factory design pattern?
+      Correct: Creates objects without specifying the exact class
+
+Q158 | D3->D2 | intro CS                  | What is a graph traversal algorithm?
+      Correct: An algorithm that visits all nodes in a graph systematically
+
+Q159 | D3->D3 | advanced CS               | What is the difference between BFS and DFS?
+      Correct: BFS explores level by level, DFS goes deep first
+
+Q160 | D3->D3 | advanced CS               | What data structure does BFS use?
+      Correct: Queue
+
+Q161 | D3->D3 | advanced CS               | What data structure does DFS use?
+      Correct: Stack
+
+Q162 | D3->D2 | intro CS (number systems) | What is a heap data structure?
+      Correct: A complete binary tree satisfying the heap property
+
+Q163 | D3->D3 | advanced CS               | What is the time complexity of heap sort?
+      Correct: O(n log n)
+
+Q164 | D3->D3 | advanced CS               | What is memoization?
+      Correct: Caching results of expensive function calls
+
+Q165 | D3->D3 | advanced CS               | What is the halting problem?
+      Correct: It is undecidable whether a program will finish or run forever
+
+Q166 | D3->D1 | general literacy (default) | What is NP-completeness?
+      Correct: Problems verifiable in polynomial time but not known to be solvab
+
+Q167 | D3->D2 | intro CS (number systems) | What is a red-black tree?
+      Correct: A self-balancing binary search tree
+
+Q168 | D3->D3 | advanced CS               | What is the amortized time complexity of dynamic array 
+      Correct: O(1)
+
+Q169 | D3->D2 | intro CS (data types)     | What is a trie data structure used for?
+      Correct: Efficient string searching and prefix matching
+
+Q170 | D3->D3 | advanced CS               | What is ACID in databases?
+      Correct: Atomicity, Consistency, Isolation, Durability
+
+Q171 | D3->D3 | advanced CS               | What is a lambda function?
+      Correct: An anonymous function defined inline
+
+Q172 | D3->D1 | general literacy (default) | What is garbage collection?
+      Correct: Automatic memory management by reclaiming unused objects
+
+Q173 | D3->D1 | general literacy (default) | What is the difference between strong and weak typing?
+      Correct: Strong typing enforces type rules strictly, weak allows implicit 
+
+Q174 | D3->D3 | advanced CS               | What is a closure in programming?
+      Correct: A function that captures variables from its enclosing scope
+
+Q175 | D3->D3 | advanced CS               | What is tail recursion?
+      Correct: Recursion where the recursive call is the last operation
+
+Q176 | D3->D3 | advanced CS               | What is the time complexity of counting sort?
+      Correct: O(n + k)
+
+Q177 | D3->D3 | advanced CS               | What is a memory leak?
+      Correct: When allocated memory is never freed
+
+Q178 | D3->D1 | general literacy (default) | What is the purpose of a load balancer?
+      Correct: Distribute incoming traffic across multiple servers
+
+Q179 | D3->D3 | advanced CS               | What is sharding in databases?
+      Correct: Splitting data across multiple databases
+
+Q180 | D3->D1 | general literacy (default) | What is a microservices architecture?
+      Correct: Building an app as a collection of small independent services
+
+Q181 | D3->D1 | general literacy (default) | What is eventual consistency?
+      Correct: All replicas will converge to the same value given enough time
+
+Q182 | D3->D3 | advanced CS               | What is the purpose of a message queue?
+      Correct: Asynchronous communication between services
+
+Q183 | D3->D1 | general literacy (default) | What is a bloom filter?
+      Correct: A probabilistic data structure for set membership testing
+
+Q184 | D3->D1 | general literacy (default) | What is the Master Theorem used for?
+      Correct: Solving divide-and-conquer recurrence relations
+
+Q185 | D3->D1 | general literacy (default) | What is a topological sort?
+      Correct: Linear ordering of vertices in a DAG
+
+Q186 | D3->D1 | general literacy (default) | What is the difference between concurrency and parallel
+      Correct: Concurrency is managing multiple tasks, parallelism is executing 
+
+Q187 | D3->D2 | intro CS (networking basics) | What is a context switch?
+      Correct: Saving and loading process state when switching between processes
+
+Q188 | D3->D3 | advanced CS               | What is virtual memory?
+      Correct: Using disk space to extend available RAM
+
+Q189 | D3->D3 | advanced CS               | What is a page fault?
+      Correct: When accessed data is not in physical memory and must be loaded f
+
+Q190 | D3->D1 | general literacy (default) | What is the Traveling Salesman Problem?
+      Correct: Finding the shortest route visiting all cities exactly once
+
+Q191 | D3->D1 | general literacy (default) | What is a spanning tree?
+      Correct: A subgraph that connects all vertices with minimum edges
+
+Q192 | D3->D3 | advanced CS               | What is Kruskal's algorithm used for?
+      Correct: Finding the minimum spanning tree
+
+Q193 | D3->D3 | advanced CS               | What is the difference between SQL and NoSQL?
+      Correct: SQL uses structured tables, NoSQL uses flexible document/key-valu
+
+Q194 | D3->D2 | intro CS                  | What is a dependency injection?
+      Correct: Providing dependencies to a class from outside rather than creati
+
+Q195 | D3->D2 | intro CS (tech acronyms)  | What is the SOLID principle in OOP?
+      Correct: Five design principles for maintainable software
+
+Q196 | D3->D3 | advanced CS               | What does the S in SOLID stand for?
+      Correct: Single Responsibility Principle
+
+Q197 | D3->D2 | intro CS (dev tools)      | What is a compiler optimization?
+      Correct: Transforming code to improve performance without changing behavio
+
+Q198 | D3->D2 | intro CS                  | What is the difference between static and dynamic typin
+      Correct: Static checks types at compile time, dynamic at runtime
+
+Q199 | D3->D3 | advanced CS               | What is a promise in JavaScript?
+      Correct: An object representing the eventual completion of an async operat
+
+Q200 | D3->D3 | advanced CS               | What is the time complexity of finding an element in an
+      Correct: O(n)
+
+Q201 | D3->D3 | advanced CS               | What is an AVL tree?
+      Correct: A self-balancing BST where height difference between subtrees is 
+
+Q202 | D3->D2 | intro CS (dev tools)      | What is the purpose of a symbol table in a compiler?
+      Correct: Store information about identifiers in the source code
+
+Q203 | D3->D1 | general literacy (default) | What is a finite automaton?
+      Correct: A mathematical model of computation with finite states
+
+Q204 | D3->D3 | advanced CS               | What is the Church-Turing thesis?
+      Correct: Any computable function can be computed by a Turing machine
+
+Q205 | D3->D2 | intro CS                  | What is a convex hull algorithm?
+      Correct: Finds the smallest convex polygon enclosing all points
+
+Q206 | D1->D1 | general literacy          | What does LED stand for?
+      Correct: Light Emitting Diode
+
+Q207 | D1->D1 | general literacy (default) | What is a motherboard?
+      Correct: The main circuit board of a computer
+
+Q208 | D1->D1 | general literacy          | What does GHz measure in a CPU?
+      Correct: Clock speed
+
+Q209 | D1->D1 | general literacy (default) | What is a screenshot?
+      Correct: An image of what is on your screen
+
+Q210 | D1->D1 | general literacy          | What is spam in email?
+      Correct: Unwanted bulk messages
+
+Q211 | D1->D1 | general literacy          | What does Ctrl+F do?
+      Correct: Find text
+
+Q212 | D1->D1 | general literacy          | What is a hashtag used for on social media?
+      Correct: Categorizing content
+
+Q213 | D1->D1 | general literacy (default) | What does 4G and 5G refer to?
+      Correct: Generations of mobile network technology
+
+Q214 | D1->D1 | general literacy          | What is a touchscreen?
+      Correct: A display that responds to touch input
+
+Q215 | D1->D2 | intro CS (default)        | What is a QR code?
+      Correct: A scannable barcode that stores data
+
+Q216 | D1->D1 | general literacy          | What does 'backup' mean?
+      Correct: Making a copy of data for safety
+
+Q217 | D1->D1 | general literacy          | What is an emoji?
+      Correct: A small digital icon used in messaging
+
+Q218 | D1->D1 | general literacy          | What is streaming?
+      Correct: Playing media in real time over the internet
+
+Q219 | D1->D1 | general literacy          | What does 'upload' mean?
+      Correct: Transfer data from device to internet
+
+Q220 | D1->D1 | general literacy (default) | What is a webcam?
+      Correct: A camera built into or connected to a computer
+
+Q221 | D1->D1 | general literacy          | What is a GIF?
+      Correct: An animated image format
+
+Q222 | D1->D1 | general literacy (default) | What does 'reboot' mean?
+      Correct: Restart a computer
+
+Q223 | D1->D1 | general literacy          | What is a tablet computer?
+      Correct: A portable touchscreen device
+
+Q224 | D1->D1 | general literacy          | What is two-factor authentication?
+      Correct: Using two methods to verify identity
+
+Q225 | D1->D1 | general literacy          | What is a podcast?
+      Correct: A digital audio program available for download
+
+Q226 | D1->D1 | general literacy          | What does NFC stand for?
+      Correct: Near Field Communication
+
+Q227 | D1->D1 | general literacy          | What is incognito mode in a browser?
+      Correct: Private browsing that does not save history
+
+Q228 | D1->D1 | general literacy (default) | What is an app?
+      Correct: A software application
+
+Q229 | D1->D2 | intro CS (networking basics) | What is a domain name?
+      Correct: The address of a website
+
+Q230 | D1->D1 | general literacy          | What does 'lag' mean in computing?
+      Correct: A delay or slow response time
+
+Q231 | D1->D1 | general literacy (default) | What is an avatar?
+      Correct: A digital representation of a user
+
+Q232 | D1->D1 | general literacy          | What does TB stand for in storage?
+      Correct: Terabyte
+
+Q233 | D1->D1 | general literacy          | What is e-commerce?
+      Correct: Buying and selling goods online
+
+Q234 | D1->D1 | general literacy          | What does AR stand for?
+      Correct: Augmented Reality
+
+Q235 | D1->D1 | general literacy          | What does VR stand for?
+      Correct: Virtual Reality
+
+Q236 | D2->D1 | general literacy (default) | What is a try-catch block used for?
+      Correct: Handling exceptions and errors
+
+Q237 | D2->D2 | intro CS (tech acronyms)  | What is the purpose of the 'this' keyword in OOP?
+      Correct: Refers to the current object instance
+
+Q238 | D2->D2 | intro CS (tech acronyms)  | What is abstraction in OOP?
+      Correct: Hiding complex details and showing only essential features
+
+Q239 | D2->D2 | intro CS (basic OOP)      | What is a static method?
+      Correct: A method that belongs to the class, not instances
+
+Q240 | D2->D3 | advanced CS               | What is method overloading?
+      Correct: Having multiple methods with the same name but different paramete
+
+Q241 | D2->D2 | intro CS                  | What is method overriding?
+      Correct: A subclass providing a specific implementation of a parent method
+
+Q242 | D2->D2 | intro CS (default)        | What is a package in programming?
+      Correct: A namespace that organizes related classes
+
+Q243 | D2->D1 | general literacy          | What does FIFO stand for?
+      Correct: First In First Out
+
+Q244 | D2->D1 | general literacy          | What does LIFO stand for?
+      Correct: Last In First Out
+
+Q245 | D2->D3 | advanced CS               | What is a doubly linked list?
+      Correct: A linked list where each node points to both next and previous
+
+Q246 | D2->D3 | advanced CS               | What is a priority queue?
+      Correct: A queue where elements are served based on priority
+
+Q247 | D2->D2 | intro CS (basic database) | What is the purpose of the WHERE clause in SQL?
+      Correct: Filter records based on conditions
+
+Q248 | D2->D3 | advanced CS               | What is the purpose of GROUP BY in SQL?
+      Correct: Group rows that share a value
+
+Q249 | D2->D3 | advanced CS               | What is a stored procedure?
+      Correct: Pre-compiled SQL statements stored in the database
+
+Q250 | D2->D3 | advanced CS               | What is the purpose of a trigger in databases?
+      Correct: Automatically execute code when certain events occur
+
+Q251 | D2->D2 | intro CS (basic OOP)      | What is polymorphism in simple terms?
+      Correct: One interface, multiple implementations
+
+Q252 | D2->D2 | intro CS (networking basics) | What is a DNS server?
+      Correct: A server that translates domain names to IP addresses
+
+Q253 | D2->D2 | intro CS                  | What port does HTTP use by default?
+      Correct: 80
+
+Q254 | D2->D2 | intro CS (basic security) | What port does HTTPS use by default?
+      Correct: 443
+
+Q255 | D2->D1 | general literacy (default) | What is a MAC address?
+      Correct: A unique hardware identifier for network interfaces
+
+Q256 | D2->D3 | advanced CS (devops)      | What is the purpose of Docker?
+      Correct: Containerize applications for consistent deployment
+
+Q257 | D2->D2 | intro CS (version control) | What is a pull request?
+      Correct: A request to merge code changes into a repository
+
+Q258 | D2->D2 | intro CS (default)        | What is continuous integration?
+      Correct: Automatically building and testing code changes frequently
+
+Q259 | D2->D2 | intro CS                  | What is a scope in programming?
+      Correct: The region where a variable is accessible
+
+Q260 | D2->D3 | advanced CS               | What is type casting?
+      Correct: Converting a variable from one type to another
+
+Q261 | D2->D3 | advanced CS               | What is a callback function?
+      Correct: A function passed as an argument to another function
+
+Q262 | D2->D2 | intro CS (data types)     | What is an enum?
+      Correct: A data type consisting of named constants
+
+Q263 | D2->D2 | intro CS                  | What is the difference between local and global variabl
+      Correct: Local is within a function, global is accessible everywhere
+
+Q264 | D2->D2 | intro CS                  | What is a runtime error?
+      Correct: An error that occurs during program execution
+
+Q265 | D2->D2 | intro CS (default)        | What is debugging?
+      Correct: Finding and fixing errors in code
+
+Q266 | D2->D2 | intro CS (default)        | What is a breakpoint?
+      Correct: A marker that pauses program execution for debugging
+
+Q267 | D2->D2 | intro CS                  | What is the DOM?
+      Correct: Document Object Model
+
+Q268 | D2->D3 | advanced CS               | What is AJAX?
+      Correct: Asynchronous JavaScript and XML
+
+Q269 | D2->D3 | advanced CS               | What is a webhook?
+      Correct: An HTTP callback triggered by an event
+
+Q270 | D2->D1 | general literacy (default) | What is OAuth?
+      Correct: An open standard for authorization
+
+Q271 | D2->D2 | intro CS (version control) | What is the purpose of a .gitignore file?
+      Correct: Specify files that Git should not track
+
+Q272 | D3->D3 | advanced CS               | What is the Liskov Substitution Principle?
+      Correct: Subtypes must be substitutable for their base types
+
+Q273 | D3->D1 | general literacy (default) | What is the Open/Closed Principle?
+      Correct: Software entities should be open for extension, closed for modifi
+
+Q274 | D3->D1 | general literacy (default) | What is the Interface Segregation Principle?
+      Correct: Clients should not depend on interfaces they do not use
+
+Q275 | D3->D1 | general literacy (default) | What is the Dependency Inversion Principle?
+      Correct: Depend on abstractions, not concretions
+
+Q276 | D3->D1 | general literacy (default) | What is a directed acyclic graph (DAG)?
+      Correct: A directed graph with no cycles
+
+Q277 | D3->D3 | advanced CS               | What is the time complexity of matrix multiplication?
+      Correct: O(n^3)
+
+Q278 | D3->D3 | advanced CS               | What is a segment tree used for?
+      Correct: Efficient range queries on arrays
+
+Q279 | D3->D3 | advanced CS               | What is the Bellman-Ford algorithm used for?
+      Correct: Finding shortest paths from a single source including negative we
+
+Q280 | D3->D2 | intro CS (basic security) | What is a hash collision?
+      Correct: When two different inputs produce the same hash output
+
+Q281 | D3->D1 | general literacy          | What is linear probing?
+      Correct: A collision resolution technique using sequential search
+
+Q282 | D3->D1 | general literacy (default) | What is the difference between preemptive and non-preem
+      Correct: Preemptive can interrupt running processes, non-preemptive cannot
+
+Q283 | D3->D1 | general literacy (default) | What is thrashing in operating systems?
+      Correct: Excessive page faults causing the system to spend more time swapp
+
+Q284 | D3->D3 | advanced CS               | What is the time complexity of Prim's algorithm?
+      Correct: O(E log V)
+
+Q285 | D3->D3 | advanced CS               | What is a skip list?
+      Correct: A probabilistic data structure allowing O(log n) search
+
+Q286 | D3->D2 | intro CS (basic database) | What is the purpose of a write-ahead log?
+      Correct: Ensure database durability by logging changes before applying the
+
+Q287 | D3->D2 | intro CS                  | What is a coroutine?
+      Correct: A function that can suspend and resume execution
+
+Q288 | D3->D1 | general literacy (default) | What is the Actor model in concurrency?
+      Correct: Concurrent computation using actors that communicate via messages
+
+Q289 | D3->D1 | general literacy (default) | What is CAS (Compare-And-Swap)?
+      Correct: An atomic operation for lock-free synchronization
+
+Q290 | D3->D1 | general literacy (default) | What is the Byzantine Generals Problem?
+      Correct: Achieving consensus in a distributed system with faulty nodes
+
+Q291 | D3->D2 | intro CS (basic security) | What is a Merkle tree?
+      Correct: A hash tree used to verify data integrity efficiently
+
+Q292 | D3->D1 | general literacy (default) | What is the difference between strong and eventual cons
+      Correct: Strong guarantees immediate consistency, eventual guarantees it o
+
+Q293 | D3->D1 | general literacy (default) | What is a monadic type in functional programming?
+      Correct: A type that wraps a value and provides a way to chain operations
+
+Q294 | D3->D1 | general literacy (default) | What is the purpose of a Bloom filter?
+      Correct: Probabilistic test for set membership with possible false positiv
+
+Q295 | D3->D1 | general literacy (default) | What is consistent hashing?
+      Correct: A hashing scheme where adding/removing nodes minimizes key remapp
+
+Q296 | D3->D3 | advanced CS               | What is the time complexity of radix sort?
+      Correct: O(nk) where k is the number of digits
+
+Q297 | D3->D1 | general literacy (default) | What is a copy-on-write optimization?
+      Correct: Sharing resources until a write occurs, then copying
+
+Q298 | D3->D2 | intro CS (dev practices)  | What is the difference between horizontal and vertical 
+      Correct: Horizontal adds more machines, vertical adds more power to existi
+
+Q299 | D3->D1 | general literacy (default) | What is a type system's soundness?
+      Correct: A sound type system guarantees no type errors at runtime
+
+Q300 | D3->D1 | general literacy (default) | What is Amdahl's Law?
+      Correct: The speedup from parallelism is limited by the sequential portion
+
+Q301 | D3->D1 | general literacy (default) | What is a functor in category theory / FP?
+      Correct: A type that can be mapped over
+
+Q302 | D1->D1 | general literacy (default) | What does 'www' stand for?
+      Correct: World Wide Web
+
+Q303 | D1->D1 | general literacy          | What is a search engine?
+      Correct: A tool that finds information on the internet
+
+Q304 | D1->D1 | general literacy (default) | What does 'CC' mean in email?
+      Correct: Carbon Copy
+
+Q305 | D1->D1 | general literacy (default) | What does 'BCC' mean in email?
+      Correct: Blind Carbon Copy
+
+Q306 | D1->D1 | general literacy          | What is a bookmark in a browser?
+      Correct: A saved link to a webpage
+
+Q307 | D1->D1 | general literacy          | What is a browser extension?
+      Correct: Software that adds features to a browser
+
+Q308 | D1->D1 | general literacy          | What does 'resolution' refer to in displays?
+      Correct: The number of pixels on a screen
+
+Q309 | D1->D1 | general literacy          | What is a file extension?
+      Correct: Letters after the dot in a filename indicating file type
+
+Q310 | D1->D1 | general literacy (default) | What does .exe stand for?
+      Correct: Executable
+
+Q311 | D1->D1 | general literacy          | What is a zip file?
+      Correct: A compressed archive containing one or more files
+
+Q312 | D1->D1 | general literacy (default) | What is multitasking on a computer?
+      Correct: Running multiple programs at the same time
+
+Q313 | D1->D1 | general literacy          | What is Ctrl+S used for?
+      Correct: Save
+
+Q314 | D1->D1 | general literacy          | What is Ctrl+P used for?
+      Correct: Print
+
+Q315 | D1->D1 | general literacy (default) | What is the Recycle Bin?
+      Correct: A place for deleted files before permanent removal
+
+Q316 | D1->D1 | general literacy          | What is the taskbar?
+      Correct: The bar at the bottom of the screen showing open programs
+
+Q317 | D1->D1 | general literacy (default) | What is drag and drop?
+      Correct: Moving items by clicking and holding then releasing
+
+Q318 | D1->D1 | general literacy (default) | What is a pop-up?
+      Correct: A window that appears suddenly on screen
+
+Q319 | D1->D1 | general literacy (default) | What is bandwidth?
+      Correct: The maximum rate of data transfer
+
+Q320 | D1->D2 | intro CS (networking basics) | What is a server?
+      Correct: A computer that provides services to other computers
+
+Q321 | D1->D2 | intro CS (cloud concepts) | What is the cloud?
+      Correct: Remote servers accessed over the internet for storage and computi
+
+Q322 | D1->D2 | intro CS (security threats) | What is malware?
+      Correct: Malicious software designed to harm computers
+
+Q323 | D1->D1 | general literacy (default) | What is encryption?
+      Correct: Converting data into a coded format for security
+
+Q324 | D1->D1 | general literacy          | What is a software update?
+      Correct: A newer version of software that fixes bugs or adds features
+
+Q325 | D1->D1 | general literacy (default) | What is the difference between hardware and software?
+      Correct: Hardware is physical, software is programs
+
+Q326 | D1->D1 | general literacy          | Who created Facebook?
+      Correct: Mark Zuckerberg
+
+Q327 | D1->D1 | general literacy (default) | Who co-founded Microsoft?
+      Correct: Bill Gates and Paul Allen
+
+Q328 | D1->D1 | general literacy (default) | What year was the World Wide Web invented?
+      Correct: 1989
+
+Q329 | D1->D1 | general literacy (default) | Who is considered the father of the World Wide Web?
+      Correct: Tim Berners-Lee
+
+Q330 | D1->D2 | intro CS                  | What is Python named after?
+      Correct: Monty Python (comedy group)
+
+Q331 | D1->D2 | intro CS (software engineering) | What does 'debug' mean?
+      Correct: Finding and removing errors from code
+
+Q332 | D2->D2 | intro CS                  | What is the difference between overloading and overridi
+      Correct: Overloading: same name different params. Overriding: subclass rep
+
+Q333 | D2->D2 | intro CS (data types)     | What is a generic type?
+      Correct: A type parameter that allows a class to work with any data type
+
+Q334 | D2->D2 | intro CS (default)        | What is the purpose of the finally block?
+      Correct: Code that executes regardless of whether an exception occurred
+
+Q335 | D2->D3 | advanced CS               | What is a deadlock prevention technique?
+      Correct: Ordering resource acquisition to avoid circular wait
+
+Q336 | D2->D3 | advanced CS               | What is the difference between an inner join and outer 
+      Correct: Inner returns matching rows only, outer includes non-matching row
+
+Q337 | D2->D3 | advanced CS               | What is a LEFT JOIN?
+      Correct: Returns all rows from the left table and matching rows from the r
+
+Q338 | D2->D2 | intro CS                  | What is Big Theta notation?
+      Correct: Describes the exact growth rate of an algorithm
+
+Q339 | D2->D1 | general literacy (default) | What is the Fibonacci sequence?
+      Correct: Each number is the sum of the two preceding ones
+
+Q340 | D2->D3 | advanced CS               | What is a circular linked list?
+      Correct: A linked list where the last node points to the first
+
+Q341 | D2->D3 | advanced CS               | What is the main advantage of NoSQL databases?
+      Correct: Flexible schema and horizontal scalability
+
+Q342 | D2->D2 | intro CS (security threats) | What is XSS?
+      Correct: Cross-Site Scripting
+
+Q343 | D2->D2 | intro CS (security threats) | What is SQL injection?
+      Correct: Inserting malicious SQL through user input
+
+Q344 | D2->D1 | general literacy (default) | What is CORS?
+      Correct: Cross-Origin Resource Sharing
+
+Q345 | D2->D3 | advanced CS               | What is WebSocket?
+      Correct: A protocol for full-duplex communication over TCP
+
+Q346 | D2->D3 | advanced CS               | What is GraphQL?
+      Correct: A query language for APIs
+
+Q347 | D2->D2 | intro CS                  | What is TypeScript?
+      Correct: A typed superset of JavaScript
+
+Q348 | D2->D3 | advanced CS (devops)      | What is Kubernetes?
+      Correct: A container orchestration platform
+
+Q349 | D2->D3 | advanced CS (devops)      | What is CI/CD?
+      Correct: Continuous Integration/Continuous Deployment
+
+Q350 | D2->D1 | general literacy (default) | What is a token in authentication?
+      Correct: A piece of data that proves identity without resending credential
+
+Q351 | D2->D1 | general literacy (default) | What is hashing used for?
+      Correct: Converting data to a fixed-size value for fast lookup or verifica
+
+Q352 | D3->D3 | advanced CS               | What is the time complexity of the Floyd-Warshall algor
+      Correct: O(V^3)
+
+Q353 | D3->D1 | general literacy (default) | What is a disjoint set (union-find)?
+      Correct: A data structure tracking elements in non-overlapping sets
+
+Q354 | D3->D2 | intro CS (data types)     | What is the Knuth-Morris-Pratt algorithm used for?
+      Correct: Efficient string pattern matching
+
+Q355 | D3->D1 | general literacy (default) | What is the difference between P and NP problems?
+      Correct: P can be solved in polynomial time, NP can be verified in polynom
+
+Q356 | D3->D3 | advanced CS               | What is a Turing machine?
+      Correct: A theoretical model of computation
+
+Q357 | D3->D1 | general literacy (default) | What is the pigeonhole principle in CS?
+      Correct: If n items are in m containers where n > m, at least one containe
+
+Q358 | D3->D2 | intro CS (data types)     | What is a suffix array?
+      Correct: A sorted array of all suffixes of a string
+
+Q359 | D3->D1 | general literacy (default) | What is the stable marriage problem?
+      Correct: Finding a stable matching between two sets of elements
+
+Q360 | D3->D3 | advanced CS               | What is the time complexity of Strassen's matrix multip
+      Correct: O(n^2.807)
+
+Q361 | D3->D1 | general literacy (default) | What is a persistent data structure?
+      Correct: A data structure that preserves previous versions when modified
+
+Q362 | D3->D2 | intro CS                  | What is the purpose of the Raft consensus algorithm?
+      Correct: Achieving distributed consensus with leader election
+
+Q363 | D3->D2 | intro CS (number systems) | What is a Fenwick tree (Binary Indexed Tree)?
+      Correct: A data structure for efficient prefix sum queries and updates
+
+Q364 | D3->D1 | general literacy (default) | What is the difference between eager and lazy evaluatio
+      Correct: Eager evaluates immediately, lazy delays until needed
+
+Q365 | D3->D1 | general literacy (default) | What is a quorum in distributed systems?
+      Correct: The minimum number of nodes that must agree for an operation to s
+
+Q366 | D3->D1 | general literacy (default) | What is MapReduce?
+      Correct: A programming model for processing large datasets in parallel
+
+Q367 | D3->D2 | intro CS                  | What is the A* search algorithm?
+      Correct: A pathfinding algorithm using heuristics for efficient graph trav
+
+Q368 | D3->D1 | general literacy (default) | What is a Markov chain?
+      Correct: A stochastic model where future state depends only on current sta
+
+Q369 | D3->D1 | general literacy (default) | What is the difference between synchronous and asynchro
+      Correct: Synchronous blocks until complete, asynchronous does not block
+
+Q370 | D3->D2 | intro CS (version control) | What is a monorepo?
+      Correct: A single repository containing multiple projects
+
+Q371 | D3->D2 | intro CS (version control) | What is the two-phase commit protocol?
+      Correct: A distributed transaction protocol ensuring atomicity across node
+
+Q372 | D1->D2 | intro CS (web storage)    | What does CPU cache do?
+      Correct: Stores frequently used data for faster access by the CPU
+
+Q373 | D1->D1 | general literacy (default) | What is a power supply unit?
+      Correct: A component that converts AC power to DC for the computer
+
+Q374 | D1->D1 | general literacy          | What is a USB flash drive?
+      Correct: A portable storage device
+
+Q375 | D1->D1 | general literacy (default) | What is a spreadsheet?
+      Correct: A document for organizing data in rows and columns
+
+Q376 | D1->D1 | general literacy (default) | What is Microsoft Excel used for?
+      Correct: Creating spreadsheets and analyzing data
+
+Q377 | D1->D2 | intro CS (basic database) | What is a database?
+      Correct: An organized collection of data
+
+Q378 | D1->D1 | general literacy          | What is an SSD faster than?
+      Correct: A traditional hard drive (HDD)
+
+Q379 | D1->D2 | intro CS (networking basics) | What is the function of a modem?
+      Correct: Connect to the internet via an ISP
+
+Q380 | D1->D1 | general literacy          | What is a desktop computer?
+      Correct: A personal computer designed for regular use at a single location
+
+Q381 | D1->D1 | general literacy          | What is RAM used for?
+      Correct: Temporarily storing data for running applications
+
+Q382 | D1->D1 | general literacy (default) | What is a font?
+      Correct: A set of characters in a particular style and size
+
+Q383 | D1->D1 | general literacy (default) | What does 'drag' mean on a computer?
+      Correct: Moving an item by holding the mouse button and moving
+
+Q384 | D1->D1 | general literacy          | What is Bluetooth named after?
+      Correct: A 10th century Danish king
+
+Q385 | D1->D1 | general literacy (default) | What year was the first iPhone released?
+      Correct: 2007
+
+Q386 | D1->D1 | general literacy          | What does 'gigabyte' mean?
+      Correct: Approximately 1 billion bytes
+
+Q387 | D1->D2 | intro CS (OS basics)      | What is Linux?
+      Correct: An open-source operating system
+
+Q388 | D1->D1 | general literacy (default) | What does 'ping' measure?
+      Correct: The round-trip time of a network request
+
+Q389 | D1->D2 | intro CS (default)        | What is a chatbot?
+      Correct: A program that simulates human conversation
+
+Q390 | D1->D1 | general literacy (default) | What is cybersecurity?
+      Correct: Protecting systems and networks from digital attacks
+
+Q391 | D1->D1 | general literacy          | What does RGB stand for?
+      Correct: Red Green Blue
+
+Q392 | D2->D3 | advanced CS               | What is a closure in JavaScript?
+      Correct: A function that retains access to its outer scope variables
+
+Q393 | D2->D2 | intro CS (programming paradigms) | What is event-driven programming?
+      Correct: Flow is determined by events like user actions
+
+Q394 | D2->D2 | intro CS (basic JS)       | What is the difference between let and var in JavaScrip
+      Correct: let is block-scoped, var is function-scoped
+
+Q395 | D2->D3 | advanced CS               | What is a promise chain?
+      Correct: Multiple .then() calls linked together
+
+Q396 | D2->D3 | advanced CS               | What is async/await?
+      Correct: Syntax for writing asynchronous code that looks synchronous
+
+Q397 | D2->D2 | intro CS                  | What is the purpose of npm?
+      Correct: Package manager for JavaScript/Node.js
+
+Q398 | D2->D1 | general literacy (default) | What is the difference between PUT and PATCH in HTTP?
+      Correct: PUT replaces entire resource, PATCH updates partially
+
+Q399 | D2->D2 | intro CS (basic database) | What is a foreign key constraint?
+      Correct: Ensures values in one table match primary key values in another
+
+Q400 | D2->D3 | advanced CS               | What is the time complexity of bubble sort?
+      Correct: O(n^2)
+
+Q401 | D2->D3 | advanced CS               | What is the time complexity of insertion sort?
+      Correct: O(n^2)
+
+Q402 | D2->D3 | advanced CS               | What is the best case time complexity of bubble sort?
+      Correct: O(n)
+
+Q403 | D2->D1 | general literacy (default) | What is a graph in data structures?
+      Correct: A collection of nodes connected by edges
+
+Q404 | D2->D3 | advanced CS               | What is an adjacency matrix?
+      Correct: A 2D array representing edges between vertices in a graph
+
+Q405 | D2->D1 | general literacy (default) | What is the difference between a tree and a graph?
+      Correct: A tree has no cycles and has a root, a graph can have cycles
+
+Q406 | D2->D1 | general literacy (default) | What is the purpose of a .env file?
+      Correct: Store environment variables and configuration
+
+Q407 | D2->D1 | general literacy (default) | What is rate limiting?
+      Correct: Restricting the number of requests a user can make in a time peri
+
+Q408 | D2->D2 | intro CS (web storage)    | What is a session in web development?
+      Correct: A way to store user data across multiple requests
+
+Q409 | D2->D1 | general literacy (default) | What is the difference between authentication and autho
+      Correct: Authentication verifies identity, authorization determines access
+
+Q410 | D2->D1 | general literacy (default) | What is CSRF?
+      Correct: Cross-Site Request Forgery
+
+Q411 | D2->D2 | intro CS (basic database) | What is the purpose of indexing in a database?
+      Correct: Speed up queries by creating a data structure for faster lookups
+
+Q412 | D3->D3 | advanced CS               | What is the Decorator design pattern?
+      Correct: Dynamically adds behavior to objects without modifying their clas
+
+Q413 | D3->D3 | advanced CS               | What is the Strategy design pattern?
+      Correct: Defines a family of algorithms and makes them interchangeable
+
+Q414 | D3->D3 | advanced CS               | What is the Command design pattern?
+      Correct: Encapsulates a request as an object
+
+Q415 | D3->D3 | advanced CS               | What is the time complexity of finding the median of an
+      Correct: O(n) using median of medians algorithm
+
+Q416 | D3->D3 | advanced CS               | What is a left-leaning red-black tree?
+      Correct: A simplified variant of red-black trees with easier implementatio
+
+Q417 | D3->D3 | advanced CS               | What is the difference between thread safety and reentr
+      Correct: Thread-safe works with multiple threads, reentrant can be interru
+
+Q418 | D3->D1 | general literacy (default) | What is lock-free programming?
+      Correct: Concurrent programming without mutual exclusion locks
+
+Q419 | D3->D1 | general literacy (default) | What is the happens-before relationship?
+      Correct: A memory ordering guarantee in concurrent programming
+
+Q420 | D3->D3 | advanced CS               | What is the purpose of a compiler's lexical analyzer?
+      Correct: Breaks source code into tokens
+
+Q421 | D3->D3 | advanced CS               | What is the purpose of a compiler's parser?
+      Correct: Builds a syntax tree from tokens
+
+Q422 | D3->D2 | intro CS                  | What is SSA form in compilers?
+      Correct: Static Single Assignment - each variable assigned exactly once
+
+Q423 | D3->D3 | advanced CS               | What is the dining philosophers problem?
+      Correct: A classic concurrency problem illustrating deadlock and resource 
+
+Q424 | D3->D1 | general literacy (default) | What is the producer-consumer problem?
+      Correct: A synchronization problem of coordinating data production and con
+
+Q425 | D3->D1 | general literacy (default) | What is the readers-writers problem?
+      Correct: Managing concurrent read and write access to shared data
+
+Q426 | D3->D3 | advanced CS               | What is the time complexity of the Sieve of Eratosthene
+      Correct: O(n log log n)
+
+Q427 | D3->D3 | advanced CS               | What is the difference between greedy and dynamic progr
+      Correct: Greedy makes locally optimal choices, DP considers all subproblem
+
+Q428 | D3->D2 | intro CS (web storage)    | What is cache coherence?
+      Correct: Ensuring all caches in a multiprocessor system have consistent da
+
+Q429 | D3->D1 | general literacy          | What is speculative execution?
+      Correct: CPU executes instructions before knowing if they are needed
+
+Q430 | D3->D1 | general literacy (default) | What is the difference between RISC and CISC architectu
+      Correct: RISC uses simple instructions, CISC uses complex multi-step instr
+
+Q431 | D3->D1 | general literacy (default) | What is the purpose of TLB in memory management?
+      Correct: Translation Lookaside Buffer caches virtual-to-physical address m
+
+Q432 | D1->D1 | general literacy          | What is a macro in computing?
+      Correct: A sequence of instructions automated to save time
+
+Q433 | D1->D1 | general literacy (default) | What is the difference between a laptop and a desktop?
+      Correct: A laptop is portable, a desktop stays in one place
+
+Q434 | D1->D1 | general literacy          | What is a USB port?
+      Correct: A connector for plugging in USB devices
+
+Q435 | D1->D1 | general literacy          | What does JPEG stand for?
+      Correct: Joint Photographic Experts Group
+
+Q436 | D1->D1 | general literacy (default) | What is a playlist?
+      Correct: A list of media files to be played in sequence
+
+Q437 | D1->D1 | general literacy (default) | What is copy-paste?
+      Correct: Duplicating content from one location to another
+
+Q438 | D1->D1 | general literacy (default) | What is a notification?
+      Correct: An alert or message from an app or system
+
+Q439 | D1->D2 | intro CS (OS basics)      | What is the Start Menu in Windows?
+      Correct: A menu to access programs and settings
+
+Q440 | D1->D2 | intro CS (OS basics)      | What is a screenshot shortcut on Windows?
+      Correct: Windows + Print Screen
+
+Q441 | D1->D1 | general literacy          | What is Alt+F4 used for?
+      Correct: Close the current window
+
+Q442 | D1->D1 | general literacy          | What is a PDF reader?
+      Correct: Software that opens and displays PDF files
+
+Q443 | D1->D1 | general literacy (default) | What does 'buffering' mean when watching a video?
+      Correct: Loading data before playback
+
+Q444 | D1->D1 | general literacy (default) | What is a hyperlink?
+      Correct: A clickable link that takes you to another page or resource
+
+Q445 | D1->D1 | general literacy          | What is a folder on a computer?
+      Correct: A container for organizing files
+
+Q446 | D1->D1 | general literacy          | What does 'save as' allow you to do?
+      Correct: Save a file with a new name or location
+
+Q447 | D1->D1 | general literacy          | What is a touchpad?
+      Correct: A built-in pointing device on laptops
+
+Q448 | D1->D2 | intro CS (web storage)    | What does 'log out' mean?
+      Correct: End your session on a computer or website
+
+Q449 | D1->D1 | general literacy          | What is a captcha?
+      Correct: A test to distinguish humans from bots
+
+Q450 | D1->D1 | general literacy (default) | What does 'compatible' mean in technology?
+      Correct: Able to work together without issues
+
+Q451 | D1->D2 | intro CS                  | What is a digital signature?
+      Correct: An electronic method to verify document authenticity
+
+Q452 | D3->D3 | advanced CS               | What is the Adapter design pattern?
+      Correct: Converts one interface to another that a client expects
+
+Q453 | D3->D2 | intro CS (security tools) | What is the Proxy design pattern?
+      Correct: Provides a surrogate or placeholder for another object
+
+Q454 | D3->D3 | advanced CS               | What is the Builder design pattern?
+      Correct: Separates construction of a complex object from its representatio
+
+Q455 | D3->D3 | advanced CS               | What is the time complexity of counting inversions in a
+      Correct: O(n log n) using modified merge sort
+
+Q456 | D3->D2 | intro CS                  | What is a memory-mapped file?
+      Correct: A file mapped into process virtual address space for direct acces
+
+Q457 | D3->D3 | advanced CS               | What is the purpose of a write barrier in garbage colle
+      Correct: Track pointer updates to maintain GC correctness
+
+Q458 | D3->D3 | advanced CS               | What is the epoch in Unix time?
+      Correct: January 1, 1970 00:00:00 UTC
+
+Q459 | D3->D3 | advanced CS               | What is a zero-copy operation?
+      Correct: Transferring data without copying between kernel and user space b
+
+Q460 | D3->D1 | general literacy (default) | What is the CAP theorem's partition tolerance?
+      Correct: System continues operating despite network partitions between nod
+
+Q461 | D3->D2 | intro CS                  | What is an event loop?
+      Correct: A programming construct that waits for and dispatches events
+
+Q462 | D3->D3 | advanced CS               | What is backpressure in systems design?
+      Correct: Resistance to data flow when a component cannot process fast enou
+
+Q463 | D3->D2 | intro CS (version control) | What is the difference between optimistic and pessimist
+      Correct: Optimistic assumes no conflicts and checks at commit; pessimistic
+
+Q464 | D3->D2 | intro CS (web storage)    | What is a connection pool?
+      Correct: A cache of reusable database connections
+
+Q465 | D3->D1 | general literacy (default) | What is idempotency?
+      Correct: An operation that produces the same result regardless of how many
+
+Q466 | D3->D2 | intro CS (default)        | What is the difference between compilation and transpil
+      Correct: Compilation converts to machine code, transpilation converts to a
+
+Q467 | D3->D2 | intro CS (dev tools)      | What is a JIT compiler?
+      Correct: Just-In-Time compiler that compiles code during execution
+
+Q468 | D3->D1 | general literacy          | What is instruction pipelining?
+      Correct: Overlapping execution of multiple instructions in a CPU
+
+Q469 | D3->D3 | advanced CS               | What is branch prediction?
+      Correct: CPU predicting the outcome of conditional branches to improve per
+
+Q470 | D3->D1 | general literacy (default) | What is SIMD?
+      Correct: Single Instruction Multiple Data - parallel processing of data
+
+Q471 | D3->D3 | advanced CS               | What is the halting problem's significance?
+      Correct: Proves there are problems that no algorithm can solve
+
+Q472 | D1->D2 | intro CS (web storage)    | What is a cookie consent banner?
+      Correct: A notice asking permission to store cookies
+
+Q473 | D1->D1 | general literacy          | What does 'offline' mean?
+      Correct: Not connected to the internet
+
+Q474 | D1->D1 | general literacy          | What is a selfie?
+      Correct: A photo taken of yourself
+
+Q475 | D1->D1 | general literacy          | What is an online account?
+      Correct: A personal profile on a website or service
+
+Q476 | D1->D2 | intro CS                  | What is the purpose of a password?
+      Correct: To secure access to an account or device
+
+Q477 | D1->D1 | general literacy (default) | What is dark mode?
+      Correct: A display setting using darker colors to reduce eye strain
+
+Q478 | D1->D1 | general literacy          | What is a meme?
+      Correct: A humorous image or video spread online
+
+Q479 | D1->D1 | general literacy          | What does 'trending' mean online?
+      Correct: Popular and widely discussed at the moment
+
+Q480 | D1->D1 | general literacy (default) | What is a profile picture?
+      Correct: An image representing a user on a platform
+
+Q481 | D1->D1 | general literacy (default) | What does 'viral' mean in internet terms?
+      Correct: Content that spreads rapidly across the internet
+
+Q482 | D2->D3 | advanced CS               | What is the difference between a process scheduler and 
+      Correct: Process scheduler manages processes, thread scheduler manages thr
+
+Q483 | D2->D3 | advanced CS               | What is a heap in memory management?
+      Correct: A region of memory for dynamic allocation
+
+Q484 | D2->D2 | intro CS (networking basics) | What is the purpose of a reverse proxy?
+      Correct: A server that sits in front of web servers and forwards client re
+
+Q485 | D2->D2 | intro CS (dev practices)  | What is horizontal scaling?
+      Correct: Adding more machines to handle load
+
+Q486 | D2->D2 | intro CS (dev practices)  | What is vertical scaling?
+      Correct: Adding more resources to a single machine
+
+Q487 | D2->D1 | general literacy (default) | What is a monolithic architecture?
+      Correct: A single unified application where all components are interconnec
+
+Q488 | D2->D2 | intro CS (software engineering) | What is technical debt?
+      Correct: The cost of reworking code due to choosing quick solutions over p
+
+Q489 | D2->D2 | intro CS (default)        | What is code review?
+      Correct: Examining code by peers to find issues and improve quality
+
+Q490 | D2->D2 | intro CS (default)        | What is refactoring?
+      Correct: Restructuring code without changing its behavior
+
+Q491 | D2->D2 | intro CS (software engineering) | What is a sprint in Agile?
+      Correct: A fixed time period for completing a set of work items
+
+Q492 | D3->D3 | advanced CS               | What is the Visitor design pattern?
+      Correct: Separates an algorithm from the object structure it operates on
+
+Q493 | D3->D3 | advanced CS               | What is the Flyweight design pattern?
+      Correct: Shares common state between objects to reduce memory usage
+
+Q494 | D3->D3 | advanced CS               | What is the Chain of Responsibility pattern?
+      Correct: Passes a request along a chain of handlers
+
+Q495 | D3->D1 | general literacy          | What is software entropy?
+      Correct: The tendency of software to become disordered and harder to maint
+
+Q496 | D3->D3 | advanced CS               | What is the difference between latency and throughput?
+      Correct: Latency is delay time, throughput is amount of data processed per
+
+Q497 | D3->D3 | advanced CS               | What is a kernel in operating systems?
+      Correct: The core component that manages system resources
+
+Q498 | D3->D3 | advanced CS               | What is the difference between user space and kernel sp
+      Correct: Kernel space has privileged access to hardware, user space does n
+
+Q499 | D3->D1 | general literacy          | What is an interrupt in CPU architecture?
+      Correct: A signal that causes the CPU to temporarily stop and handle an ev
+
+Q500 | D3->D1 | general literacy (default) | What is the difference between hard and soft real-time 
+      Correct: Hard has strict deadlines with consequences, soft allows occasion
+
+Q501 | D3->D3 | advanced CS               | What is a system call?
+      Correct: An interface for user programs to request services from the OS ke
+
+================================================================================
+SUMMARY
+  Total: 502
+  New D1: 220 (43.8%)
+  New D2: 158 (31.5%)
+  New D3: 124 (24.7%)
+
+MOVEMENTS:
+  1->2: 43
+  1->3: 1
+  2->1: 28
+  2->3: 49
+  3->1: 56
+  3->2: 34
+  same: 291
