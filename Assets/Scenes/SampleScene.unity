@@ -15,15 +15,15 @@ RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 10
   m_Fog: 1
-  m_FogColor: {r: 0, g: 0.02, b: 0.08, a: 1}
+  m_FogColor: {r: 0.02, g: 0.02, b: 0.08, a: 1}
   m_FogMode: 3
-  m_FogDensity: 0.04
+  m_FogDensity: 0.03
   m_LinearFogStart: 0
   m_LinearFogEnd: 300
-  m_AmbientSkyColor: {r: 0.01, g: 0.01, b: 0.03, a: 1}
+  m_AmbientSkyColor: {r: 0.02, g: 0.02, b: 0.05, a: 1}
   m_AmbientEquatorColor: {r: 0.114, g: 0.125, b: 0.133, a: 1}
   m_AmbientGroundColor: {r: 0.047, g: 0.043, b: 0.035, a: 1}
-  m_AmbientIntensity: 1
+  m_AmbientIntensity: 0
   m_AmbientMode: 3
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
   m_SkyboxMaterial: {fileID: 10304, guid: 0000000000000000f000000000000000, type: 0}
@@ -14431,8 +14431,8 @@ Transform:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 255548137}
   serializedVersion: 2
-  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalRotation: {x: 0, y: 1, z: 0, w: -0.00000004371139}
+  m_LocalPosition: {x: 0, y: 0.2, z: 14}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -35583,10 +35583,10 @@ MonoBehaviour:
   businessButton: {fileID: 103777784}
   medicineButton: {fileID: 1212136484}
   lawButton: {fileID: 800637203}
+  backButton: {fileID: 2058805032}
   businessLock: {fileID: 2049089608}
   medicineLock: {fileID: 1293819738}
   lawLock: {fileID: 1880414628}
-  backButton: {fileID: 2058805032}
 --- !u!1 &663389546
 GameObject:
   m_ObjectHideFlags: 0
@@ -45637,21 +45637,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ec8c70a5ed003c44699c906ebb13cef0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::GameManager
-  SelectedMajor: 
-  PlayerHP: 100
-  PlayerMaxHP: 100
-  BossHP: 200
-  BossMaxHP: 200
-  PlayerAttackDamage: 20
-  BossAttackDamage: 10
-  attackCameraHoldTime: 1
-  bossAttackDelay: 0.8
-  questionsAnswered: 0
-  questionsCorrect: 0
-  fightStartTime: 0
-  fightEndTime: 0
-  bossCharacterTransform: {fileID: 0}
-  gloveFirePoint: {fileID: 0}
 --- !u!4 &873781546
 Transform:
   m_ObjectHideFlags: 0
@@ -45715,7 +45700,7 @@ MonoBehaviour:
   startPosition: {x: 0, y: 25, z: -35}
   startRotation: {x: 35, y: 0, z: 0}
   cameraMoveDuration: 3.5
-  bossCharacter: {fileID: 0}
+  bossCharacter: {fileID: 1647403739}
   bossRiseHeight: 4
   bossRiseDuration: 2
   pauseBeforeBoss: 0.5

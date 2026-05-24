@@ -22,8 +22,6 @@ public class ArenaCinematic : MonoBehaviour
     private Vector3 finalCamPos;
     private Quaternion finalCamRot;
 
-    public event System.Action OnCinematicComplete;
-
     private void Awake()
     {
         if (Instance != null && Instance != this) { Destroy(this); return; }
@@ -43,18 +41,19 @@ public class ArenaCinematic : MonoBehaviour
     private IEnumerator IntroCinematicRoutine()
     {
         var cam = Camera.main;
-        if (cam == null) yield break;
+        if (cam == null)
+        {
+            GameManager.Instance.BeginBattle();
+            yield break;
+        }
 
-        // Store where the camera should end up (gameplay position)
         finalCamPos = cam.transform.position;
         finalCamRot = cam.transform.rotation;
 
-        // Hide player hands during cinematic
         var cc = CameraController.Instance;
         if (cc != null && cc.playerHands != null)
             cc.playerHands.SetActive(false);
 
-        // Hide boss initially
         Vector3 bossStartPos = Vector3.zero;
         if (bossCharacter != null)
         {
@@ -63,22 +62,17 @@ public class ArenaCinematic : MonoBehaviour
             bossCharacter.SetActive(false);
         }
 
-        // Move camera to start position (high above, looking down)
         cam.transform.position = startPosition;
         cam.transform.rotation = Quaternion.Euler(startRotation);
 
-        // Phase 1: Camera swoops into the arena
         float elapsed = 0f;
         while (elapsed < cameraMoveDuration)
         {
             elapsed += Time.deltaTime;
             float t = elapsed / cameraMoveDuration;
-            float smooth = t * t * (3f - 2f * t); // smoothstep
-
+            float smooth = t * t * (3f - 2f * t);
             cam.transform.position = Vector3.Lerp(startPosition, finalCamPos, smooth);
-            cam.transform.rotation = Quaternion.Slerp(
-                Quaternion.Euler(startRotation), finalCamRot, smooth);
-
+            cam.transform.rotation = Quaternion.Slerp(Quaternion.Euler(startRotation), finalCamRot, smooth);
             yield return null;
         }
 
@@ -87,28 +81,25 @@ public class ArenaCinematic : MonoBehaviour
 
         yield return new WaitForSeconds(pauseBeforeBoss);
 
-        // Phase 2: Boss rises from below the platform
         if (bossCharacter != null)
         {
             bossCharacter.SetActive(true);
             Vector3 hiddenPos = bossStartPos + Vector3.down * bossRiseHeight;
             elapsed = 0f;
-
             while (elapsed < bossRiseDuration)
             {
                 elapsed += Time.deltaTime;
                 float t = elapsed / bossRiseDuration;
                 float smooth = t * t * (3f - 2f * t);
-
                 bossCharacter.transform.position = Vector3.Lerp(hiddenPos, bossStartPos, smooth);
                 yield return null;
             }
-
             bossCharacter.transform.position = bossStartPos;
         }
 
         yield return new WaitForSeconds(pauseAfterBoss);
 
-        OnCinematicComplete?.Invoke();
+        // Hand off to GameManager
+        GameManager.Instance.BeginBattle();
     }
 }

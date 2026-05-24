@@ -39,12 +39,23 @@ public class ThesisCapture : MonoBehaviour
             GameManager.Instance.OnStateChanged -= OnStateChanged;
     }
 
-    private void Update()
+private void Update()
     {
         if (!ready) return;
         var kb = UnityEngine.InputSystem.Keyboard.current;
-        if (kb != null && kb.f12Key.wasPressedThisFrame)
+        if (kb == null) return;
+
+        // F12 — manual screenshot
+        if (kb.f12Key.wasPressedThisFrame)
             StartCoroutine(CaptureEndOfFrame("Manual"));
+
+        // V — skip to Victory screen (debug)
+        if (kb.vKey.wasPressedThisFrame && GameManager.Instance != null)
+            GameManager.Instance.DamageBoss(GameManager.Instance.BossHP);
+
+        // G — skip to Game Over screen (debug)
+        if (kb.gKey.wasPressedThisFrame && GameManager.Instance != null)
+            GameManager.Instance.DamagePlayer(GameManager.Instance.PlayerHP);
     }
 
     private void OnStateChanged(GameState state)

@@ -15,7 +15,7 @@ public class BattleUIController : MonoBehaviour
 
     private void OnEnable()
     {
-        _trivia = FindObjectOfType<TriviaController>();
+        _trivia = FindFirstObjectByType<TriviaController>();
         if (_trivia != null)
         {
             _trivia.onQuestionLoaded.RemoveListener(Populate);

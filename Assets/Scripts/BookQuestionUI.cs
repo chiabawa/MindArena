@@ -213,9 +213,61 @@ public class BookQuestionUI : MonoBehaviour
         foreach (var btn in answerButtons)
             if (btn != null) btn.interactable = true;
 
-        yield return FadeOut(() =>
+                if (correct)
         {
-            if (trivia != null) trivia.SubmitAnswer(index);
-        });
+            // Book fades, then shoot sequence fires before submitting
+            yield return FadeOut(() => { });
+            yield return PlayShootSequence(index);
+        }
+        else
+        {
+            yield return FadeOut(() =>
+            {
+                if (trivia != null) trivia.SubmitAnswer(index);
+            });
+        }
+    }
+
+    // ── Shooting sequence for correct answers ──────────────────────
+    private IEnumerator PlayShootSequence(int index)
+    {
+        var cam = CameraController.Instance;
+
+        // Shift to glove/attack view
+        if (cam != null) cam.LookAtGlove();
+        yield return new WaitForSeconds(0.35f);
+
+        // Find boss to aim at
+        var boss = FindFirstObjectByType<BossController>();
+        if (boss == null) { if (trivia != null) trivia.SubmitAnswer(index); yield break; }
+
+        // Spawn projectile from camera toward boss
+        Vector3 spawnPos = Camera.main != null
+            ? Camera.main.transform.position + Camera.main.transform.forward * 1.2f
+            : boss.transform.position + Vector3.back * 5f + Vector3.up;
+        Vector3 targetPos = boss.transform.position + Vector3.up * 1.5f;
+
+        var proj = MagicProjectile.Spawn(spawnPos, targetPos, true, 15f);
+        SFXManager.Instance?.PlayFire();
+
+        // Camera tracks the projectile
+        if (cam != null && proj != null) cam.TrackProjectile(proj.transform);
+
+        // Wait for hit or timeout
+        bool hit = false;
+        if (proj != null) proj.OnReachedTarget += () => hit = true;
+        float elapsed = 0f;
+        while (!hit && elapsed < 4f)
+        {
+            if (proj == null) break;
+            elapsed += Time.deltaTime;
+            yield return null;
+        }
+
+        // Impact feedback
+        cam?.PlayScreenShake(0.2f, 1.5f);
+
+        // Submit — triggers DamageBoss(20) → popup + ReceiveHit + state change
+        if (trivia != null) trivia.SubmitAnswer(index);
     }
 }

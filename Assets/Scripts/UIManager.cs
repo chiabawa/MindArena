@@ -9,10 +9,14 @@ public class UIManager : MonoBehaviour
     public GameObject victoryScreen;
     public GameObject gameOverScreen;
 
-    private void Start()
+private void Start()
     {
         if (GameManager.Instance != null)
+        {
             GameManager.Instance.OnStateChanged += OnStateChanged;
+            // Sync to whatever state GameManager already set before we subscribed
+            OnStateChanged(GameManager.Instance.CurrentState);
+        }
     }
 
     private void OnDestroy()

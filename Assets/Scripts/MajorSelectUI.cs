@@ -51,7 +51,7 @@ public class MajorSelectUI : MonoBehaviour
         else
         {
             btn.interactable = false;
-            if (lbl) { lbl.text = "\ud83d\udd12 " + major; lbl.color = new Color(0.45f, 0.45f, 0.45f, 1f); }
+            if (lbl) { lbl.text = "[LOCKED] " + major; lbl.color = new Color(0.45f, 0.45f, 0.45f, 1f); }
             if (img)  img.color = new Color(0.25f, 0.25f, 0.25f, 0.7f);
         }
     }

@@ -22,6 +22,7 @@ public class CameraController : MonoBehaviour
     private Quaternion targetRotation;
     private Quaternion defaultRotation;
     private bool isTransitioning = false;
+    private bool isTracking = false;
 
     public event System.Action OnTransitionComplete;
 
@@ -55,6 +56,9 @@ public class CameraController : MonoBehaviour
 
     private void Update()
     {
+        // Don't fight with TrackProjectile coroutine
+        if (isTracking) return;
+
         float angle = Quaternion.Angle(transform.localRotation, targetRotation);
         if (angle > 0.1f)
         {
@@ -159,6 +163,7 @@ public class CameraController : MonoBehaviour
     private IEnumerator TrackProjectileRoutine(Transform projectile, System.Action onDone)
     {
         savedRotation = transform.rotation;
+        isTracking = true;
 
         while (projectile != null)
         {
@@ -173,6 +178,7 @@ public class CameraController : MonoBehaviour
         }
 
         // Projectile gone — smoothly return to saved rotation
+        isTracking = false;
         yield return SmoothReturnRotation();
         onDone?.Invoke();
     }

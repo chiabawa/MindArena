@@ -160,8 +160,9 @@ public class BossController : MonoBehaviour
             Object.Destroy(spark.GetComponent<Collider>());
 
             var r = spark.GetComponent<Renderer>();
-            r.material = new Material(Shader.Find("Universal Render Pipeline/Unlit"));
-            r.material.SetColor("_BaseColor", color * Random.Range(0.8f, 1.5f));
+            r.material.SetColor("_BaseColor", color);
+            r.material.EnableKeyword("_EMISSION");
+            r.material.SetColor("_EmissionColor", color * 2f);
 
             var rb = spark.AddComponent<Rigidbody>();
             rb.useGravity = true;
@@ -222,7 +223,8 @@ public class BossController : MonoBehaviour
     // Boss spawns a counter projectile toward the player
     public MagicProjectile ThrowCounterAttack(Vector3 playerPos)
     {
-        Vector3 spawnPos = transform.position + Vector3.up * 1.5f + transform.forward * 1f;
-        return MagicProjectile.Spawn(spawnPos, playerPos, false, 12f);
+        Vector3 dirToPlayer = (playerPos - transform.position).normalized;
+        Vector3 spawnPos = transform.position + Vector3.up * 1.5f + dirToPlayer * 1f;
+        return MagicProjectile.Spawn(spawnPos, playerPos, false, 8f);
     }
 }

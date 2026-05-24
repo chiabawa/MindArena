@@ -21,7 +21,7 @@ public class MagicProjectile : MonoBehaviour
         var go = GameObject.CreatePrimitive(PrimitiveType.Sphere);
         go.name = isPlayer ? "PlayerProjectile" : "BossProjectile";
         go.transform.position = start;
-        go.transform.localScale = Vector3.one * (isPlayer ? 0.3f : 0.4f);
+        go.transform.localScale = Vector3.one * (isPlayer ? 0.3f : 0.5f);
 
         // Remove collider (we handle hit detection manually)
         var col = go.GetComponent<Collider>();
@@ -36,7 +36,7 @@ public class MagicProjectile : MonoBehaviour
 
         // Trail
         var trail = go.AddComponent<TrailRenderer>();
-        trail.startWidth = isPlayer ? 0.2f : 0.25f;
+        trail.startWidth = isPlayer ? 0.2f : 0.35f;
         trail.endWidth = 0.02f;
         trail.time = 0.5f;
         trail.material = new Material(Shader.Find("Universal Render Pipeline/Unlit"));
@@ -51,8 +51,8 @@ public class MagicProjectile : MonoBehaviour
         var light = glowObj.AddComponent<Light>();
         light.type = LightType.Point;
         light.color = c;
-        light.intensity = isPlayer ? 8f : 10f;
-        light.range = 5f;
+        light.intensity = isPlayer ? 8f : 15f;
+        light.range = isPlayer ? 5f : 8f;
 
         // Component
         var proj = go.AddComponent<MagicProjectile>();

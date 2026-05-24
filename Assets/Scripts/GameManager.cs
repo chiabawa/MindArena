@@ -3,9 +3,6 @@ using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
-        // ══════════════════════════════════════════════
-    //  SINGLETON
-    // ══════════════════════════════════════════════
     public static GameManager Instance { get; private set; }
 
     private void Awake()
@@ -15,25 +12,17 @@ public class GameManager : MonoBehaviour
         DontDestroyOnLoad(gameObject);
     }
 
-    // ══════════════════════════════════════════════
-    //  STATE
-    // ══════════════════════════════════════════════
+    // ── STATE ──────────────────────────────────────
     public event System.Action<GameState> OnStateChanged;
 
     private GameState _currentState;
     public GameState CurrentState
     {
         get => _currentState;
-        private set
-        {
-            _currentState = value;
-            OnStateChanged?.Invoke(_currentState);
-        }
+        private set { _currentState = value; OnStateChanged?.Invoke(_currentState); }
     }
 
-    // ══════════════════════════════════════════════
-    //  HP
-    // ══════════════════════════════════════════════
+    // ── HP ─────────────────────────────────────────
     public int PlayerHP    { get; private set; } = 100;
     public int PlayerMaxHP { get; private set; } = 100;
     public int BossHP      { get; private set; } = 200;
@@ -62,15 +51,23 @@ public class GameManager : MonoBehaviour
         if (PlayerHP <= 0) CurrentState = GameState.GameOver;
     }
 
-    public void DamageBoss(int amount)
+public void DamageBoss(int amount)
     {
         SetBossHP(BossHP - amount, BossMaxHP);
+        // Visual feedback on the boss
+        var boss = FindFirstObjectByType<BossController>();
+        if (boss != null)
+        {
+            boss.ReceiveHit();
+            DamagePopup.Create(
+                boss.transform.position + Vector3.up * 2.5f,
+                amount,
+                new Color(1f, 0.9f, 0.2f));
+        }
         if (BossHP <= 0) CurrentState = GameState.Victory;
     }
 
-    // ══════════════════════════════════════════════
-    //  MAJOR
-    // ══════════════════════════════════════════════
+    // ── MAJOR ──────────────────────────────────────
     public string SelectedMajor { get; private set; } = "Computer Science";
 
     public void ChooseMajor(string major)
@@ -79,9 +76,7 @@ public class GameManager : MonoBehaviour
         CurrentState  = GameState.Cinematic;
     }
 
-    // ══════════════════════════════════════════════
-    //  STATS
-    // ══════════════════════════════════════════════
+    // ── STATS ──────────────────────────────────────
     public int questionsAnswered { get; private set; }
     private int correctAnswers;
     private float fightStartTime;
@@ -93,9 +88,16 @@ public class GameManager : MonoBehaviour
     {
         questionsAnswered++;
         correctAnswers++;
-        int dmg = 20;
-        DamageBoss(dmg);
-        CurrentState = GameState.BossAttack;
+        DamageBoss(20);
+        // No boss retaliation on correct answers — go to next question
+        StartCoroutine(DelayedNextTurn(0.8f));
+    }
+
+    private System.Collections.IEnumerator DelayedNextTurn(float delay)
+    {
+        yield return new WaitForSeconds(delay);
+        if (PlayerHP > 0 && BossHP > 0)
+            CurrentState = GameState.PlayerTurn;
     }
 
     public void AnswerWrong()
@@ -104,22 +106,26 @@ public class GameManager : MonoBehaviour
         CurrentState = GameState.BossAttack;
     }
 
-    // ══════════════════════════════════════════════
-    //  FLOW
-    // ══════════════════════════════════════════════
-    public void StartGame()
+    // ── FLOW ───────────────────────────────────────
+    public void StartGame()    => CurrentState = GameState.SelectMajor;
+    public void GoToMainMenu() => CurrentState = GameState.MainMenu;
+public void RestartGame()
     {
-        CurrentState = GameState.SelectMajor;
+        var scene = UnityEngine.SceneManagement.SceneManager.GetActiveScene();
+        if (scene.buildIndex >= 0)
+            UnityEngine.SceneManagement.SceneManager.LoadScene(scene.buildIndex);
+        else
+            UnityEngine.SceneManagement.SceneManager.LoadScene(scene.name);
     }
 
     public void BeginBattle()
     {
-        fightStartTime = Time.time;
-        SetPlayerHP(100, 100);
-        SetBossHP(200, 200);
+        fightStartTime    = Time.time;
         questionsAnswered = 0;
         correctAnswers    = 0;
-        CurrentState      = GameState.PlayerTurn;
+        SetPlayerHP(100, 100);
+        SetBossHP(200, 200);
+        CurrentState = GameState.PlayerTurn;
     }
 
     public void BossAttackDone()
@@ -128,18 +134,109 @@ public class GameManager : MonoBehaviour
             CurrentState = GameState.PlayerTurn;
     }
 
-    public void RestartGame()
-    {
-        SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
-    }
-
-    public void GoToMainMenu()
-    {
-        CurrentState = GameState.MainMenu;
-    }
-
+    // ── STARTUP ────────────────────────────────────
     private void Start()
     {
+        OnStateChanged += OnGameStateChanged;
         CurrentState = GameState.MainMenu;
     }
+
+private void OnGameStateChanged(GameState state)
+    {
+        if (state == GameState.Cinematic)
+        {
+            var ac = ArenaCinematic.Instance;
+            if (ac != null) ac.PlayIntroCinematic();
+            else CurrentState = GameState.PlayerTurn;
+        }
+        else if (state == GameState.PlayerTurn)
+        {
+            // Wait one frame so UIManager can activate BattleScreen
+            // and BookQuestionUI can subscribe before the question fires
+            StartCoroutine(LoadQuestionNextFrame());
+        }
+        else if (state == GameState.BossAttack)
+        {
+            StartCoroutine(DoBossAttack());
+        }
+    }
+
+private System.Collections.IEnumerator DoBossAttack()
+    {
+        var boss   = FindFirstObjectByType<BossController>();
+        var player = FindFirstObjectByType<PlayerStats>();
+        var cam    = CameraController.Instance;
+
+        // Switch camera to look at the boss so the player sees it shoot
+        if (cam != null) cam.LookAtBoss();
+        yield return new WaitForSeconds(0.8f);
+
+        // Fire a projectile at the player (slower speed so it's clearly visible)
+        MagicProjectile proj = null;
+        if (boss != null && player != null)
+            proj = boss.ThrowCounterAttack(player.transform.position);
+
+        SFXManager.Instance?.PlayFire();
+
+        // Wait for the projectile to reach the player
+        if (proj != null)
+        {
+            bool hit = false;
+            proj.OnReachedTarget += () => hit = true;
+            float elapsed = 0f;
+            while (!hit && elapsed < 5f)
+            {
+                if (proj == null) break;
+                elapsed += Time.deltaTime;
+                yield return null;
+            }
+        }
+        else
+        {
+            // Fallback if projectile didn't spawn
+            yield return new WaitForSeconds(1.5f);
+        }
+
+        // Impact!
+        SFXManager.Instance?.PlayHit();
+        int dmg = (boss != null) ? boss.GetAttackDamage() : 10;
+        DamagePlayer(dmg);
+
+        // Screen shake on impact
+        cam?.PlayScreenShake(0.3f, 2f);
+
+        // Red damage popup + hit sparks on the player
+        if (player != null)
+        {
+            DamagePopup.Create(
+                player.transform.position + Vector3.up * 2f,
+                dmg,
+                new Color(1f, 0.2f, 0.2f));
+            BossController.SpawnSparks(
+                player.transform.position + Vector3.up * 1f,
+                6,
+                new Color(1f, 0.15f, 0.15f));
+        }
+
+        // Flash the HUD for damage
+        var hud = FindFirstObjectByType<BattleHUD>();
+        if (hud != null) hud.ShowPlayerDamageFlash();
+
+        yield return new WaitForSeconds(0.6f);
+
+        if (_currentState == GameState.BossAttack && PlayerHP > 0 && BossHP > 0)
+            CurrentState = GameState.PlayerTurn;
+    }
+
+private System.Collections.IEnumerator LoadQuestionNextFrame()
+    {
+        yield return null;
+        var trivia = GetComponent<TriviaController>();
+        if (trivia != null)
+            trivia.LoadNextQuestion();
+        else
+            Debug.LogWarning("[GameManager] TriviaController not found on this GameObject!");
+    }
+
+
 }
