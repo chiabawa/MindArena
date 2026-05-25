@@ -167,18 +167,48 @@ private System.Collections.IEnumerator DoBossAttack()
         var player = FindFirstObjectByType<PlayerStats>();
         var cam    = CameraController.Instance;
 
-        // Switch camera to look at the boss so the player sees it shoot
-        if (cam != null) cam.LookAtBoss();
-        yield return new WaitForSeconds(0.8f);
+        // ── STEP 1: Player shoots first (same as correct-answer flow) ──
+        if (boss != null)
+        {
+            // Shift to glove/attack view so the hand is visible
+            if (cam != null) cam.LookAtGlove();
+            yield return new WaitForSeconds(0.35f);
 
-        // Fire a projectile at the player (slower speed so it's clearly visible)
+            // Spawn from camera forward (matches BookQuestionUI.PlayShootSequence)
+            Vector3 playerSpawnPos = Camera.main != null
+                ? Camera.main.transform.position + Camera.main.transform.forward * 1.2f
+                : boss.transform.position + Vector3.back * 5f + Vector3.up;
+            Vector3 bossTargetPos = boss.transform.position + Vector3.up * 2f;
+
+            MagicProjectile playerProj = MagicProjectile.Spawn(playerSpawnPos, bossTargetPos, true, 15f);
+            SFXManager.Instance?.PlayFire();
+
+            // Camera tracks the projectile
+            if (cam != null && playerProj != null) cam.TrackProjectile(playerProj.transform);
+
+            // Wait for it to reach the boss
+            bool playerProjHit = false;
+            if (playerProj != null) playerProj.OnReachedTarget += () => playerProjHit = true;
+            float elapsed = 0f;
+            while (!playerProjHit && elapsed < 5f)
+            {
+                if (playerProj == null) break;
+                elapsed += Time.deltaTime;
+                yield return null;
+            }
+        }
+
+        // ── STEP 2: Boss reacts and fires back ──
+        if (cam != null) cam.LookAtBoss();
+        yield return new WaitForSeconds(0.4f);
+
         MagicProjectile proj = null;
         if (boss != null && player != null)
             proj = boss.ThrowCounterAttack(player.transform.position);
 
         SFXManager.Instance?.PlayFire();
 
-        // Wait for the projectile to reach the player
+        // Wait for the boss projectile to reach the player
         if (proj != null)
         {
             bool hit = false;
@@ -193,19 +223,16 @@ private System.Collections.IEnumerator DoBossAttack()
         }
         else
         {
-            // Fallback if projectile didn't spawn
             yield return new WaitForSeconds(1.5f);
         }
 
-        // Impact!
+        // ── STEP 3: Impact on player ──
         SFXManager.Instance?.PlayHit();
         int dmg = (boss != null) ? boss.GetAttackDamage() : 10;
         DamagePlayer(dmg);
 
-        // Screen shake on impact
         cam?.PlayScreenShake(0.3f, 2f);
 
-        // Red damage popup + hit sparks on the player
         if (player != null)
         {
             DamagePopup.Create(
@@ -218,7 +245,6 @@ private System.Collections.IEnumerator DoBossAttack()
                 new Color(1f, 0.15f, 0.15f));
         }
 
-        // Flash the HUD for damage
         var hud = FindFirstObjectByType<BattleHUD>();
         if (hud != null) hud.ShowPlayerDamageFlash();
 

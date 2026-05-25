@@ -225,6 +225,6 @@ public class BossController : MonoBehaviour
     {
         Vector3 dirToPlayer = (playerPos - transform.position).normalized;
         Vector3 spawnPos = transform.position + Vector3.up * 1.5f + dirToPlayer * 1f;
-        return MagicProjectile.Spawn(spawnPos, playerPos, false, 8f);
+        return MagicProjectile.Spawn(spawnPos, playerPos, false, 20f);
     }
 }

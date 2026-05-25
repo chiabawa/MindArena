@@ -245,7 +245,7 @@ public class BookQuestionUI : MonoBehaviour
         Vector3 spawnPos = Camera.main != null
             ? Camera.main.transform.position + Camera.main.transform.forward * 1.2f
             : boss.transform.position + Vector3.back * 5f + Vector3.up;
-        Vector3 targetPos = boss.transform.position + Vector3.up * 1.5f;
+        Vector3 targetPos = boss.transform.position + Vector3.up * 2f;
 
         var proj = MagicProjectile.Spawn(spawnPos, targetPos, true, 15f);
         SFXManager.Instance?.PlayFire();
